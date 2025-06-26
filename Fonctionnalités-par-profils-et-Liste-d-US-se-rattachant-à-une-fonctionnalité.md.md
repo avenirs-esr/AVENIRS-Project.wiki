@@ -1,6 +1,6 @@
 # # Profil : Apprenant 
 
-****Macro-fonctionnalités (EPIC)****
+## ****Macro-fonctionnalités (EPIC)****
 
 •	****Gestion du profil****	https://github.com/avenirs-esr/AVENIRS-Project/issues/3 
 				
@@ -29,4 +29,10 @@ Réalisation de bilans intermédiaires, pour jurys etc. Il s'agit de fonctionnal
 •	****Edition et partage de synthèses****	https://github.com/avenirs-esr/AVENIRS-Project/issues/9
  	
 Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, extract etc.)	
+
+## ****Description des fonctionnalités (Users Stories)****
+
+### Gestion des compétences 
+
+En APC il y a les compétences "visées par ma formation actuelle" et les compétences dites complémentaires. Les premières font l'objet d'une évaluation et d'un suivi par les enseignants, l'étudiant doit les développer et réussir à atteindre un niveau satisfaisant. Ces dernières sont gérées dans l'entrée du menu "Réussir ma formation". Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et rattachées à l'EPIC "Gestion du projet de vie". 
 
