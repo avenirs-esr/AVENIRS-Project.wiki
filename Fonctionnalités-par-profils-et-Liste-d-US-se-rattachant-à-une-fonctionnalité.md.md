@@ -34,5 +34,25 @@ Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, e
 
 ### Gestion des compétences 
 
-En APC il y a les compétences "visées par ma formation actuelle" et les compétences dites complémentaires. Les premières font l'objet d'une évaluation et d'un suivi par les enseignants, l'étudiant doit les développer et réussir à atteindre un niveau satisfaisant. Ces dernières sont gérées dans l'entrée du menu "Réussir ma formation". Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et rattachées à l'EPIC "Gestion du projet de vie". 
+En APC l'apprenant a des compétences "visées par ma formation actuelle" et des compétences dites complémentaires. Les premières font l'objet d'une évaluation et d'un suivi par les enseignants, il doit les développer et réussir à atteindre un niveau satisfaisant. 
+Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et rattachées à l'EPIC "Gestion du projet de vie". 
+
+Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation" puis dans le sous menu "mes compétences".
+ 
+Origine de la donnée : alimentation automatique depuis SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédaogique etc.) 
+
+RG : Seules les compétences rattachées aux formations travaillées en APC pour lequel l'apprenant à une inscription administrative active sont présentes dans ce sous-menu.
+RG : Un apprenant peut avoir plusieurs inscriptions administratives actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées 
+RG : Dans le cas où les formations sont des établissements différents de l'ESR COFOLIO consolide les informations de façon transparente
+
+Eléments caractéristiques d'une compétence APC : 
+
+Les attributs d'une compétence : 
+- niveaux de compétence : une compétence peut avoir entre 1 et 5 niveaux (à vérifier) ; un niveau de compétence est exlusif. 
+- un titre
+- un statut : la liste des statuts possibles : 
+
+
+
+
 
