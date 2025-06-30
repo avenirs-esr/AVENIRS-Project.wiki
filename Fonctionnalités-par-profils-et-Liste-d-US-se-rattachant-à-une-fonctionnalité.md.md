@@ -42,13 +42,15 @@ Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation
 Origine de la donnée : alimentation automatique depuis SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédaogique etc.) 
 
 RG : Seules les compétences rattachées aux formations travaillées en APC pour lequel l'apprenant à une inscription administrative active sont présentes dans ce sous-menu.
+
 RG : Un apprenant peut avoir plusieurs inscriptions administratives actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées 
+
 RG : Dans le cas où les formations sont des établissements différents de l'ESR COFOLIO consolide les informations de façon transparente
 
 Eléments caractéristiques d'une compétence APC : 
 
 Les attributs d'une compétence : 
-- niveaux de compétence : une compétence peut avoir entre 1 et 5 niveaux (à vérifier) ; un niveau de compétence est exlusif. 
+- niveaux de compétence : une compétence peut avoir entre 1 et 5 niveaux (à vérifier) ; un niveau de compétence est exclusif. 
 - un titre
 - un statut : la liste des statuts possibles : 
 
