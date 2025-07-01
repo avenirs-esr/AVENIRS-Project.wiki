@@ -77,7 +77,7 @@ Les attributs d'un niveau de compétence sont :
 Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
 
 
-**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC ** 
+**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
 
 
 
