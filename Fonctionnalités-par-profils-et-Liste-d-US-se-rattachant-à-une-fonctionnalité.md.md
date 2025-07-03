@@ -1,4 +1,6 @@
-# # Profil : Apprenant 
+# # Profil : Apprenant
+
+[Profil Enseignant](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Profil-enseignant)
 
 ## ****Macro-fonctionnalités (EPIC)****
 
