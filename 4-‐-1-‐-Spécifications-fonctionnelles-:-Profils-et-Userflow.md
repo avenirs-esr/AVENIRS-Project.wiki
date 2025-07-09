@@ -13,19 +13,22 @@ Pour chaque profils sont rattachés un certain nombre de rôle permettant de dé
 [Cliquer ici pour accéder à la matrice RBAC](https://univsmb.sharepoint.com/:x:/r/sites/TestEquipeAVENIRsESR/Shared%20Documents/Journ%C3%A9e%20de%20codesign/COFOLIO_Mission%20AMOA/AVENIR(s)_Profils_et_r%C3%B4les.xlsx?d=w653c69076c5b4ab48eee44b49ee56be5&csf=1&web=1&e=WJfZvH)
 
 **Profil : Etudiant** 
-Rôle : 
+
+Rôles : 
  - Apprenant
  - Pair 
  - Individu en développement de son projet professionnel 
 
 **Profil : Formateur**
-Rôle :
+
+Rôles :
  - Formateur 
  - Évaluateur 
  - Référent d'un objet évalué 
 
 **Profil : Administrateur**
-Rôle : 
+
+Rôles : 
  - Administrateur fonctionnel d'une formation 
  - Vie Scolaire
  - Responsable formation 
@@ -33,16 +36,19 @@ Rôle :
  - Accompagnant pédagogique 
 
 **Profil : Personnel d'orientation**
-Rôle : 
+
+Rôles : 
  - Conseiller OIP établissement 
  - Enseignant PPP/PPE
 
 **Profil : Extérieur**
-Rôle : 
+
+Rôles : 
  - Maître de stage 
  - Maître d'apprentissage 
  - Feedback extérieur 
 
 **Profil : Jury**
+
 Rôle : 
  - Membre du jury 
