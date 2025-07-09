@@ -14,35 +14,35 @@ Pour chaque profils sont rattachés un certain nombre de rôle permettant de dé
 
 **Profil : Etudiant** 
 Rôle : 
-Apprenant
-Pair 
-Individu en développement de son projet professionnel 
+ - Apprenant
+ - Pair 
+ - Individu en développement de son projet professionnel 
 
 **Profil : Formateur**
 Rôle :
-Formateur 
-Évaluateur 
-Référent d'un objet évalué 
+ - Formateur 
+ - Évaluateur 
+ - Référent d'un objet évalué 
 
 **Profil : Administrateur**
 Rôle : 
-Administrateur fonctionnel d'une formation 
-Vie Scolaire
-Responsable formation 
-Directeur d'étude
-Accompagnant pédagogique 
+ - Administrateur fonctionnel d'une formation 
+ - Vie Scolaire
+ - Responsable formation 
+ - Directeur d'étude
+ - Accompagnant pédagogique 
 
 **Profil : Personnel d'orientation**
 Rôle : 
-Conseiller OIP établissement 
-Enseignant PPP/PPE
+ - Conseiller OIP établissement 
+ - Enseignant PPP/PPE
 
 **Profil : Extérieur**
 Rôle : 
-Maître de stage 
-Maître d'apprentissage 
-Feedback extérieur 
+ - Maître de stage 
+ - Maître d'apprentissage 
+ - Feedback extérieur 
 
 **Profil : Jury**
 Rôle : 
-Membre du jury 
+ - Membre du jury 
