@@ -10,21 +10,21 @@ Pour chaque profil, un userflow a été réalisé, soit une représentation visu
 
 
 Pour chaque profils sont rattachés un certain nombre de rôle permettant de définir l'attendu par profil en fonction du contexte d'actions et de permission. 
-[Cliquer ici pour accéder à la matrice RBAC](https://www.figma.com/board/29qQAWhs1TeJ4CMdr7nMUg/-AVENIR-s---Userflow-V2--Copy-?node-id=0-1&p=f&t=V8nlfX1IoxQzUPpF-0)
+[Cliquer ici pour accéder à la matrice RBAC](https://univsmb.sharepoint.com/:x:/r/sites/TestEquipeAVENIRsESR/Shared%20Documents/Journ%C3%A9e%20de%20codesign/COFOLIO_Mission%20AMOA/AVENIR(s)_Profils_et_r%C3%B4les.xlsx?d=w653c69076c5b4ab48eee44b49ee56be5&csf=1&web=1&e=WJfZvH)
 
-Profil : Etudiant 
+**Profil : Etudiant** 
 Rôle : 
 Apprenant
 Pair 
 Individu en développement de son projet professionnel 
 
-Profil : Formateur 
+**Profil : Formateur**
 Rôle :
 Formateur 
 Évaluateur 
 Référent d'un objet évalué 
 
-Profil : Administrateur 
+**Profil : Administrateur**
 Rôle : 
 Administrateur fonctionnel d'une formation 
 Vie Scolaire
@@ -32,17 +32,17 @@ Responsable formation
 Directeur d'étude
 Accompagnant pédagogique 
 
-Profil : Personnel d'orientation 
+**Profil : Personnel d'orientation**
 Rôle : 
 Conseiller OIP établissement 
 Enseignant PPP/PPE
 
-Profil : Extérieur 
+**Profil : Extérieur**
 Rôle : 
 Maître de stage 
 Maître d'apprentissage 
 Feedback extérieur 
 
-Profil : Jury 
+**Profil : Jury**
 Rôle : 
 Membre du jury 
