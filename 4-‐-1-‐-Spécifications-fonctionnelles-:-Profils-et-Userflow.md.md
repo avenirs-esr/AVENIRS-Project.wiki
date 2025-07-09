@@ -5,9 +5,44 @@ Les profils du ePortfolio, COFOLIO sont :
 - **Le tuteur professionnel** : il s'agit de l'utilisateur, en dehors de la structure académique, responsable d'encadrer et de témoigner du développement des compétence de l'apprenant 
 - **Le personnel d'orientation** : il s'agit de l'utilisateur, en dehors de la structure académique (?), responsable de conseiller l'apprenant dans la conception de ses trajectoires de carrière
 
-A certains de ces profils seront parfois en fonction du contexte d'action ajouté des rôles : 
+Pour chaque profil, un userflow a été réalisé, soit une représentation visuelle et séquentielle des tâches qu'il peut réaliser sur COFOLIO. 
+[Cliquer ici pour accéder aux userflow](https://www.figma.com/board/29qQAWhs1TeJ4CMdr7nMUg/-AVENIR-s---Userflow-V2--Copy-?node-id=0-1&p=f&t=V8nlfX1IoxQzUPpF-0)
 
-- Le pair : il s'agit d'un apprenant qui évalue et/ou donne un conseil à un autre apprenant
-- L'enseignant principal ? secondaire : à voir avec le métier si l'on souhaite mettre cette notion pour éviter le côté "le premier qui note a raison" 
 
-Pour chaque profil, un userflow a été réalisé, soit une représentation visuelle et séquentielle des tâches qu'il peut réaliser sur l'outil. 
+Pour chaque profils sont rattachés un certain nombre de rôle permettant de définir l'attendu par profil en fonction du contexte d'actions et de permission. 
+[Cliquer ici pour accéder à la matrice RBAC](https://www.figma.com/board/29qQAWhs1TeJ4CMdr7nMUg/-AVENIR-s---Userflow-V2--Copy-?node-id=0-1&p=f&t=V8nlfX1IoxQzUPpF-0)
+
+Profil : Etudiant 
+Rôle : 
+Apprenant
+Pair 
+Individu en développement de son projet professionnel 
+
+Profil : Formateur 
+Rôle :
+Formateur 
+Évaluateur 
+Référent d'un objet évalué 
+
+Profil : Administrateur 
+Rôle : 
+Administrateur fonctionnel d'une formation 
+Vie Scolaire
+Responsable formation 
+Directeur d'étude
+Accompagnant pédagogique 
+
+Profil : Personnel d'orientation 
+Rôle : 
+Conseiller OIP établissement 
+Enseignant PPP/PPE
+
+Profil : Extérieur 
+Rôle : 
+Maître de stage 
+Maître d'apprentissage 
+Feedback extérieur 
+
+Profil : Jury 
+Rôle : 
+Membre du jury 
