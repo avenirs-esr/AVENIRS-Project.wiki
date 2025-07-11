@@ -1,7 +1,7 @@
 # Glossaire
 
 ## A
-**Activité de Mise en Situation (AMS)** : Activité pédagogique appuyée sur la réalisation d’une tâche authentique confiée aux étudiants pour entrainer le développement d’une ou plusieurs des compétences visées par la formation. Cette activité est organisée au sein du parcours de formation, soit « en cours » par un ou plusieurs enseignants (SAÉ*) soit en situation professionnelle par exemple lors d’un stage, d’une alternance, etc. (SAP*).
+ #**Activité-de-Mise-en-Situation-(AMS)** : Activité pédagogique appuyée sur la réalisation d’une tâche authentique confiée aux étudiants pour entrainer le développement d’une ou plusieurs des compétences visées par la formation. Cette activité est organisée au sein du parcours de formation, soit « en cours » par un ou plusieurs enseignants (SAÉ*) soit en situation professionnelle par exemple lors d’un stage, d’une alternance, etc. (SAP*).
 
 **Apprentissages principaux **: Apprentissage absolument nécessaire à l’exercice de la compétence. Il peut demander de mobiliser des ressources de nature différentes (savoirs*, savoir-faire*, savoir-être*) et issues de différentes disciplines.
 Il fait référence à la notion d’apprentissage critique dans l’approche de Tardif, Poumay et Geroges (2017).
