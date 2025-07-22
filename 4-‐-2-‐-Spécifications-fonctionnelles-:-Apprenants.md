@@ -1,6 +1,7 @@
 # # Profil : Apprenant **A faire valider par le métier**
 
 [Profil Enseignant](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Profil-enseignant)
+
 [Glossaire](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Glossaire.md)
 
 ## ****Macro-fonctionnalités (EPIC)****
