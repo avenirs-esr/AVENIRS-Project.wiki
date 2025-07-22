@@ -1,4 +1,4 @@
-# # Profil : Apprenant
+# # Profil : Apprenant **A faire valider par le métier**
 
 [Profil Enseignant](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Profil-enseignant)
 
@@ -59,22 +59,21 @@ Les attributs d'une compétence :
 
  
 Les attributs d'un niveau de compétence sont : 
-- Une période (date de début et date de fin)
-- Une cardinalité : un niveau de compétence est exclusif et relatif 
-- Un ensemble d'activité de mise en situation 
-- Des apprentissages principaux travaillés dans le niveau
-- un statut : la liste des statuts possibles :
- - Soumis pour évaluation  
+- Une période (date et heure de début et date et heure de fin)
+- Une cardinalité : un niveau de compétence est exclusif et relatif (les niveaux sont définis de façon numérique de 1 à 5)
+- Un ensemble d'activité de mise en situation (le nombre d'activités liées à un niveau de compétence n'est pas limité)
+- Des apprentissages principaux travaillés dans le niveau (le nombre d'apprentissages principaux liés à un niveau de compétence n'est pas limité)
+- un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
  - en cours d'acquisition
+ - Soumis pour évaluation  
  - non validé
  - validé
-- une évaluation apposée par l'équipe pédagogique
-- une auto-évaluation apposée par l'utilisateur apprenant
-- une ou plusieurs évaluation apposée par des utilisateurs tiers interne à l'établissement(pairs apprenants) ou externe (maitre d'apprentissage)
+- une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
+- une auto-évaluation apposée par l'utilisateur apprenant: son format correspond au même format choisi par l'enseignant
+- une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant
 - des enseignements associés et traités dans d'autres SI
 - des traces
-- une ou plusieurs analyses réflexives
-- un jury d'évaluation
+- une ou plusieurs analyses réflexives 
 
 Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
 
