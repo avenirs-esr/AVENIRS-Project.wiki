@@ -52,10 +52,10 @@ RG : Dans le cas où les formations sont des établissements différents de l'ES
 Eléments caractéristiques d'une compétence APC : 
 
 Les attributs d'une compétence : 
-- un titre
-- des critères d'évaluation
-- des familles de situations à rencontrer
-- des niveaux de compétence : une compétence peut avoir entre 1 et 5 niveaux (à vérifier) 
+- un titre | Taille du champs : 
+- des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
+- des familles de situations à rencontrer  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
+- des niveaux de compétence | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 
 
  
 Les attributs d'un niveau de compétence sont : 
