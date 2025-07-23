@@ -1,4 +1,4 @@
-# # Profil : Apprenant **A faire valider par le métier**
+# # Profil : Apprenant **[A faire valider par le métier]**
 
 [Profil Enseignant](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Profil-enseignant)
 
