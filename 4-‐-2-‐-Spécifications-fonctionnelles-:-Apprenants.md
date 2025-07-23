@@ -43,9 +43,9 @@ Les compétences complémentaires, qui sont laissées à la discrétion de l'ét
 
 Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation" puis dans le sous menu "mes compétences".
  
-Origine de la donnée : alimentation automatique depuis SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
+Origine de la donnée : alimentation automatique depuis le SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
 
-RG : Seules les compétences rattachées aux formations travaillées en APC pour lequel l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu.
+RG : Seules les compétences rattachées aux formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu.
 
 RG : Un apprenant peut avoir plusieurs inscriptions pédagogiques actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées. 
 
@@ -176,5 +176,47 @@ Apprenant | Gestion des compétences | [A créer] Consulter les familles de situ
 </body>
 
 </html>
+
+### Gestion des Activités de Mise en Situation 
+
+Dans la méthodologie de l'APC l'apprenant développe ses compétences "visées par ma formation actuelle" à travers des Mises en situation, ou AMS (terme générique). Ces mises en situation sont prévues dans l'offre de formation. Elles peuvent être réalisées et encadrées par des enseignants (comme les Situation d'Apprentissage et d'évaluation, SAé - par exemple) ou par un enseignant et un professionnel externe à l'établissement (comme une Situation d'Apprentissage Professionnel, SAP - aussi plus communément appelée "stage en milieu professionnel"). 
+Les AMS sont gérées dans l'entrée "Réussir ma formation". 
+
+Origine de la donnée : alimentation automatique depuis le SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
+
+RG : Seules les AMS rattachées aux niveaux de compétences des formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu.
+
+RG : Un apprenant peut avoir plusieurs inscriptions pédagogiques actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées. **[AMOA vérifier si dans l'US liste exhaustive des AMS elles sont classées par formation également]**
+
+RG : Dans le cas où les AMS sont rattachées à des établissements différents de l'ESR, COFOLIO consolide les informations de façon transparente.
+
+Eléments caractéristiques d'une AMS en APC : 
+
+Les attributs d'une AMS : 
+- un titre | Taille du champs : 
+- des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
+- un ou plusieurs familles de situations rencontrées  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
+- un ou plusieurs niveaux de compétence liés | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 
+- Une période (date et heure de début et date et heure de fin)
+- Un ensemble d'activités  **REPRENDRE ICI**
+- Des apprentissages principaux travaillés dans l'AMS (A MODIFIER : le nombre d'apprentissages principaux liés à un niveau de compétence n'est pas limité) 
+- un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
+ - en cours d'acquisition
+ - Soumis pour évaluation  
+ - non validé
+ - validé
+- une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
+- une auto-évaluation apposée par l'utilisateur apprenant: son format correspond au même format choisi par l'enseignant
+- une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant
+- des enseignements associés et traités dans d'autres SI
+- des traces
+- une ou plusieurs analyses réflexives 
+
+Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
+
+
+**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
+
+### Gestion des traces
 
 
