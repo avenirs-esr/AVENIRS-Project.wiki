@@ -45,7 +45,7 @@ Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation
  
 Origine de la donnée : alimentation automatique depuis le SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
 
-RG : Seules les compétences rattachées aux formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu.
+RG : Seules les compétences rattachées aux formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu ET disposant d'une période en cours ou terminées sont visibles dans COFOLIO
 
 RG : Un apprenant peut avoir plusieurs inscriptions pédagogiques actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées. 
 
@@ -67,16 +67,16 @@ Les attributs d'un niveau de compétence sont :
 - Un ensemble d'activité de mise en situation (le nombre d'activités liées à un niveau de compétence n'est pas limité)
 - Des apprentissages principaux travaillés dans le niveau (le nombre d'apprentissages principaux liés à un niveau de compétence n'est pas limité)
 - un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
- - en cours d'acquisition
- - Soumis pour évaluation  
- - non validé
- - validé
+ - en cours d'acquisition : statut par défaut d'une compétence affichée dans l'IHM
+ - Soumis pour évaluation  : statut déclenché de 3 façons 1 - par l'utilisateur apprenant qui soumet avant la date d'évaluation ses productions 2- par l'enseignant manuellement 3- automatiquement sur la base d'une fin de période atteinte.
+ - non validé : statut déclenché manuellement par un utilisateur enseignant autorisé
+ - validé: statut déclenché manuellement par un utilisateur enseignant autorisé
 - une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
 - une auto-évaluation apposée par l'utilisateur apprenant: son format correspond au même format choisi par l'enseignant
 - une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant
 - des enseignements associés et traités dans d'autres SI
-- des traces
-- une ou plusieurs analyses réflexives 
+- des traces | Nombre minimum : 0| Nombre maximum : 30| 
+- une ou plusieurs analyses réflexives | Nombre minimum : 0| Nombre maximum : 30| 
 
 Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
 
@@ -202,21 +202,20 @@ Les attributs d'une AMS :
 - des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
 - un ou plusieurs familles de situations rencontrées  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
 - un ou plusieurs niveaux de compétence liés | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 
-- Une période (date et heure de début et date et heure de fin)
+- Une période (date et heure de début et date et heure de fin); la date et l'heure de fin constituent la "date butoir" 
 - Un ensemble d'activités : il s'agit d'un découpage de l'AMS. La fonctionnalité est décrite plus bas. | Nombre minimum : 0| Nombre maximum : 10 
 - Des apprentissages principaux travaillés dans l'AMS : il s'agit de tout ou partie des apprentissages principaux rattachés aux compétences liées à l'AMS. 
 - un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
- - non initiée
- - en cours  
- - soumise
- - terminée
-- des enseignements associés et traités dans d'autres SI
-- des traces
-- une ou plusieurs analyses réflexives 
-[- une ou plusieurs évaluation des niveaux de compétence
-- une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
+ - non initiée : statut par défaut d'une AMS présente sur l'IHM
+ - en cours :   statut déclenché de 2 façons. 1- automatiquement, car la période est en cours (i.e. la date de début est passée) 2 - Si l'apprenant renseigne des éléments dans l'AMS.
+ - soumise : statut déclenché de 3 façons: 1 - par l'utilisateur apprenant qui soumet avant la date d'évaluation ses productions 2- par l'enseignant manuellement 3- automatiquement sur la base d'une fin de période atteinte.
+ - terminée : statut déclenché de 2 façons : 1 - automatiquement car la période est finie (i.e. la date de fin est passée) 2 - Si tous les résultats pour tous les niveaux de compétences sont publiés par les enseignants. 
+- des traces | Nombre minimum : 0| Nombre maximum : 30| 
+- une ou plusieurs analyses réflexives | Nombre minimum : 0| Nombre maximum : 30| 
+
+**[- une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
 - une auto-évaluation apposée par l'utilisateur apprenant: son format correspond au même format choisi par l'enseignant
-- une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant] A discuter TSO : je pense qu'il faut enlever ceci et partir du principe qu'il s'agit "d'un accès contextualisée" pour apposer UNE évaluation liée à un niveau de compétence, et du coup il manque une partie dans les pages compétences "les résultats dans les AMS" je pense
+- une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant] A discuter TSO : je pense qu'il faut enlever ceci et partir du principe qu'il s'agit "d'un accès contextualisée" pour apposer UNE évaluation liée à un niveau de compétence, et du coup il manque une partie dans les pages compétences "les résultats dans les AMS" je pense]**
 
 Une AMS n'est pas évaluée en tant que telle. Les enseignants évaluent les niveaux de compétence à travers de ces dernières. 
 
@@ -231,12 +230,23 @@ Les attributs d'une activité (au sein d'une AMS) :
 - des pièces jointes ajoutées par l'enseignant  | Nombre minimum : 0| Nombre maximum : 10
 - un ou plusieurs niveaux de compétence lié(s) : il s'agit de tout ou partie des niveaux de compétence rattachés à l'AMS. | Nombre minimum : 1| Nombre maximum : le nombre de niveaux de compétence travaillé dans l'AMS.
 - un ou plusieurs apprentissages principaux par niveau de compétence concernés par l'activité en particulier : il s'agit de tout ou partie des apprentissages principaux liés aux niveaux de compétence rattachés à l'AMS | Nombre minimum : 1| Nombre maximum : le nombre d'apprentissage principaux d'un niveaux de compétence travaillé dans l'AMS.
-- des traces déposées par l'apprenant dans le cadre de l'activité en question | Nombre minimum : 1| Nombre maximum : 10
+- des traces déposées par l'apprenant dans le cadre de l'activité en question | Nombre minimum : 0| Nombre maximum : 10
 - des commentaires enseignant | Taille du champs :
 
 
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
 
 ### Gestion des traces
+
+Dans la méthodologie de l'APC la notion de trace est fondamentale. Produite dans le cadre d'une activité de mise en situation ou lors d'une expérience personnelle (gérée dans l'entrée "construire mon projet de vie") ; il s'agit de tout document qui peut attester du développement d’une compétence. Mobilisée pour l'évaluation d'un niveau de compétence (directement ou indirectement - à travers une justification réflexive-) une trace devient une preuve. 
+Une trace qui n'a pas de valeur en tant que tel. Sa valeur est créée par son association à un niveau de compétence au travers d'une AMS ou d'une justification réflexive.
+
+Origine de la donnée : alimentation manuelle par un profil apprenant
+
+RG : Tout document servant de trace doit pouvoir être accueilli sur COFOLIO en stockage direct ou indirect (ex lien de redirection) 
+
+RG : 
+
+Eléments caractéristiques d'une trace : 
 
 
