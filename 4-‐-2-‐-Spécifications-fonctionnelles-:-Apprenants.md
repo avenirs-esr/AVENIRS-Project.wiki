@@ -54,6 +54,7 @@ RG : Dans le cas où les formations sont des établissements différents de l'ES
 Eléments caractéristiques d'une compétence APC : 
 
 Les attributs d'une compétence : 
+- un rattachement à une formation (provenance SI Scolarité)
 - un titre | Taille du champs : 
 - des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
 - des familles de situations à rencontrer  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
@@ -180,13 +181,15 @@ Apprenant | Gestion des compétences | [A créer] Consulter les familles de situ
 ### Gestion des Activités de Mise en Situation 
 
 Dans la méthodologie de l'APC l'apprenant développe ses compétences "visées par ma formation actuelle" à travers des Mises en situation, ou AMS (terme générique). Ces mises en situation sont prévues dans l'offre de formation. Elles peuvent être réalisées et encadrées par des enseignants (comme les Situation d'Apprentissage et d'évaluation, SAé - par exemple) ou par un enseignant et un professionnel externe à l'établissement (comme une Situation d'Apprentissage Professionnel, SAP - aussi plus communément appelée "stage en milieu professionnel"). 
+Les AMS sont travaillées seul ou en groupe. Le groupe peut être déterminé par l'enseignant ou autoformé par les apprenants. 
+Dans le cas où les AMS sont travaillées en groupe il est important que chaque apprenant ait les moyens de valoriser sa contribution personnelle au travail collectif. Le dépôt des preuves et l'évaluation étant individuels.
 Les AMS sont gérées dans l'entrée "Réussir ma formation". 
 
 Origine de la donnée : alimentation automatique depuis le SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
 
 RG : Seules les AMS rattachées aux niveaux de compétences des formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu.
 
-RG : Un apprenant peut avoir plusieurs inscriptions pédagogiques actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées. **[AMOA vérifier si dans l'US liste exhaustive des AMS elles sont classées par formation également]**
+RG : Un apprenant peut avoir plusieurs inscriptions pédagogiques actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des AMS travaillées. 
 
 RG : Dans le cas où les AMS sont rattachées à des établissements différents de l'ESR, COFOLIO consolide les informations de façon transparente.
 
@@ -194,25 +197,42 @@ Eléments caractéristiques d'une AMS en APC :
 
 Les attributs d'une AMS : 
 - un titre | Taille du champs : 
+- un descriptif | Taille du champs : 
+- des éléments associés : pièce jointe de format variable | Nombre minimum : 0| Nombre maximum : 30
 - des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
 - un ou plusieurs familles de situations rencontrées  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
 - un ou plusieurs niveaux de compétence liés | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 
 - Une période (date et heure de début et date et heure de fin)
-- Un ensemble d'activités  **REPRENDRE ICI**
-- Des apprentissages principaux travaillés dans l'AMS (A MODIFIER : le nombre d'apprentissages principaux liés à un niveau de compétence n'est pas limité) 
+- Un ensemble d'activités : il s'agit d'un découpage de l'AMS. La fonctionnalité est décrite plus bas. | Nombre minimum : 0| Nombre maximum : 10 
+- Des apprentissages principaux travaillés dans l'AMS : il s'agit de tout ou partie des apprentissages principaux rattachés aux compétences liées à l'AMS. 
 - un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
- - en cours d'acquisition
- - Soumis pour évaluation  
- - non validé
- - validé
-- une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
-- une auto-évaluation apposée par l'utilisateur apprenant: son format correspond au même format choisi par l'enseignant
-- une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant
+ - non initiée
+ - en cours  
+ - soumise
+ - terminée
 - des enseignements associés et traités dans d'autres SI
 - des traces
 - une ou plusieurs analyses réflexives 
+[- une ou plusieurs évaluation des niveaux de compétence
+- une évaluation apposée par l'équipe pédagogique (les formats d'évaluation sont définis par les enseignants) : une évaluation quantitative (sur 10, 20, ou 100, l'échelle est personnalisable par les enseignants) accompagnée d'un commentaire d'appréciation ou qualitative ("insuffisant", "à améliorer", "satisfaisant", "très satisfaisant", "excellent)
+- une auto-évaluation apposée par l'utilisateur apprenant: son format correspond au même format choisi par l'enseignant
+- une ou plusieurs évaluation(s) apposée(s) par des utilisateurs tiers interne(s) à l'établissement(pairs apprenants) ou externe(s) (maitre d'apprentissage) : son format correspond au même format choisi par l'enseignant] A discuter TSO : je pense qu'il faut enlever ceci et partir du principe qu'il s'agit "d'un accès contextualisée" pour apposer UNE évaluation liée à un niveau de compétence, et du coup il manque une partie dans les pages compétences "les résultats dans les AMS" je pense
 
-Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
+Une AMS n'est pas évaluée en tant que telle. Les enseignants évaluent les niveaux de compétence à travers de ces dernières. 
+
+Précisions sur le fonctionnement des "activités" à l'intérieur de l'"activité de mise en situation" 
+Pour chaque AMS, les activités peuvent être prévues pour être réalisées de façon séquentielle par l'enseignant (i.e. il faut avoir terminé la première activité pour accéder à la seconde) ou pas. 
+
+Les attributs d'une activité (au sein d'une AMS) : 
+- Un titre long  | Taille du champs : 
+- Un titre court  | Taille du champs : 
+- une consigne | Taille du champs :
+- une cardinalité (optionnel) 
+- des pièces jointes ajoutées par l'enseignant  | Nombre minimum : 0| Nombre maximum : 10
+- un ou plusieurs niveaux de compétence lié(s) : il s'agit de tout ou partie des niveaux de compétence rattachés à l'AMS. | Nombre minimum : 1| Nombre maximum : le nombre de niveaux de compétence travaillé dans l'AMS.
+- un ou plusieurs apprentissages principaux par niveau de compétence concernés par l'activité en particulier : il s'agit de tout ou partie des apprentissages principaux liés aux niveaux de compétence rattachés à l'AMS | Nombre minimum : 1| Nombre maximum : le nombre d'apprentissage principaux d'un niveaux de compétence travaillé dans l'AMS.
+- des traces déposées par l'apprenant dans le cadre de l'activité en question | Nombre minimum : 1| Nombre maximum : 10
+- des commentaires enseignant | Taille du champs :
 
 
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
