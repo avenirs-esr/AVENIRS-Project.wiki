@@ -1,5 +1,6 @@
 # Glossaire
 
+NB : Fichier source (réalisation de copier/coller) https://docs.google.com/spreadsheets/d/1aJwmIwr4UKHSOPJmh06l0Ut-LWCWI39JCNfeACZmbSw/edit?gid=0#gid=0 - ~~dernière version 11/07-2025~~
 ## A
 **Activité-de-Mise-en-Situation-(AMS)** : Activité pédagogique appuyée sur la réalisation d’une tâche authentique confiée aux étudiants pour entrainer le développement d’une ou plusieurs des compétences visées par la formation. Cette activité est organisée au sein du parcours de formation, soit « en cours » par un ou plusieurs enseignants (SAÉ*) soit en situation professionnelle par exemple lors d’un stage, d’une alternance, etc. (SAP*).
 
