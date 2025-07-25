@@ -239,14 +239,39 @@ Les attributs d'une activité (au sein d'une AMS) :
 ### Gestion des traces
 
 Dans la méthodologie de l'APC la notion de trace est fondamentale. Produite dans le cadre d'une activité de mise en situation ou lors d'une expérience personnelle (gérée dans l'entrée "construire mon projet de vie") ; il s'agit de tout document qui peut attester du développement d’une compétence. Mobilisée pour l'évaluation d'un niveau de compétence (directement ou indirectement - à travers une justification réflexive-) une trace devient une preuve. 
-Une trace qui n'a pas de valeur en tant que tel. Sa valeur est créée par son association à un niveau de compétence au travers d'une AMS ou d'une justification réflexive.
+Une trace qui n'a pas de valeur en tant que tel. Sa valeur est créée par son association à un niveau de compétence au travers d'une AMS, d'une justification réflexive, d'une compétence complémentaire (projet de vie) ou d'une expérience personnelle (projet de vie).
+Les traces sont gérées dans l'entrée "Mes outils".
 
 Origine de la donnée : alimentation manuelle par un profil apprenant
 
-RG : Tout document servant de trace doit pouvoir être accueilli sur COFOLIO en stockage direct ou indirect (ex lien de redirection) 
+RG : Tout document servant de trace doit pouvoir être accueilli sur COFOLIO en stockage direct ou indirect (ex : lien de redirection) 
 
-RG : 
+RG : L'apprenant ne peut enregistrer que des traces pour lesquelles il déclare qu'elles sont "authentiques et personnelles"
+
+RG : Toutes traces non associées est automatiquement supprimée au bout de 3 mois.
+
+RG : l'apprenant ne peut supprimer une trace qui est associée à une AMS  dont le statut est "soumise" ou "terminée" 
+
+RG : l'apprenant ne peut supprimer une trace qui est associée à un niveau de compétence dont le statut est "soumise pour évaluation", "validée" ou "non validé" 
 
 Eléments caractéristiques d'une trace : 
+- un titre| Taille du champs : 
+- une version : identifiant technique non visible de l'utilisateur
+- un format **[Est-ce qu'on prévoit de pouvoir de faire une recherche par type de format?]
+- une note personnelle (visible uniquement de l'apprenant)| Taille du champs :
+- des déclarations : d'authenticité, de possession (individuelle ou en groupe), d'utilisation de l'intelligence artificielle | Champs : toggle ON/OFF
+- un élément ajouté par l'apprenant constitutif de la trace| Nombre minimum : 1 |Formats possible **[A compléter par équipe tech]**
+- des associations à des éléments APC (niveaux de compétence, AMS) **[à voir avec métier / Polytech : EST-CE QU'ON DOIT POUVOIR ASSOCIER à UN APPRENTISSAGE PCPAL?]**
+- des associations à des éléments du projet de vie (compétences complémentaires, expériences personnelles) 
+- des tags (optionnel) 
+- un statut: 
+  - Non associé
+  - Associé à un élément du projet de vie 
+  - Associé à un élément APC 
 
+A noter : La trace est un élément central de l'évaluation. Il peut demander des feedbacks à son enseignant, ses pairs. Il peut être amené à modifier sa trace alors même qu'elle est mobilisée dans une AMS ou une justification réflexive dont le statut est "soumis pour évaluation" ou "terminée" car il souhaite la mobiliser ailleurs. Il y a donc un système de gestion des versions qui est mis en place. 
 
+Gestion des versions de la trace : 
+Toutes les traces associées à un élément soumis pour évaluation ou pour lequel l'évaluation est terminée ne peuvent être modifiées. Si l'apprenant souhaite modifier sa trace, le système génère une copie de la trace qui sera modifiable. La trace originale sera figée dans son état initial. Evitant ainsi des problématiques de fraude, ou de mauvais usage des traces. **[A REFLECHIR A COMMENT ON MATERIALISE CA EN TERME D'UI DANS LA BIBLIOTHEQUE]**
+
+**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
