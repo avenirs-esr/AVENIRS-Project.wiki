@@ -1,6 +1,6 @@
 # # Profil : Apprenant **[A faire valider par le métier]**
 
-[Profil Enseignant](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Profil-enseignant)
+[Profil Enseignant](https://github.com/avenirs-esr/AVENIRS-Project/wiki/4-%E2%80%90-2-%E2%80%90-Sp%C3%A9cifications-fonctionnelles-:-Profil-enseignant)
 
 [Glossaire](https://github.com/avenirs-esr/AVENIRS-Project/wiki/Glossaire.md)
 
