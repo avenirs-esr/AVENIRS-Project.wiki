@@ -10,4 +10,15 @@
 				
 Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur
 
-•	****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
+•	****Gestion des évaluations****	https://github.com/avenirs-esr/AVENIRS-Project/issues/42
+
+Gestion des évaluations : paramétrage, complétion, publication
+
+•	****Gestion des cohortes****	https://github.com/avenirs-esr/AVENIRS-Project/issues/43
+				
+Gestion des apprenants individuellement ou par groupe d'étudiants
+
+•	****Gestion des formations****	https://github.com/avenirs-esr/AVENIRS-Project/issues/44
+
+Paramétrer les formations, les compétences et AMS qui y sont rattachées
+
