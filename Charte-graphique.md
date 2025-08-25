@@ -73,8 +73,25 @@ Site de vérification d'accessibilité des contrastes : https://www.siegemedia.c
 
 # LES COMPOSANTS UI
 
-[à venir]
+L’interface utilisateur de COFOLIO repose sur un ensemble de composants standardisés, réutilisables et cohérents. Ces composants constituent la base du design system et garantissent une expérience homogène, intuitive et accessible sur l’ensemble de la plateforme.
 
+Chaque composant a un rôle précis (navigation, action, affichage d’information, mise en page) et répond à des règles fonctionnelles, ergonomiques et graphiques définies en amont. Leur bonne utilisation assure :
+* La cohérence visuelle : respect de la charte graphique et maintien d’une identité claire.
+* L’efficacité fonctionnelle : interactions compréhensibles, fluides et prévisibles pour l’utilisateur.
+* L’accessibilité : respect des bonnes pratiques (contraste, lisibilité, navigabilité clavier, lecteurs d’écran).
+* L’évolution constante : composants documentés, modulaires et réutilisables dans différents contextes.
+
+La documentation qui suit décrit en détail chacun de ces composants : leur rôle, leurs variantes, leurs propriétés, leur comportement, ainsi que leurs contraintes techniques et ergonomiques. Cette approche permet aux équipes de conception et de développement de partager une vision commune et d’assurer une continuité tout au long du cycle de vie du produit.
+
+**Nom : Bouton principal (Primary Button)**
+Description : Sert à déclencher une action principale sur une page (valider, sauvegarder, publier). Variantes :
+* Styles : Primary (fond coloré), Secondary (contour), Ghost (texte seul)
+* Tailles : Small, Medium, Large
+* États : Normal, Hover, Pressed, Disabled, Loading Propriétés : Texte obligatoire (max. 25 caractères, verbe d’action), Icône facultative à gauche. Comportement :
+* Clic = exécute l’action définie par le contexte (soumission, redirection, ouverture modale).
+* Si désactivé = aucune action, curseur non interactif.
+Contraintes : Responsive : s’adapte en largeur 100% sur mobile.
+Exemple visuel : [capture des 5 états du bouton].
 
 
 # LA BIBLIOTHÈQUE ICONOGRAPHIQUE
