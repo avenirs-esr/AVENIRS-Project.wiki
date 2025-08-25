@@ -22,13 +22,15 @@ Plusieurs versions sont disponibles. Le logo principal à utiliser est sur fond 
 
 La gamme principale se compose de bleus et de gris. L’interface est plutôt claire dans son ensemble avec des jeux de gris et des touches de bleu profond, notamment pour les boutons et les survols.
 
-_[Capture écran à venir]_
+<img width="752" height="342" alt="Capture d’écran 2025-08-25 à 11 48 11" src="https://github.com/user-attachments/assets/168e599a-c7ea-47b8-981b-e3e24fb364a0" />
+
 
 ## La gamme secondaire
 
 Afin de compléter cette gamme relativement sobre, 12 couleurs ont été définies pour accompagner la visibilité des compétences. Chaque couleur correspond à une compétence. L’association est prédéfinie en amont dans le code, il n’y a pas de personnalisation possible. Cette palette spécialement conçue pour les compétence repose sur 4 couleurs principales déclinées en 4 autres en ton clair et 4 dernières en ton foncé.
 
-_[Capture écran à venir]_
+<img width="750" height="210" alt="Capture d’écran 2025-08-25 à 11 48 18" src="https://github.com/user-attachments/assets/f9bd0cae-bccb-4dc7-8302-48eb48e09be8" />
+
 
 ## La gamme tertiaire
 
@@ -36,14 +38,12 @@ Une dernière gamme vient compléter les deux précédentes. Moins prédominante
 
 Ces couleurs se regroupent en deux tons pour deux types d’usages : il est possible d’utiliser le ton foncé en fond avec du texte blanc par-dessus (pour les notifications notamment) mais l’usage pré-requis est la bichromie ton sur ton. Ainsi, cette troisième palette permet d’offrir aux couleurs des deux premières palettes, un sous-ton. Elle embarque également d’autres nouvelles couleurs qui permettent de répondre aux nombreux statuts et badges disponibles dans l’interface. 
 
-_[Capture écran à venir]_
 
 ## Contrastes à respecter
 
 Les couleurs utilisées dans ce design system respectent les critères d’accessibilité définis par le RGAA. La majorité d’entre elles proviennent directement du DSFR, garantissant leur conformité et leur robustesse. Les nouvelles teintes ajoutées ont été conçues en respectant les normes de contraste (notamment les exigences équivalentes au critère 3.2.1 WCAG). Chaque combinaison de couleurs a été préalablement testée et validée afin d’assurer une lisibilité optimale et une accessibilité renforcée.
 
-_[Capture écran à venir + lien vers site de vérification des contrastes]_
-
+<img width="757" height="388" alt="Capture d’écran 2025-08-25 à 11 49 02" src="https://github.com/user-attachments/assets/2f4cb3ba-b91f-4e1d-a183-d9e7a3d5a67f" />
 
 
 # LA POLICE DE CARACTÈRES
