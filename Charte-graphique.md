@@ -45,6 +45,7 @@ Les couleurs utilisées dans ce design system respectent les critères d’acces
 
 <img width="757" height="388" alt="Capture d’écran 2025-08-25 à 11 49 02" src="https://github.com/user-attachments/assets/2f4cb3ba-b91f-4e1d-a183-d9e7a3d5a67f" />
 
+Site de vérification d'accessibilité des contrastes : https://www.siegemedia.com/contrast-ratio
 
 # LA POLICE DE CARACTÈRES
 
