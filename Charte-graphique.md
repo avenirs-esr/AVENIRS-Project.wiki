@@ -83,15 +83,17 @@ Chaque composant a un rôle précis (navigation, action, affichage d’informati
 
 La documentation qui suit décrit en détail chacun de ces composants : leur rôle, leurs variantes, leurs propriétés, leur comportement, ainsi que leurs contraintes techniques et ergonomiques. Cette approche permet aux équipes de conception et de développement de partager une vision commune et d’assurer une continuité tout au long du cycle de vie du produit.
 
-**Nom : Bouton principal (Primary Button)**
-Description : Sert à déclencher une action principale sur une page (valider, sauvegarder, publier). Variantes :
-* Styles : Primary (fond coloré), Secondary (contour), Ghost (texte seul)
-* Tailles : Small, Medium, Large
-* États : Normal, Hover, Pressed, Disabled, Loading Propriétés : Texte obligatoire (max. 25 caractères, verbe d’action), Icône facultative à gauche. Comportement :
+**Bouton principal (Primary Button)**
+* Description : Sert à déclencher une action principale sur une page (valider, sauvegarder, publier). Variantes :
+* Styles : 
+* Tailles : 
+* États : Enabled, Hover, Disabled
+Propriétés : Texte facultatif (max. 25 caractères, verbe d’action), Icône facultative à gauche, au moins un des deux éléments doit être présent. Issue à privilégier : utilisation texte + icône
+Comportement :
 * Clic = exécute l’action définie par le contexte (soumission, redirection, ouverture modale).
 * Si désactivé = aucune action, curseur non interactif.
-Contraintes : Responsive : s’adapte en largeur 100% sur mobile.
-Exemple visuel : [capture des 5 états du bouton].
+* Contraintes : Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
+* Exemple visuel : [capture des 5 états du bouton].
 
 
 # LA BIBLIOTHÈQUE ICONOGRAPHIQUE
