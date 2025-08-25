@@ -1,3 +1,14 @@
 Les spécifications suivantes définissent l’identité visuelle du projet ePortfolio COFOLIO. Elles garantissent une cohérence graphique dans l’interface, la communication et la documentation. Elles s’adressent aux développeurs, designers et contributeurs.
 
 Concernant la ligne graphique, le projet émanant d’une commande ministérielle et étant à destination du public, nous avons fait le choix d’utiliser le [Système de Design de l’état](https://www.systeme-de-design.gouv.fr/) comme base exploratoire. L’utilisation de ce référentiel nous permet de bénéficier d’un visuel familier et de confiance inspiré des outils gouvernementaux (marque de l’État). Pour autant, le lien n’est pas directement visible et l’influence permet une grande liberté de création, notamment dans les composants UI, créés spécialement pour les éléments COFOLIO. Enfin, ce choix permet surtout de répondre aux enjeux d’inclusion en garantissant un outil accessible, en cohérence avec la politique de l’école inclusive qui souhaite garantir une scolarisation de qualité pour tous les élèves, quels que soient leurs besoins spécifiques.
+
+# La bibliothèque des AMS
+
+COFOLIO intègre un outil complémentaire, pensé comme une « bibliothèque » indépendante mais étroitement liée à la plateforme principale. Cet outil constitue un espace de paramétrage et de création en collaboration, où l’utilisateur peut expérimenter et concevoir des activités dans un environnement de type bac à sable. Une fois finalisées, ces activités peuvent être publiées et rendues accessibles directement sur COFOLIO.
+
+Même si la bibliothèque est conçue comme une application distincte, elle reste entièrement cohérente avec le site : la charte graphique, l’expérience utilisateur et l’ergonomie sont identiques afin d’assurer une continuité visuelle et fonctionnelle. L’utilisateur doit avoir le sentiment de naviguer dans un même univers, qu’il se trouve sur le site ou dans l’outil.
+
+En termes de dépendances, le site et la bibliothèque communiquent entre eux mais ne s’emboîtent pas l’un dans l’autre :
+* COFOLIO représente la vitrine et l’espace de diffusion des activités publiées.
+* La bibliothèque constitue un module de création et de paramétrage, qui fonctionne de manière autonome mais dont les productions sont directement reliées à COFOLIO.
+Ainsi, l’outil vit par lui-même tout en étant partie intégrante de l’écosystème global. Cette articulation offre à l’utilisateur la flexibilité de travailler dans un espace dédié à la création, tout en retrouvant immédiatement ses productions intégrées dans COFOLIO, sans rupture d’expérience ni de cohérence visuelle.
