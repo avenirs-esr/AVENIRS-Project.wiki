@@ -1,0 +1,1 @@
+US-522: Test update wiki from project
