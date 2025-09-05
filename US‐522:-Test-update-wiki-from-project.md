@@ -21,7 +21,7 @@ US-522: Test update wiki from project
 | Apprenant | Gestion de mon projet de vie | Consulter le détail d'une compétence visées par une formation passée |  |
 | Apprenant | Gestion de mon projet de vie | Consulter le détail d'une expérience |  |
 | Apprenant | Gestion de mon projet de vie | Consulter le statut d'un niveau de compétence terminé depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées |  |
-| Apprenant | Gestion de mon projet de vie | Consulter une compétence provenant d'un autre référentiel que ROME 4.0 |  |
+| Apprenant | Gestion de mon projet de vie | Consulter une compétence provenant d'un autre référentiel que ROME 4.0 | [PROJET COFOLIO]: Créer des tableaux automatisés dans les spécifications fonctionnelles Profil Apprenant (test: v2 #395) |
 | Apprenant | Gestion de mon projet de vie | M'auto-positionner lors de l'ajout d'une compétence complémentaire |  |
 | Apprenant | Gestion de mon projet de vie | Naviguer sur la page "Bâtir mon projet" |  |
 | Apprenant | Gestion de mon projet de vie | Naviguer sur la page "Mon parcours" |  |
