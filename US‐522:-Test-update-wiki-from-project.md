@@ -33,3 +33,11 @@ Réalisation de bilans intermédiaires, pour jurys etc. Il s'agit de fonctionnal
 •	****Edition et partage de synthèses****	https://github.com/avenirs-esr/AVENIRS-Project/issues/9
  	
 Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, extract etc.)	
+
+
+
+Phase de tests :  
+<!-- US_TABLE_START -->
+<!-- US_TABLE_END -->
+
+
