@@ -11,7 +11,7 @@
 Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur
 
 <!-- US_TABLE_START_3 -->
-# Tableau de fonctionnalités de l'épic : **Gestion du profil**
+### Tableau de fonctionnalités de l'épic : **Gestion du profil**
 
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
