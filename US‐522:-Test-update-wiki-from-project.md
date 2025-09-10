@@ -13,10 +13,10 @@ Gestion du profil et des éléments relatifs à la personnalisation et l'individ
 <!-- US_TABLE_START_3 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Consultation du profil | Sprint 1 | 🟢 |  |
-| Apprenant | Modifier ma photo de couverture | Sprint 1 | 🟢 |  |
-| Apprenant | Modifier ma photo de profil | Sprint 1 | 🟢 |  |
-| Apprenant | Modifier mon profil | Sprint 1 | 🟢 |  |
+| Apprenant | Consultation du profil | — | 🟢 |  |
+| Apprenant | Modifier ma photo de couverture | — | 🟢 |  |
+| Apprenant | Modifier ma photo de profil | — | 🟢 |  |
+| Apprenant | Modifier mon profil | — | 🟢 |  |
 <!-- US_TABLE_END_3 -->
 
 •	****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
@@ -26,43 +26,43 @@ Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la form
 <!-- US_TABLE_START_4 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Ajouter une trace depuis la page évaluation d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter l’appréciation finale hors Cofolio depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter la composition du jury d'évaluation depuis la page évaluation d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter la page d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter la page évaluation d'une compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter la page progression d’une compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter le commentaire du jury depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter le détail d'une compétence visée par ma formation | Sprint 5 | ⚪️ |  |
-| Apprenant | Consulter le nombre d'activités de mise en situation rencontrées depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
-| Apprenant | Consulter le nombre de familles de situations rencontrées depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
-| Apprenant | Consulter le nombre de traces déposées depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
-| Apprenant | Consulter le statut d'un niveau de compétence depuis la page niveau d'une compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter le statut d'une AMS depuis une page niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter le statut de l'évaluation d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les AMS depuis la page d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les associations d'une AMS depuis la page d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les attendus depuis une page compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les autres échéances d'une AMS depuis la page d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les commentaires laissés par les membres du jury dans Cofolio depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les commentaires laissés par les membres du jury hors Cofolio depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les dates clés de mon évaluation finale depuis la page d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les dates clés des évaluations d'AMS depuis la page d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les documents déposés par le jury depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les enseignements associés depuis une page niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter les rendus depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
-| Apprenant | Consulter les statuts d'une compétence visée par ma ou mes formation(s) | Sprint 3 | 🟡 |  |
-| Apprenant | Consulter les traces déposées depuis une page niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter ma progression dans les niveaux d'une compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter ma sélection de traces pertinentes depuis la page évaluation d'un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter mes apprentissages principaux depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
-| Apprenant | Consulter mes apprentissages principaux depuis la page niveau d'une compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter mes résultats depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Démontrer mon niveau de compétence via l'analyse réflexive | undefined | ⚪️ |  |
-| Apprenant | Filtrer mes compétences | undefined | ⚪️ |  |
-| Apprenant | M'auto-évaluer dans un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Trier mes compétences  | Sprint 3 | 🟡 |  |
+| Apprenant | Ajouter une trace depuis la page évaluation d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter l’appréciation finale hors Cofolio depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter la composition du jury d'évaluation depuis la page évaluation d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter la page d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter la page évaluation d'une compétence | — | ⚪️ |  |
+| Apprenant | Consulter la page progression d’une compétence | — | ⚪️ |  |
+| Apprenant | Consulter le commentaire du jury depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter le détail d'une compétence visée par ma formation | — | ⚪️ |  |
+| Apprenant | Consulter le nombre d'activités de mise en situation rencontrées depuis l'encart "Ma progression dans les niveaux" | — | ⚪️ |  |
+| Apprenant | Consulter le nombre de familles de situations rencontrées depuis l'encart "Ma progression dans les niveaux" | — | ⚪️ |  |
+| Apprenant | Consulter le nombre de traces déposées depuis l'encart "Ma progression dans les niveaux" | — | ⚪️ |  |
+| Apprenant | Consulter le statut d'un niveau de compétence depuis la page niveau d'une compétence | — | ⚪️ |  |
+| Apprenant | Consulter le statut d'une AMS depuis une page niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter le statut de l'évaluation d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les AMS depuis la page d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les associations d'une AMS depuis la page d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les attendus depuis une page compétence | — | ⚪️ |  |
+| Apprenant | Consulter les autres échéances d'une AMS depuis la page d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les commentaires laissés par les membres du jury dans Cofolio depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les commentaires laissés par les membres du jury hors Cofolio depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les dates clés de mon évaluation finale depuis la page d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les dates clés des évaluations d'AMS depuis la page d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les documents déposés par le jury depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les enseignements associés depuis une page niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter les rendus depuis l'encart "Ma progression dans les niveaux" | — | ⚪️ |  |
+| Apprenant | Consulter les statuts d'une compétence visée par ma ou mes formation(s) | — | 🟡 |  |
+| Apprenant | Consulter les traces déposées depuis une page niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter ma progression dans les niveaux d'une compétence | — | ⚪️ |  |
+| Apprenant | Consulter ma sélection de traces pertinentes depuis la page évaluation d'un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Consulter mes apprentissages principaux depuis l'encart "Ma progression dans les niveaux" | — | ⚪️ |  |
+| Apprenant | Consulter mes apprentissages principaux depuis la page niveau d'une compétence | — | ⚪️ |  |
+| Apprenant | Consulter mes résultats depuis la page évaluation d’un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Démontrer mon niveau de compétence via l'analyse réflexive | — | ⚪️ |  |
+| Apprenant | Filtrer mes compétences | — | ⚪️ |  |
+| Apprenant | M'auto-évaluer dans un niveau de compétence | — | ⚪️ |  |
+| Apprenant | Trier mes compétences  | — | 🟡 |  |
 <!-- US_TABLE_END_4 -->
 	
 •	****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
@@ -72,14 +72,14 @@ Gestion des traces individuelles ou partagées de l'utilisateur. Une trace est u
 <!-- US_TABLE_START_5 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Ajouter une trace | Sprint 3 | 🟡 |  |
-| Apprenant | Associer une trace à une compétence depuis la bibliothèque de traces | Sprint 5 | ⚪️ |  |
-| Apprenant | Consulter le détail de la trace | Sprint 5 | ⚪️ |  |
-| Apprenant | Déclarer l'authenticité de ma trace | Sprint 3 | 🟡 |  |
-| Apprenant | Déclarer l'usage de l'IA | Sprint 3 | 🟡 |  |
-| Apprenant | Déclarer une production de groupe | Sprint 3 | 🟡 |  |
-| Apprenant | Modifier une trace | Sprint 5 | ⚪️ |  |
-| Apprenant | Rédiger un commentaire de trace dans une zone de texte dédiée | Sprint 3 | 🟡 |  |
+| Apprenant | Ajouter une trace | — | 🟡 |  |
+| Apprenant | Associer une trace à une compétence depuis la bibliothèque de traces | — | ⚪️ |  |
+| Apprenant | Consulter le détail de la trace | — | ⚪️ |  |
+| Apprenant | Déclarer l'authenticité de ma trace | — | 🟡 |  |
+| Apprenant | Déclarer l'usage de l'IA | — | 🟡 |  |
+| Apprenant | Déclarer une production de groupe | — | 🟡 |  |
+| Apprenant | Modifier une trace | — | ⚪️ |  |
+| Apprenant | Rédiger un commentaire de trace dans une zone de texte dédiée | — | 🟡 |  |
 <!-- US_TABLE_END_5 -->
 				
 •	****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
@@ -89,8 +89,8 @@ Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentis
 <!-- US_TABLE_START_6 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Consulter le détail d'une AMS | undefined | ⚪️ |  |
-| Apprenant | Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS | undefined | ⚪️ |  |
+| Apprenant | Consulter le détail d'une AMS | — | ⚪️ |  |
+| Apprenant | Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS | — | ⚪️ |  |
 <!-- US_TABLE_END_6 -->
 					
 •	****Gestion des pages libres****	https://github.com/avenirs-esr/AVENIRS-Project/issues/7
@@ -121,37 +121,37 @@ Phase de tests :
 <!-- US_TABLE_START_38 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Ajouter une compétence complémentaire | Sprint 3 | 🟡 |  |
-| Apprenant | Choisir le nombre de compétences APC affichées par page | Sprint 3 | 🟡 |  |
-| Apprenant | Choisir le nombre de compétences complémentaires affichées par page | Sprint 3 | 🟡 |  |
-| Apprenant | Consulter l'aide à la construction du projet | Sprint 3 | 🟡 |  |
-| Apprenant | Consulter la liste des Open badges | undefined | ⚪️ |  |
-| Apprenant | Consulter la liste exhaustive de mes compétences complémentaires | Sprint 3 | 🟡 |  |
-| Apprenant | Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées | Sprint 3 | 🟡 |  |
-| Apprenant | Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire | Sprint 3 | 🟢 |  |
-| Apprenant | Consulter le détail d'une compétence visées par une formation passée | undefined | ⚪️ |  |
-| Apprenant | Consulter le détail d'une expérience | undefined | ⚪️ |  |
-| Apprenant | Consulter le statut d'un niveau de compétence terminé depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées | undefined | ⚪️ |  |
-| Apprenant | Consulter une compétence provenant d'un autre référentiel que ROME 4.0 | undefined | ⚪️ |  |
-| Apprenant | M'auto-positionner lors de l'ajout d'une compétence complémentaire | Sprint 3 | 🟡 |  |
-| Apprenant | Naviguer sur la page "Bâtir mon projet" | Sprint 3 | 🟡 |  |
-| Apprenant | Naviguer sur la page "Mon parcours" | Sprint 3 | 🟡 |  |
+| Apprenant | Ajouter une compétence complémentaire | — | 🟡 |  |
+| Apprenant | Choisir le nombre de compétences APC affichées par page | — | 🟡 |  |
+| Apprenant | Choisir le nombre de compétences complémentaires affichées par page | — | 🟡 |  |
+| Apprenant | Consulter l'aide à la construction du projet | — | 🟡 |  |
+| Apprenant | Consulter la liste des Open badges | — | ⚪️ |  |
+| Apprenant | Consulter la liste exhaustive de mes compétences complémentaires | — | 🟡 |  |
+| Apprenant | Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées | — | 🟡 |  |
+| Apprenant | Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire | — | 🟢 |  |
+| Apprenant | Consulter le détail d'une compétence visées par une formation passée | — | ⚪️ |  |
+| Apprenant | Consulter le détail d'une expérience | — | ⚪️ |  |
+| Apprenant | Consulter le statut d'un niveau de compétence terminé depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées | — | ⚪️ |  |
+| Apprenant | Consulter une compétence provenant d'un autre référentiel que ROME 4.0 | — | ⚪️ |  |
+| Apprenant | M'auto-positionner lors de l'ajout d'une compétence complémentaire | — | 🟡 |  |
+| Apprenant | Naviguer sur la page "Bâtir mon projet" | — | 🟡 |  |
+| Apprenant | Naviguer sur la page "Mon parcours" | — | 🟡 |  |
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | "Widget" Consulter mes prochains évènements | undefined | ⚪️ |  |
-| Apprenant | Ajouter un widget | undefined | ⚪️ |  |
-| Apprenant | Consulter le header de mon COFOLIO d'apprenant | Sprint 1 | 🟢 |  |
-| Apprenant | Consulter ma messagerie contextualisée | undefined | ⚪️ |  |
-| Apprenant | Consulter mes prochains rendus depuis le planning de mes AMS | undefined | ⚪️ |  |
-| Apprenant | Personnaliser ma page d'accueil | undefined | ⚪️ |  |
-| Apprenant | Traduire mon portfolio dans une autre langue | undefined | ⚪️ |  |
+| Apprenant | "Widget" Consulter mes prochains évènements | — | ⚪️ |  |
+| Apprenant | Ajouter un widget | — | ⚪️ |  |
+| Apprenant | Consulter le header de mon COFOLIO d'apprenant | — | 🟢 |  |
+| Apprenant | Consulter ma messagerie contextualisée | — | ⚪️ |  |
+| Apprenant | Consulter mes prochains rendus depuis le planning de mes AMS | — | ⚪️ |  |
+| Apprenant | Personnaliser ma page d'accueil | — | ⚪️ |  |
+| Apprenant | Traduire mon portfolio dans une autre langue | — | ⚪️ |  |
 <!-- US_TABLE_END_67 -->
 
 <!-- US_TABLE_START_71 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Créer un endpoint pour récupération des compétences | Sprint 1 | 🟢 |  |
+| Apprenant | Créer un endpoint pour récupération des compétences | — | 🟢 |  |
 <!-- US_TABLE_END_71 -->
