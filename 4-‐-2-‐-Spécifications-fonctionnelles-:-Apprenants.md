@@ -16,7 +16,7 @@ Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la form
 	
 •	****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
 
-Gestion des traces individuelles ou partagées de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, il est normalement accompagné d'un écrit réflexif.	
+Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, elle est normalement mobilisée dans une justification réflexive (en APC ou dans le projet de vie)
 				
 •	****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
 
