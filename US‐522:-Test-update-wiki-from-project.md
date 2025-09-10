@@ -13,10 +13,10 @@ Gestion du profil et des éléments relatifs à la personnalisation et l'individ
 <!-- US_TABLE_START_3 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Consultation du profil | undefined | 🟢 |  |
-| Apprenant | Modifier ma photo de couverture | undefined | 🟢 |  |
-| Apprenant | Modifier ma photo de profil | undefined | 🟢 |  |
-| Apprenant | Modifier mon profil | undefined | 🟢 |  |
+| Apprenant | Consultation du profil | Sprint 1 | 🟢 |  |
+| Apprenant | Modifier ma photo de couverture | Sprint 1 | 🟢 |  |
+| Apprenant | Modifier ma photo de profil | Sprint 1 | 🟢 |  |
+| Apprenant | Modifier mon profil | Sprint 1 | 🟢 |  |
 <!-- US_TABLE_END_3 -->
 
 •	****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
@@ -34,7 +34,7 @@ Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la form
 | Apprenant | Consulter la page évaluation d'une compétence | undefined | ⚪️ |  |
 | Apprenant | Consulter la page progression d’une compétence | undefined | ⚪️ |  |
 | Apprenant | Consulter le commentaire du jury depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Consulter le détail d'une compétence visée par ma formation | undefined | ⚪️ |  |
+| Apprenant | Consulter le détail d'une compétence visée par ma formation | Sprint 5 | ⚪️ |  |
 | Apprenant | Consulter le nombre d'activités de mise en situation rencontrées depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
 | Apprenant | Consulter le nombre de familles de situations rencontrées depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
 | Apprenant | Consulter le nombre de traces déposées depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
@@ -52,7 +52,7 @@ Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la form
 | Apprenant | Consulter les documents déposés par le jury depuis la page évaluation d’un niveau de compétence | undefined | ⚪️ |  |
 | Apprenant | Consulter les enseignements associés depuis une page niveau de compétence | undefined | ⚪️ |  |
 | Apprenant | Consulter les rendus depuis l'encart "Ma progression dans les niveaux" | undefined | ⚪️ |  |
-| Apprenant | Consulter les statuts d'une compétence visée par ma ou mes formation(s) | undefined | 🟡 |  |
+| Apprenant | Consulter les statuts d'une compétence visée par ma ou mes formation(s) | Sprint 3 | 🟡 |  |
 | Apprenant | Consulter les traces déposées depuis une page niveau de compétence | undefined | ⚪️ |  |
 | Apprenant | Consulter ma progression dans les niveaux d'une compétence | undefined | ⚪️ |  |
 | Apprenant | Consulter ma sélection de traces pertinentes depuis la page évaluation d'un niveau de compétence | undefined | ⚪️ |  |
@@ -62,7 +62,7 @@ Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la form
 | Apprenant | Démontrer mon niveau de compétence via l'analyse réflexive | undefined | ⚪️ |  |
 | Apprenant | Filtrer mes compétences | undefined | ⚪️ |  |
 | Apprenant | M'auto-évaluer dans un niveau de compétence | undefined | ⚪️ |  |
-| Apprenant | Trier mes compétences  | undefined | 🟡 |  |
+| Apprenant | Trier mes compétences  | Sprint 3 | 🟡 |  |
 <!-- US_TABLE_END_4 -->
 	
 •	****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
@@ -72,14 +72,14 @@ Gestion des traces individuelles ou partagées de l'utilisateur. Une trace est u
 <!-- US_TABLE_START_5 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Ajouter une trace | undefined | 🟡 |  |
-| Apprenant | Associer une trace à une compétence depuis la bibliothèque de traces | undefined | ⚪️ |  |
-| Apprenant | Consulter le détail de la trace | undefined | ⚪️ |  |
-| Apprenant | Déclarer l'authenticité de ma trace | undefined | 🟡 |  |
-| Apprenant | Déclarer l'usage de l'IA | undefined | 🟡 |  |
-| Apprenant | Déclarer une production de groupe | undefined | 🟡 |  |
-| Apprenant | Modifier une trace | undefined | ⚪️ |  |
-| Apprenant | Rédiger un commentaire de trace dans une zone de texte dédiée | undefined | 🟡 |  |
+| Apprenant | Ajouter une trace | Sprint 3 | 🟡 |  |
+| Apprenant | Associer une trace à une compétence depuis la bibliothèque de traces | Sprint 5 | ⚪️ |  |
+| Apprenant | Consulter le détail de la trace | Sprint 5 | ⚪️ |  |
+| Apprenant | Déclarer l'authenticité de ma trace | Sprint 3 | 🟡 |  |
+| Apprenant | Déclarer l'usage de l'IA | Sprint 3 | 🟡 |  |
+| Apprenant | Déclarer une production de groupe | Sprint 3 | 🟡 |  |
+| Apprenant | Modifier une trace | Sprint 5 | ⚪️ |  |
+| Apprenant | Rédiger un commentaire de trace dans une zone de texte dédiée | Sprint 3 | 🟡 |  |
 <!-- US_TABLE_END_5 -->
 				
 •	****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
@@ -121,21 +121,21 @@ Phase de tests :
 <!-- US_TABLE_START_38 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Ajouter une compétence complémentaire | undefined | 🟡 |  |
-| Apprenant | Choisir le nombre de compétences APC affichées par page | undefined | 🟡 |  |
-| Apprenant | Choisir le nombre de compétences complémentaires affichées par page | undefined | 🟡 |  |
-| Apprenant | Consulter l'aide à la construction du projet | undefined | 🟡 |  |
+| Apprenant | Ajouter une compétence complémentaire | Sprint 3 | 🟡 |  |
+| Apprenant | Choisir le nombre de compétences APC affichées par page | Sprint 3 | 🟡 |  |
+| Apprenant | Choisir le nombre de compétences complémentaires affichées par page | Sprint 3 | 🟡 |  |
+| Apprenant | Consulter l'aide à la construction du projet | Sprint 3 | 🟡 |  |
 | Apprenant | Consulter la liste des Open badges | undefined | ⚪️ |  |
-| Apprenant | Consulter la liste exhaustive de mes compétences complémentaires | undefined | 🟡 |  |
-| Apprenant | Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées | undefined | 🟡 |  |
-| Apprenant | Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire | undefined | 🟢 |  |
+| Apprenant | Consulter la liste exhaustive de mes compétences complémentaires | Sprint 3 | 🟡 |  |
+| Apprenant | Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées | Sprint 3 | 🟡 |  |
+| Apprenant | Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire | Sprint 3 | 🟢 |  |
 | Apprenant | Consulter le détail d'une compétence visées par une formation passée | undefined | ⚪️ |  |
 | Apprenant | Consulter le détail d'une expérience | undefined | ⚪️ |  |
 | Apprenant | Consulter le statut d'un niveau de compétence terminé depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées | undefined | ⚪️ |  |
 | Apprenant | Consulter une compétence provenant d'un autre référentiel que ROME 4.0 | undefined | ⚪️ |  |
-| Apprenant | M'auto-positionner lors de l'ajout d'une compétence complémentaire | undefined | 🟡 |  |
-| Apprenant | Naviguer sur la page "Bâtir mon projet" | undefined | 🟡 |  |
-| Apprenant | Naviguer sur la page "Mon parcours" | undefined | 🟡 |  |
+| Apprenant | M'auto-positionner lors de l'ajout d'une compétence complémentaire | Sprint 3 | 🟡 |  |
+| Apprenant | Naviguer sur la page "Bâtir mon projet" | Sprint 3 | 🟡 |  |
+| Apprenant | Naviguer sur la page "Mon parcours" | Sprint 3 | 🟡 |  |
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
@@ -143,7 +143,7 @@ Phase de tests :
 |---|---|:--:|:--:|---|
 | Apprenant | "Widget" Consulter mes prochains évènements | undefined | ⚪️ |  |
 | Apprenant | Ajouter un widget | undefined | ⚪️ |  |
-| Apprenant | Consulter le header de mon COFOLIO d'apprenant | undefined | 🟢 |  |
+| Apprenant | Consulter le header de mon COFOLIO d'apprenant | Sprint 1 | 🟢 |  |
 | Apprenant | Consulter ma messagerie contextualisée | undefined | ⚪️ |  |
 | Apprenant | Consulter mes prochains rendus depuis le planning de mes AMS | undefined | ⚪️ |  |
 | Apprenant | Personnaliser ma page d'accueil | undefined | ⚪️ |  |
@@ -153,5 +153,5 @@ Phase de tests :
 <!-- US_TABLE_START_71 -->
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | Créer un endpoint pour récupération des compétences | undefined | 🟢 |  |
+| Apprenant | Créer un endpoint pour récupération des compétences | Sprint 1 | 🟢 |  |
 <!-- US_TABLE_END_71 -->
