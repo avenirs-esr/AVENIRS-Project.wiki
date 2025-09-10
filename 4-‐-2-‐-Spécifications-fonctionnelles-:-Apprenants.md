@@ -10,29 +10,50 @@
 				
 Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur
 
+<!-- US_TABLE_START_3 -->
+<!-- US_TABLE_END_3 -->
+
 •	****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
 
 Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir.	
+
+<!-- US_TABLE_START_4 -->
+<!-- US_TABLE_END_4 -->
 	
 •	****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
 
 Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, elle est normalement mobilisée dans une justification réflexive (en APC ou dans le projet de vie)
+
+<!-- US_TABLE_START_5 -->
+<!-- US_TABLE_END_5 -->
 				
 •	****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
 
 Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentissage et d'Evaluation (SAé), Situation d'Apprentissage Professionnelle (SAP) etc.
+
+<!-- US_TABLE_START_6 -->
+<!-- US_TABLE_END_6 -->
 					
 •	****Gestion des pages libres****	https://github.com/avenirs-esr/AVENIRS-Project/issues/7
 
 Les pages libres sont des zones de rédaction, consultation, cocréation de réflexions plus ou moins abouties	
+
+<!-- US_TABLE_START_7 -->
+<!-- US_TABLE_END_7 -->
 				
 •	****Réalisation de bilans****	https://github.com/avenirs-esr/AVENIRS-Project/issues/8 
 
-Réalisation de bilans intermédiaires, pour jurys etc. Il s'agit de fonctionnalités invitant à la prise de recul global mêlant compétences APC ET compétences extra scolaire aussi parfois appelées "complémentaires" ou "personnalisées".		[A VOIR SI ON GARDE]	
+Réalisation de bilans intermédiaires, pour jurys etc. Il s'agit de fonctionnalités invitant à la prise de recul global mêlant compétences APC ET compétences extra scolaire aussi parfois appelées "complémentaires" ou "personnalisées".		[A VOIR SI ON GARDE]
+
+<!-- US_TABLE_START_8 -->
+<!-- US_TABLE_END_8 -->	
 
 •	****Edition et partage de synthèses****	https://github.com/avenirs-esr/AVENIRS-Project/issues/9
  	
 Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, extract etc.)	
+
+<!-- US_TABLE_START_9 -->
+<!-- US_TABLE_END_9 -->
 
 ## ****Description des fonctionnalités (Users Stories)****
 
