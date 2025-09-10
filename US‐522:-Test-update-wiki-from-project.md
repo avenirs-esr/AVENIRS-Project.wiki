@@ -11,6 +11,8 @@
 Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur
 
 <!-- US_TABLE_START_3 -->
+# Tableau de fonctionnalités de l'épic : **Gestion du profil**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
@@ -26,6 +28,8 @@ Gestion du profil et des éléments relatifs à la personnalisation et l'individ
 Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir.	
 
 <!-- US_TABLE_START_4 -->
+# Tableau de fonctionnalités de l'épic : **Gestion des compétences**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
@@ -74,6 +78,8 @@ Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la form
 Gestion des traces individuelles ou partagées de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, il est normalement accompagné d'un écrit réflexif.	
 
 <!-- US_TABLE_START_5 -->
+# Tableau de fonctionnalités de l'épic : **Gestion des traces**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
@@ -93,6 +99,8 @@ Gestion des traces individuelles ou partagées de l'utilisateur. Une trace est u
 Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentissage et d'Evaluation (SAé), Situation d'Apprentissage Professionnelle (SAP) etc.
 
 <!-- US_TABLE_START_6 -->
+# Tableau de fonctionnalités de l'épic : **Gestion des Activités de Mises en Situations (AMS)**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
@@ -127,6 +135,8 @@ Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, e
 Phase de tests :  
 
 <!-- US_TABLE_START_38 -->
+# Tableau de fonctionnalités de l'épic : **Gestion de mon projet de vie**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
@@ -149,6 +159,8 @@ Phase de tests :
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
+# Tableau de fonctionnalités de l'épic : **Eléments communs (plateforme)**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
@@ -163,6 +175,8 @@ Phase de tests :
 <!-- US_TABLE_END_67 -->
 
 <!-- US_TABLE_START_71 -->
+# Tableau de fonctionnalités de l'épic : **Epic #71**
+
 *Légende :* 🟢 Terminé · 🟡 En cours/Review/Recette · ⚪️ À faire · 🔴 Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
