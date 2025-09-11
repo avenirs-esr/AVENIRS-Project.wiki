@@ -11,17 +11,17 @@
 Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur
 
 
-•	****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
+•	[⇩](#gestion-des-compétences) ****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
 
 Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir.	
 
 	
-•	****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
+•	[⇩](#gestion-des-traces) ****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
 
 Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, elle est normalement mobilisée dans une justification réflexive (en APC ou dans le projet de vie)
 
 				
-•	****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
+•	[⇩](#gestion-des-activités-de-mise-en-situations) ****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
 
 Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentissage et d'Evaluation (SAé), Situation d'Apprentissage Professionnelle (SAP) etc.
 
@@ -94,7 +94,7 @@ Par abus de langage souvent il peut être fait mention d'une compétence au lieu
 <!-- US_TABLE_END_4 -->
 
 
-### Gestion des Activités de Mise en Situation 
+### Gestion des Activités de Mise en Situation
 
 Dans la méthodologie de l'APC l'apprenant développe ses compétences "visées par ma formation actuelle" à travers des Mises en situation, ou AMS (terme générique). Ces mises en situation sont prévues dans l'offre de formation. Elles peuvent être réalisées et encadrées par des enseignants (comme les Situation d'Apprentissage et d'évaluation, SAé - par exemple) ou par un enseignant et un professionnel externe à l'établissement (comme une Situation d'Apprentissage Professionnel, SAP - aussi plus communément appelée "stage en milieu professionnel"). 
 Les AMS sont travaillées seul ou en groupe. Le groupe peut être déterminé par l'enseignant ou autoformé par les apprenants. 
