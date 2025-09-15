@@ -13,7 +13,7 @@ Gestion du profil et des éléments relatifs à la personnalisation et l'individ
 
 •	[⇩](#gestion-des-compétences) ****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
 
-Gestion des "compétences APC" c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir.	
+Gestion des "compétences APC" et c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir ainsi que des compétences "déclarées" par l'utilisateur
 
 	
 •	[⇩](#gestion-des-traces) ****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
@@ -25,6 +25,9 @@ Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une 
 
 Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentissage et d'Evaluation (SAé), Situation d'Apprentissage Professionnelle (SAP) etc.
 
+•	[⇩](#gestion-des-formations) ****Gestion des formations****	https://github.com/avenirs-esr/AVENIRS-Project/issues/574
+
+Gestion des formations auxquelles l'apprenant a été et est actuellement inscrit qu'elles soient en APC ou déclarées. 
 					
 •	****Gestion des pages libres****	https://github.com/avenirs-esr/AVENIRS-Project/issues/7
 
