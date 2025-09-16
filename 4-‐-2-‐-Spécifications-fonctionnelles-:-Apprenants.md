@@ -316,7 +316,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 <!-- US_TABLE_END_3 -->
 
 <!-- US_TABLE_START_38 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion de mon projet de vie](https://github.com/avenirs-esr/AVENIRS-Project/issues/38)**
+#### Tableau de fonctionnalités de l'épic : **[Construire son projet de vie](https://github.com/avenirs-esr/AVENIRS-Project/issues/38)**
 
 *Légende :* ✅ Terminé · ⏳ En cours/Review/Recette · 📝 À faire · ❌ Won’t do
 
