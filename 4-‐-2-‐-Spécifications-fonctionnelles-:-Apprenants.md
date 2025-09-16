@@ -28,6 +28,14 @@ Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentis
 •	[⇩](#gestion-des-formations) ****Gestion des formations****	https://github.com/avenirs-esr/AVENIRS-Project/issues/574
 
 Gestion des formations auxquelles l'apprenant a été et est actuellement inscrit qu'elles soient en APC ou déclarées. 
+
+•	[⇩](#gestion-des-expériences) ****Gestion des expériences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/584
+
+Gestion des formations auxquelles l'apprenant a été et est actuellement inscrit qu'elles soient en APC ou déclarées. 
+
+•	[⇩](#construire-son-projet-de-vie) ****Construire son projet de vie****	https://github.com/avenirs-esr/AVENIRS-Project/issues/38
+
+Ensemble des fonctionnalités du permettant l'introspection, la prise de recul concernant son "projet de vie" : mon parcours, me connaitre, mes futurs possibles, mes trajectoires.
 					
 •	****Gestion des pages libres****	https://github.com/avenirs-esr/AVENIRS-Project/issues/7
 
