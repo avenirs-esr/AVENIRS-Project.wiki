@@ -53,7 +53,7 @@ Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, e
 Dans la méthodologie de l'APC l'apprenant a des compétences "visées par ma formation actuelle" et des compétences dites complémentaires. Les premières font l'objet d'une évaluation et d'un suivi par les enseignants, il doit les développer et réussir à atteindre un niveau satisfaisant. 
 Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et sont également rattachées cette EPIC. 
 
-**compétences APC**
+**Compétences APC**
 
 Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation" puis dans le sous menu "mes compétences".
  
