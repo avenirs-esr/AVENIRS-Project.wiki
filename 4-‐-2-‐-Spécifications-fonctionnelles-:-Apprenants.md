@@ -53,7 +53,8 @@ Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, e
 Dans la méthodologie de l'APC l'apprenant a des compétences "visées par ma formation actuelle" et des compétences dites complémentaires. Les premières font l'objet d'une évaluation et d'un suivi par les enseignants, il doit les développer et réussir à atteindre un niveau satisfaisant. 
 Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et sont également rattachées cette EPIC. 
 
-#compétences APC#
+**compétences APC**
+
 Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation" puis dans le sous menu "mes compétences".
  
 Origine de la donnée : alimentation automatique depuis le SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
@@ -95,7 +96,8 @@ Les attributs d'un niveau de compétence sont :
 
 Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
 
-#Compétences déclarées#
+**Compétences déclarées**
+
 Les compétences déclarées sont gérées dans l'entrée du menu "Construire mon projet de vie" puis dans le sous menu "toutes mes compétences" dans l'onglet "mes compétences et badges déclarés" 
 
 Origine de la donnée : import via les référentiels COFOLIO et/ou établissement disponibles
