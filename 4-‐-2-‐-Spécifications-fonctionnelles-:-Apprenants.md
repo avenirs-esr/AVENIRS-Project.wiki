@@ -41,12 +41,6 @@ Ensemble des fonctionnalités du permettant l'introspection, la prise de recul c
 
 Les pages libres sont des zones de rédaction, consultation, cocréation de réflexions plus ou moins abouties	
 
-				
-•	****Réalisation de bilans****	https://github.com/avenirs-esr/AVENIRS-Project/issues/8 
-
-Réalisation de bilans intermédiaires, pour jurys etc. Il s'agit de fonctionnalités invitant à la prise de recul global mêlant compétences APC ET compétences extra scolaire aussi parfois appelées "complémentaires" ou "personnalisées".		[A VOIR SI ON GARDE]
-	
-
 •	****Edition et partage de synthèses****	https://github.com/avenirs-esr/AVENIRS-Project/issues/9
  	
 Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, extract etc.)	
@@ -57,13 +51,16 @@ Ensemble de fonctionnalités permettant l'édition de synthèse (CV, rapports, e
 ### Gestion des compétences 
 
 Dans la méthodologie de l'APC l'apprenant a des compétences "visées par ma formation actuelle" et des compétences dites complémentaires. Les premières font l'objet d'une évaluation et d'un suivi par les enseignants, il doit les développer et réussir à atteindre un niveau satisfaisant. 
-Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et rattachées à l'EPIC "Gestion du projet de vie". 
+Les compétences complémentaires, qui sont laissées à la discrétion de l'étudiant, sont quant à elles gérées dans l'entrée menu "Construire mon projet de vie" et sont également rattachées cette EPIC. 
 
+#compétences APC#
 Les compétences APC sont gérées dans l'entrée du menu "Réussir ma formation" puis dans le sous menu "mes compétences".
  
 Origine de la donnée : alimentation automatique depuis le SI Scolarité ou alimentation manuelle par un autre profil établissement (ex: Enseignant, Ingénieur pédagogique etc.) 
 
 RG : Seules les compétences rattachées aux formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique active sont présentes dans ce sous-menu ET disposant d'une période en cours ou terminées sont visibles dans COFOLIO
+
+RG : Les compétences rattachées aux formations travaillées en APC pour lesquelles l'apprenant a une inscription pédagogique inactive/terminée sont présentes dans le sous-menu "toutes mes compétences" dans l'onglet "mes compétences vérifiées"
 
 RG : Un apprenant peut avoir plusieurs inscriptions pédagogiques actives et suivre plusieurs formations auquel cas pour chaque formation il aura une liste des compétences travaillées. 
 
@@ -98,6 +95,31 @@ Les attributs d'un niveau de compétence sont :
 
 Par abus de langage souvent il peut être fait mention d'une compétence au lieu du niveau de compétence. Les deux objets existants dans COFOLIO la vigilance est de mise. 
 
+#Compétences déclarées#
+Les compétences déclarées sont gérées dans l'entrée du menu "Construire mon projet de vie" puis dans le sous menu "toutes mes compétences" dans l'onglet "mes compétences et badges déclarés" 
+
+Origine de la donnée : import via les référentiels COFOLIO et/ou établissement disponibles
+
+Liste des référentiels COFOLIO : 
+- ROME 4.0 (via API)
+- Compétences psycho-sociales (à valider avec le GT COFOLIO Projet de vie) (intégration à venir) 
+- Compétences à s'orienter (Collège) (intégration à venir) 
+- Compétences à s'orienter (Lycée) (intégration à venir) 
+- Compétences du XXIe Siècle (intégration à venir) 
+https://www.onisep.fr/avenir-s/accompagner-les-eleves/ressource
+s/encourager-vos-eleves-a-decouvrir-les-competences-a-s-orient
+er-et-du-xxi-siecle
+
+RG : Pour chaque compétence ajoutée l'apprenant peut s'autopositionner via une échelle personnalisable par les établissements. COFOLIO propose une échelle par défaut.
+
+Les attributs d'une compétence varient d'un référentiel à l'autre. 
+
+Attributs affichés d'une compétences ROME 4.0  : 
+- L'enjeu 
+- L'objectif
+- La macro-compétence de rattachement 
+- Le titre de la compétence
+- L'appartenance au ROME 4.0 (badge présent) 
 
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
 
