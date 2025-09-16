@@ -121,7 +121,7 @@ Attributs affichés d'une compétences ROME 4.0  :
 - Le titre de la compétence
 - L'appartenance au ROME 4.0 (badge présent) 
 
-**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
+**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC et des compétences déclarées** 
 
 <!-- US_TABLE_START_4 -->
 #### Tableau de fonctionnalités de l'épic : **[Gestion des compétences](https://github.com/avenirs-esr/AVENIRS-Project/issues/4)**
@@ -226,7 +226,7 @@ Les attributs d'une activité (au sein d'une AMS) :
 - des commentaires enseignant | Taille du champs :
 
 
-**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC** 
+**Tableau récapitulatif des fonctionnalités fines relatives à la gestion des Activités de Mises en Situations (AMS)** 
 
 <!-- US_TABLE_START_6 -->
 #### Tableau de fonctionnalités de l'épic : **[Gestion des Activités de Mises en Situations (AMS)](https://github.com/avenirs-esr/AVENIRS-Project/issues/6)**
@@ -243,16 +243,16 @@ Les attributs d'une activité (au sein d'une AMS) :
 ### Gestion des traces
 
 Dans la méthodologie de l'APC la notion de trace est fondamentale. Produite dans le cadre d'une activité de mise en situation ou lors d'une expérience professionnelle, personnelle (gérées dans l'entrée "construire mon projet de vie") ; il s'agit de tout document qui peut attester du développement d’une compétence. Mobilisée pour l'évaluation d'un niveau de compétence (directement ou indirectement - à travers une justification réflexive-) une trace devient une preuve. 
-Une trace qui n'a pas de valeur en tant que telle. Sa valeur est créée par son association à un niveau de compétence au travers d'une AMS, d'une justification réflexive, d'une compétence complémentaire (projet de vie) ou d'une expérience professionnelle ou personnelle (projet de vie).
+Une trace n'a pas de valeur en tant que telle. Sa valeur est créée par son association à un niveau de compétence au travers d'une AMS, d'une justification réflexive, d'une compétence déclarée (projet de vie) ou d'une expérience professionnelle ou personnelle (projet de vie).
 Les traces sont gérées dans l'entrée "Mes outils".
 
 Origine de la donnée : alimentation manuelle par un profil apprenant
 
 RG : Tout document servant de trace doit pouvoir être accueilli sur COFOLIO en stockage direct ou indirect (ex : lien de redirection) 
 
-RG : L'apprenant ne peut enregistrer avec association que des traces pour lesquelles il déclare qu'elles sont "authentiques et personnelles"
+RG : L'apprenant ne peut enregistrer, avec association à un objet de l'APC (compétences APC, mise en situation), que des traces pour lesquelles il déclare qu'elles sont "authentiques et personnelles. (TSO : règle de gestion à vérifier car dans la mesure où un badge, une recommandation ou toute autre document peut être utilisé comme trace alors il faut peut être enlever le blocage d'enregistrement si la production n'est pas authentique et personnelle) 
 
-RG : Toutes traces non associées est automatiquement supprimée au bout de 3 mois.
+RG : Toutes traces non associées est automatiquement supprimée au bout de 3 mois (délai modifiable).
 
 RG : l'apprenant ne peut supprimer une trace qui est associée à une AMS  dont le statut est "soumise" ou "terminée" 
 
