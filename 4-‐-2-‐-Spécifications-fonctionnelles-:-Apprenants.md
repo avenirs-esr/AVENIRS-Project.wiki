@@ -108,8 +108,7 @@ Liste des référentiels COFOLIO :
 - Compétences à s'orienter (Collège) (intégration à venir) 
 - Compétences à s'orienter (Lycée) (intégration à venir) 
 - Compétences du XXIe Siècle (intégration à venir) 
-https://www.onisep.fr/avenir-s/accompagner-les-eleves/ressource
-s/encourager-vos-eleves-a-decouvrir-les-competences-a-s-orient
+https://www.onisep.fr/avenir-s/accompagner-les-eleves/ressources/encourager-vos-eleves-a-decouvrir-les-competences-a-s-orient
 er-et-du-xxi-siecle
 
 RG : Pour chaque compétence ajoutée l'apprenant peut s'autopositionner via une échelle personnalisable par les établissements. COFOLIO propose une échelle par défaut.
