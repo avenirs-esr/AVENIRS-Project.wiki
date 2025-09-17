@@ -349,15 +349,12 @@ Pour construire son projet de vie l'apprenant aura besoin de prendre du recul su
 
 Origine de la donnée : importer depuis un ou plusieurs SI externe 
 
-RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette section (à voir avec le GT COFOLIO si une zone de commentaire / note personnelle doit tout de même être ajoutée + possibilité de mettre une PJ ?) TSO A POURSUIVRE ICI <<<<<<<<<<<<<<<<<<<<<<<
+RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette section (à voir avec le GT COFOLIO si une zone de commentaire / note personnelle doit tout de même être ajoutée + possibilité de mettre une PJ ?) 
 
-Attributs d'une formation vérifiée
+Attributs d'une expérience vérifiée
 - un titre | Taille du champs : 
-- des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
-- des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
 - une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
-- un statut : un statut est exclusif et évolutif (CAS METIER/TECHNIQUE A ETUDIER : j'ajoute une formation encadrée par un organisme de formation reconnu, la période est en cours et/ou le statut est "en cours" quelle mécanique met on en place avec le SI maitre pour que le statut soit mis à jour) 
-- une évaluation (facultatif) 
+
 
 RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
 
