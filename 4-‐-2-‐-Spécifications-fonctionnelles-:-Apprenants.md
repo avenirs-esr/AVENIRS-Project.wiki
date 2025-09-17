@@ -8,17 +8,17 @@
 
 •	****Gestion du profil****	https://github.com/avenirs-esr/AVENIRS-Project/issues/3 
 				
-Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur
+Gestion du profil et des éléments relatifs à la personnalisation et l'individualité d'un utilisateur.
 
 
 •	[⇩](#gestion-des-compétences) ****Gestion des compétences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/4	
 
-Gestion des "compétences APC" et c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir ainsi que des compétences "déclarées" par l'utilisateur
+Gestion des "compétences APC" et c'est-à-dire celles qui sont visées par la formation de l'utilisateur et qu'il DOIT suivre et réussir ainsi que des compétences "déclarées" par l'utilisateur.
 
 	
 •	[⇩](#gestion-des-traces) ****Gestion des traces****	https://github.com/avenirs-esr/AVENIRS-Project/issues/5 
 
-Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, elle est normalement mobilisée dans une justification réflexive (en APC ou dans le projet de vie)
+Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, elle est normalement mobilisée dans une justification réflexive (en APC ou dans le projet de vie).
 
 				
 •	[⇩](#gestion-des-activités-de-mise-en-situations) ****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
@@ -31,7 +31,7 @@ Gestion des formations auxquelles l'apprenant a été et est actuellement inscri
 
 •	[⇩](#gestion-des-expériences) ****Gestion des expériences****	https://github.com/avenirs-esr/AVENIRS-Project/issues/584
 
-Gestion des formations auxquelles l'apprenant a été et est actuellement inscrit qu'elles soient en APC ou déclarées. 
+Gestion des expériences professionnelles et/ou personnelles de l'apprenant.
 
 •	[⇩](#construire-son-projet-de-vie) ****Construire son projet de vie****	https://github.com/avenirs-esr/AVENIRS-Project/issues/38
 
@@ -298,7 +298,96 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | ⏳ |  |
 <!-- US_TABLE_END_5 -->
 
-### New EPIC
+### Gestion des formations 
+
+Pour construire son projet de vie l'apprenant aura besoin de prendre du recul sur les formations réalisées durant son parcours. Il s'agit des formations auxquelles l'utilisateur a été inscrit ou est encore inscrit. COFOLIO peut accueillir deux types de formations. Des formations "vérifiées" et des formations "déclarées" ; les premières devront être "importées" via un autre SI tandis que les secondes sont renseignées manuellement par l'utilisateur. A noter qu'il sera possible qu'une formation "déclarée" devienne "vérifiée" si l'organisme/établissement qui la propose est reconnus par l'ESR et réalise les travaux nécessaires pour se connecter à COFOLIO (ou à un intermédiaire comme Mon Compte Formation auquel COFOLIO sera connecté), l'utilisateur devra alors aller dans la section "formations vérifiées" et l'importer.
+
+**Formations vérifiées** 
+
+Origine de la donnée : importer depuis un ou plusieurs SI externe
+
+RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette section (à voir avec le GT COFOLIO si une zone de commentaire / note personnelle doit tout de même être ajoutée + possibilité de mettre une PJ pour mettre un diplôme ?) 
+
+Attributs d'une formation vérifiée
+- un titre | Taille du champs : 
+- des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
+- un statut : un statut est exclusif et évolutif (CAS METIER/TECHNIQUE A ETUDIER : j'ajoute une formation encadrée par un organisme de formation reconnu, la période est en cours et/ou le statut est "en cours" quelle mécanique met on en place avec le SI maitre pour que le statut soit mis à jour) 
+- une évaluation (facultatif) 
+
+RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
+
+**Formations déclarées** 
+
+Origine de la donnée : Renseigner manuellement par l'utilisateur apprenant
+
+RG : Tous les champs sont à renseigner manuellement par l'utilisateur. 
+
+Attributs d'une formation déclarée
+- un titre | Taille du champs : 
+- des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
+- un statut (champ texte libre) | Taille du champs :  
+- une évaluation (facultatif) 
+
+RG : Il n'est pas possible d'enregistrer une formation déclarée : 
+- sans titre
+- sans période 
+- sans statut
+
+RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
+
+#### Tableau de fonctionnalités de l'épic : **[Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
+
+### Gestion des expériences 
+
+Pour construire son projet de vie l'apprenant aura besoin de prendre du recul sur les expériences rencontrées durant son parcours. COFOLIO peut accueillir deux types d'expériences. Des expériences "vérifiées" et des expériences "déclarées" ; les premières devront être "importées" via un autre SI tandis que les secondes sont renseignées manuellement par l'utilisateur. A noter qu'il sera possible qu'une expérience "déclarée" devienne "vérifiée" si l'organisme qui la propose est reconnus par une instance officielle et réalise les travaux nécessaires pour se connecter à COFOLIO (ou à un intermédiaire comme Mon Compte Formation auquel COFOLIO sera connecté), l'utilisateur devra alors aller dans la section "expériences vérifiées" et l'importer.
+
+**Expériences vérifiées** 
+
+Origine de la donnée : importer depuis un ou plusieurs SI externe 
+
+RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette section (à voir avec le GT COFOLIO si une zone de commentaire / note personnelle doit tout de même être ajoutée + possibilité de mettre une PJ ?) TSO A POURSUIVRE ICI <<<<<<<<<<<<<<<<<<<<<<<
+
+Attributs d'une formation vérifiée
+- un titre | Taille du champs : 
+- des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
+- un statut : un statut est exclusif et évolutif (CAS METIER/TECHNIQUE A ETUDIER : j'ajoute une formation encadrée par un organisme de formation reconnu, la période est en cours et/ou le statut est "en cours" quelle mécanique met on en place avec le SI maitre pour que le statut soit mis à jour) 
+- une évaluation (facultatif) 
+
+RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
+
+**Formations déclarées** 
+
+Origine de la donnée : Renseigner manuellement par l'utilisateur apprenant
+
+RG : Tous les champs sont à renseigner manuellement par l'utilisateur. 
+
+Attributs d'une formation déclarée
+- un titre | Taille du champs : 
+- des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
+- une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
+- un statut (champ texte libre) | Taille du champs :  
+- une évaluation (facultatif) 
+
+RG : Il n'est pas possible d'enregistrer une formation déclarée : 
+- sans titre
+- sans période 
+- sans statut
+
+RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
+
+#### Tableau de fonctionnalités de l'épic : **[Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
+
+### NEW EPIC
+
+
+• Construire son projet de vie
 
 ### US non rattachées à un tableau
 
