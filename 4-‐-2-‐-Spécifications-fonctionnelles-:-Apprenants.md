@@ -298,7 +298,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | ⏳ |  |
 <!-- US_TABLE_END_5 -->
 
-
+### New EPIC
 
 ### US non rattachées à un tableau
 
