@@ -83,6 +83,21 @@ Chaque composant a un rôle précis (navigation, action, affichage d’informati
 
 La documentation qui suit décrit en détail chacun de ces composants : leur rôle, leurs variantes, leurs propriétés, leur comportement, ainsi que leurs contraintes techniques et ergonomiques. Cette approche permet aux équipes de conception et de développement de partager une vision commune et d’assurer une continuité tout au long du cycle de vie du produit.
 
+Les composants sont répartis en quatre catégories, elles-mêmes scindées par sous-catégories.
+
+**## Catégorie Navigation et structure de page**
+
+## Le header :
+
+## Le Footer :
+
+## Le menu latéral :
+
+## La pagination 👍 
+
+**## Catégorie Composants interactifs et boutons**
+
+## Boutons : 
 **Bouton principal (Primary Button)**
 * Description : Sert à déclencher une action principale sur une page (valider, sauvegarder, publier). Variantes :
 * Styles : 
@@ -95,6 +110,21 @@ Comportement :
 * Contraintes : Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
 * Exemple visuel : [capture des 5 états du bouton].
 
+## Autres boutons : 
+
+## Sélecteur : 
+
+## Stepper : 
+
+## Filtres : 
+
+## Drop and down : 
+
+## Accordéons : 
+
+**## Catégorie Affichage de contenu et widget**
+
+## Le header :
 
 # LA BIBLIOTHÈQUE ICONOGRAPHIQUE
 
