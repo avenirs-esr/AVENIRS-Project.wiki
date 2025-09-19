@@ -354,36 +354,183 @@ RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette sectio
 Attributs d'une expérience vérifiée
 - un titre | Taille du champs : 
 - une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
+- un statut : calculé automatiquement en fonction de la période renseignée liste des statuts possibles "en cours" ; "terminée" (à vérifier avec le métier) 
+- un descriptif (optionnel) - A VOIR AUTRE INFO A RECEVOIR
+- une référence à contacter (nom, prénom, adresse mail)  (optionnel)  - A VOIR AUTRE INFO A RECEVOIR
 
 RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
 
-**Formations déclarées** 
+**Expériences déclarées** 
 
 Origine de la donnée : Renseigner manuellement par l'utilisateur apprenant
 
 RG : Tous les champs sont à renseigner manuellement par l'utilisateur. 
 
-Attributs d'une formation déclarée
+Attributs d'une expérience déclarée
 - un titre | Taille du champs : 
-- des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
-- des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
-- une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
-- un statut (champ texte libre) | Taille du champs :  
-- une évaluation (facultatif) 
+- un statut : calculé automatiquement en fonction de la période renseignée liste des statuts possibles "en cours" ; "terminée" (à vérifier avec le métier) 
+- un descriptif (optionnel) - A VOIR AUTRE INFO A RECEVOIR
+- une référence à contacter (nom, prénom, adresse mail)  (optionnel)  - A VOIR AUTRE INFO A RECEVOIR
 
-RG : Il n'est pas possible d'enregistrer une formation déclarée : 
+RG : Il n'est pas possible d'enregistrer une expérience déclarée : 
 - sans titre
 - sans période 
-- sans statut
 
 RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
 
 #### Tableau de fonctionnalités de l'épic : **[Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
 
+### Construire son projet de vie
+
+Ensemble des fonctionnalités du permettant l'introspection, la prise de recul concernant son "projet de vie" : mon parcours, me connaitre, mes futurs possibles, mes trajectoires, mes activités. A quelques exceptions près ce sont des fonctionnalités qui mettent à disposition des champs texte de taille limité à la libre complétion par l'utilisateur apprenant. 
+
+#### Mon parcours
+
+Cette fonctionnalité propose un résumé rapide du parcours de l'apprenant. En récapitulant les 3 dernières formations et les 3 dernières expériences. 
+
+RG : "les dernières formations" sont rangées comme suit : en haut de la liste toutes celles qui sont au statut "en cours" ; classées par ordre alphabétique sur la base du "titre de la formation". Puis celles dont le statut est "terminée" et la "date de fin" est le plus récente. 
+
+RG : "les dernières expériences" sont rangées comme suit : en haut de la liste toutes celles qui sont au statut "en cours" ; classées par ordre alphabétique sur la base du "titre de l'expérience". Puis celles dont le statut est "terminée" et la "date de fin" est le plus récente. 
+
+Une frise chronologique est générée par le système. (A AFFINER EN FONCTION DE LA SOLUTION TECHNIQUE) 
+
+#### Me connaître
+
+Cette fonctionnalité propose un ensemble de rubrique sélectionnables par l'utilisateur afin de mieux se connaître. 
+La liste des rubriques est évolutive. 
+
+Origine de la donnée : Renseigner manuellement par l'utilisateur apprenant
+
+RG : La liste des rubriques est proposée par ordre alphabétique au clic sur "ajouter une catégorie". La liste à date est composée des rubriques ci-après : 
+
+Mes points forts 
+Mes axes d'amélioration 
+Mes valeurs 
+Mes centres d'intérêts
+Quelles villes m'attirent 
+
+PROPOSITION A VALIDER AU GT Projet de vie ; + autres proposition AMOA mc2i ci-dessous : 
+
+Mes apprentissages et déclics 
+Ce que j'apporte à un groupe
+A voir si on propose sinon une catégorie "Autre" à personnaliser
+
+RG : A l'écran "me connaitre" de l'utilisateur les rubriques choisies sont classées par ordre d'ajout/modification. 
+
+Attributs des objets "Me connaître" 
+- un titre | Taille du champs : 
+- un descriptif | Taille du champs : 
+- des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités) 
+
+#### Mes futurs possibles
+
+Cette fonctionnalité permet à l'utilisateur de recenser les éléments qui pourraient faire partie de son futur. Il peut alors créer des "fiches [Objet]"
+La liste des objets est évolutive.
+
+RG : La liste des fiches possibles est proposée par ordre alphabétique au clic sur "ajouter une fiche". La liste à date est composée des rubriques ci-après : 
+Fiche Expérience
+Fiche Formation 
+Fiche Métier
+Fiche Mobilité géographique
+
+PROPOSITION A VALIDER AU GT Projet de vie 
+
+Attributs d'une fiche "Expérience"  
+- un titre | Taille du champs : 
+- une organisation | Champ texte ; Taille du champs : 
+- un espace pour mettre une URL 
+- un descriptif | Taille du champs : 
+- des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
+
+RG : Il n'est pas possible d'enregistrer une fiche expérience: 
+- sans titre
+
+Attributs d'une fiche "Formation"  
+- un titre | Taille du champs : 
+- une organisation | Champ texte ; Taille du champs : 
+- un espace pour mettre une URL 
+- un descriptif | Taille du champs : 
+- des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
+
+RG : Il n'est pas possible d'enregistrer une fiche formation : 
+- sans titre
+
+Attributs d'une fiche "Métier"  
+- un titre | Taille du champs : 
+- une organisation | Champ texte ; Taille du champs : 
+- un espace pour mettre une URL 
+- un descriptif | Taille du champs : 
+- des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
+
+RG : Il n'est pas possible d'enregistrer une fiche métier : 
+- sans titre
+
+Attributs d'une fiche "Mobilité géographique"  
+- un titre | Taille du champs : 
+- un descriptif | Taille du champs : 
+- des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
+
+RG : Il n'est pas possible d'enregistrer une fiche Mobilité géographique : 
+- sans titre
+
+#### Mes trajectoires
+
+Cette fonctionnalité permet à l'utilisateur apprenant de créer des trajectoires en agençant les fiches objets créées via la rubrique "mes futurs possibles" 
+
+A REDIGER EN FONCTION DE LA SOLUTION TECHNIQUE RETENUE 
+
+
+#### Mes activités
+
+Cette fonctionnalité permet à l'utilisateur apprenant de s'inscrire ou de créer des activités qui l'aideront à construire son projet de vie. 
+
+Origine de la donnée :à renseigner manuellement par un utilisateur 
+(l'utilisateur peut être apprenant pour les activités "créée" ou un utilisateur "member/staff" - enseignant encadrant un "Projet Personnel et Professionnel" ou un conseiller de SUIO)  
+
+##### Activités poussées par utilisateur staff
+
+Ces activités sont disponibles en auto inscription ou sont obligatoires. 
+
+Attributs d'une activités poussées par utilisateur staff
+- un titre | Taille du champs : 
+- un descriptif | Taille du champs : 
+- des éléments associés : pièce jointe de format variable | Nombre minimum : 0| Nombre maximum : 30
+- Une période (date et heure de début et date et heure de fin); la date et l'heure de fin constituent la "date butoir" (facultatif) 
+- Un ensemble de sous-activités : il s'agit d'un découpage de l'Activité.| Nombre minimum : 0| Nombre maximum : 10 
+- un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
+ - non initiée : statut par défaut d'une activité présente sur l'IHM
+ - en cours :   statut déclenché de 2 façons. 1- automatiquement, car la période est en cours (i.e. la date de début est passée) 2 - Si l'apprenant renseigne des éléments dans l'activité.
+ - en attente de feedback : statut déclenché de 3 façons: 1 - par l'utilisateur apprenant qui sélectionne "Demander un feedback" 2- par l'enseignant PPP ou le conseiller SUIO manuellement 3- automatiquement sur la base d'une fin de période atteinte.
+ - terminée : statut déclenché de 2 façons : 1 - automatiquement car la période est finie (i.e. la date de fin est passée) 2 - par l'enseignant PPP ou le conseiller SUIO manuellement
+- des traces | Nombre minimum : 0| Nombre maximum : 30| 
+- une ou plusieurs analyses réflexives | Nombre minimum : 0| Nombre maximum : 30| 
+- des dates clés ou jalons (A VOIR AVEC GT PROJET DE VIE):  | Nombre minimum : 0| Nombre maximum : 30|
+
+##### Activités créée par utilisateur "student" 
+
+Ces activités sont créées par l'apprenant. 
+
+RG : Il peut en créer jusqu'à 30. Au delà l'utilisateur est invité à supprimer d'anciennes activités créées. 
+RG : Un système de notification avant suppression d'activités non consultées depuis plus de 3 mois (A VOIR AVEC GT PROJET DE VIE)
+
+Attributs d'une activités créée par utilisateur "student" 
+- un titre | Taille du champs : 
+- un descriptif | Taille du champs : 
+- des éléments associés : pièce jointe de format variable | Nombre minimum : 0| Nombre maximum : 30
+- Une période (date et heure de début et date et heure de fin); la date et l'heure de fin constituent la "date butoir" (facultatif) 
+- Un ensemble de sous-activités : il s'agit d'un découpage de l'activité.| Nombre minimum : 0| Nombre maximum : 10 
+- un statut : un statut est exclusif et évolutif. La liste des statuts possibles : 
+ - non initiée : statut par défaut d'une activité présente sur l'IHM
+ - en cours :   statut déclenché de 2 façons. 1- automatiquement, car la période est en cours (i.e. la date de début est passée) 2 - Si l'apprenant renseigne des éléments dans l'Activité.
+ - en attente de feedback : statut déclenché par l'utilisateur apprenant qui sélectionne "Demander un feedback" 
+ - terminée : statut déclenché de 2 façons : 1 - automatiquement car la période est finie (i.e. la date de fin est passée) 2 - manuellement par l'utilisateur apprenant
+- des traces | Nombre minimum : 0| Nombre maximum : 30| 
+- une ou plusieurs analyses réflexives | Nombre minimum : 0| Nombre maximum : 30| 
+- des dates clés ou jalons (A VOIR AVEC GT PROJET DE VIE):  | Nombre minimum : 0| Nombre maximum : 30
+|
 ### NEW EPIC
 
 
-• Construire son projet de vie
 
 ### US non rattachées à un tableau
 
