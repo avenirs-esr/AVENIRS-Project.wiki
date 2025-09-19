@@ -93,7 +93,7 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 * Styles : la couleur principale est le bleu foncé pour les liens et les icônes, et un gris clair pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
 * Taille : le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
 * État : /
-Propriétés : on retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers.
+* Propriétés : on retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers.
 * Comportement : Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
 * Clic : 
 > Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
@@ -115,7 +115,7 @@ Propriétés : on retrouve le logo, les liens principaux de la navigation, les n
 * Styles : sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables peuvent être en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques.
 * Taille : le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
 * État : /
-Propriétés : on retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
+* Propriétés : on retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
 * Comportement : Le footer est fixe en bas de chaque page web.
 * Clic : 
 > Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante (ex. "About", "Privacy Policy").
@@ -164,25 +164,28 @@ Propriétés : on retrouve le logo, les liens principaux vers les pages annexes,
 
 
 ### La pagination
-* Description : composant qui apparaît en haut de la page. Il sert de point de navigation principal et contient des informations clés pour l'utilisateur, comme le nom de l'application, l'état de la session, les notifications et des outils de recherche. Il s'agit d'un élément réactif qui persiste sur l'ensemble du site.
-* Variantes : il existe des variantes en fonction du profil de l'utilisateur : étudiant, enseignant, administrateur
-* Styles : la couleur principale est le bleu foncé pour les liens et les icônes, et un gris clair pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
+* Description : La pagination est un composant qui permet aux utilisateurs de naviguer à travers des résultats de recherche ou des listes de données volumineuses. Il est divisé en deux parties : un contrôle de pagination supérieur et un contrôle de pagination inférieur.
+* Variantes : Le composant a une seule variante visible qui inclut tous les contrôles de navigation et d'affichage. Pour une version mobile, les éléments devront être réorganisés et simplifiés.
+* Styles : 
+> Couleurs : les éléments non actifs sont en gris clair. Les boutons actifs et les icônes de navigation sont en bleu foncé, la couleur principale de l'interface.
+> Typographie : le texte des labels, comme "Nombre de résultats par page", est de 14px
+> Éléments : les boutons de la liste de résultats ont un fond blanc et une bordure grise. Le bouton actif est un rectange plein bleu. Les boutons de navigation sont rectangulaires et contiennent des icônes de flèches.
 * Taille : le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
-* État : /
-Propriétés : on retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers.
-* Comportement : Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
+* État : la hauteur des boutons est standard pour l'interface et la largeur des éléments varie en fonction du texte et du nombre de résultats.
+* Propriétés : 
+> Le haut du composant : on retrouve les différentes options pour l'affichage du nombre d'éléments par page, la page actuelle affichée, le nombre total de pages disponibles et les curseurs pour défiler les pages.
+> Le bas du composant : les libellés "page précédente" et "page suivante" ainsi que les curseurs de défilement et une indication visuelle de la page où l'utilisateur se trouve.
+* Comportement : La modification du nombre de résultats par page et la navigation vers d'autres pages mettent à jour la liste des cartes affichées. Le nombre total de pages et la page actuelle sont mis à jour dynamiquement en fonction du nombre total de résultats et de l'option de résultats par page sélectionnée.
 * Clic : 
-> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
-> Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "MESSAGERIE", liste des notifications pour "NOTIFICATIONS").
-> Clic sur le champ de recherche : place le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
-> Clic sur le profil de l'utilisateur : ouvre un menu déroulant avec des options supplémentaires (profil, paramètres, déconnexion).
-* Si désactivé : Selon les paramétrages des établissements, les principaux liens de navigation "Reussir ma Formation" ou "Construire mon projet de vie" peuvent être visibles ou non visibles par les enseignants et étudiants.
+> Clic sur une option de résultats par page : met à jour la liste pour afficher le nombre de cartes sélectionné.
+> Clic sur les boutons de navigation : les boutons "Page précédente" et "Page suivante" permettent d'aller à la page correspondante. Les icônes de double flèche permettent de sauter à la première ou à la dernière page.
+* Si désactivé : Comme mentionné dans les états, si l'utilisateur est sur la première ou la dernière page, les boutons de navigation pertinents sont désactivés pour éviter les clics invalides. Ils apparaissent en gris et ne répondent pas au survol.
 * Contraintes : 
-> Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
-> Accessibilité : il doit être accessible aux utilisateurs ayant des limitations visuelles (via les technologies d'assistance comme les lecteurs d'écran). Le contraste des couleurs doit respecter les normes d'accessibilité (WCAG).
-> Limites de caractères : la longueur des noms d'utilisateurs et des nombres de notifications doit être gérée pour ne pas déborder.
-> Surcharge : le header ne doit pas contenir trop d'informations pour éviter d'être encombré.
+> Cohérence : les deux sections de pagination (haut et bas) doivent être synchronisées, affichant la même page actuelle et le même nombre total de pages.
+> Responsive : les contrôles doivent pouvoir se redimensionner et adapter pour des vues plus petites.
 * Exemple visuel : 
+<img width="809" height="380" alt="Capture d’écran 2025-09-19 à 11 55 24" src="https://github.com/user-attachments/assets/24b70a2c-a579-4eae-92e9-1b19412ab652" />
+
 
 ## Catégorie Composants interactifs et boutons
 
