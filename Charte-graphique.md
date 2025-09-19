@@ -10,7 +10,7 @@ Plusieurs versions sont disponibles. Le logo principal à utiliser est sur fond 
 
 <img width="1083" height="508" alt="Capture d’écran 2025-08-20 à 15 40 18" src="https://github.com/user-attachments/assets/95615fed-3166-427f-a9d3-d6e21fbb739b" />
 
-* Règles d’utilisation : 
+* Mauvaises pratiques : 
 
 <img width="1061" height="560" alt="Capture d’écran 2025-08-20 à 15 39 57" src="https://github.com/user-attachments/assets/142fbefe-10c8-4952-be54-6588f45802aa" />
 
