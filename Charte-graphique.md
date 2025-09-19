@@ -87,25 +87,25 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 
 ## Catégorie Navigation et structure de page
 
-### Le header :
+### Le header
 * Description : composant qui apparaît en haut de la page. Il sert de point de navigation principal et contient des informations clés pour l'utilisateur, comme le nom de l'application, l'état de la session, les notifications et des outils de recherche. Il s'agit d'un élément réactif qui persiste sur l'ensemble du site.
 * Variantes : il existe des variantes en fonction du profil de l'utilisateur : étudiant, enseignant, administrateur
 * Styles : la couleur principale est le bleu foncé pour les liens et les icônes, et un gris clair pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
 * Taille : le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
 * État : /
 Propriétés : on retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers.
-* Comportement = Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
+* Comportement : Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
 * Clic : 
-Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
-Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "MESSAGERIE", liste des notifications pour "NOTIFICATIONS").
-Clic sur le champ de recherche : place le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
-Clic sur le profil de l'utilisateur : ouvre un menu déroulant avec des options supplémentaires (profil, paramètres, déconnexion).
+> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
+> Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "MESSAGERIE", liste des notifications pour "NOTIFICATIONS").
+> Clic sur le champ de recherche : place le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
+> Clic sur le profil de l'utilisateur : ouvre un menu déroulant avec des options supplémentaires (profil, paramètres, déconnexion).
 * Si désactivé : Selon les paramétrages des établissements, les principaux liens de navigation "Reussir ma Formation" ou "Construire mon projet de vie" peuvent être visibles ou non visibles par les enseignants et étudiants.
 * Contraintes : 
-Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
-Accessibilité : il doit être accessible aux utilisateurs ayant des limitations visuelles (via les technologies d'assistance comme les lecteurs d'écran). Le contraste des couleurs doit respecter les normes d'accessibilité (WCAG).
-Limites de caractères : la longueur des noms d'utilisateurs et des nombres de notifications doit être gérée pour ne pas déborder.
-Surcharge : le header ne doit pas contenir trop d'informations pour éviter d'être encombré.
+> Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
+> Accessibilité : il doit être accessible aux utilisateurs ayant des limitations visuelles (via les technologies d'assistance comme les lecteurs d'écran). Le contraste des couleurs doit respecter les normes d'accessibilité (WCAG).
+> Limites de caractères : la longueur des noms d'utilisateurs et des nombres de notifications doit être gérée pour ne pas déborder.
+> Surcharge : le header ne doit pas contenir trop d'informations pour éviter d'être encombré.
 * Exemple visuel : 
 <img width="842" height="238" alt="Capture d’écran 2025-09-19 à 10 54 16" src="https://github.com/user-attachments/assets/c34296a8-f49e-4e94-8e53-4f110fb52de6" />
 
