@@ -129,9 +129,60 @@ Propriétés : on retrouve le logo, les liens principaux vers les pages annexes,
 * Exemple visuel : 
 <img width="464" height="157" alt="Capture d’écran 2025-09-19 à 11 12 41" src="https://github.com/user-attachments/assets/6daa0c7b-0687-4b13-80f2-3cecd4d4ccdd" />
 
-### Le menu latéral :
+### Le menu latéral
+* Description : Le menu latéral est un composant de navigation secondaire qui apparaît sur le côté de l'écran. Il offre un accès rapide aux différentes sections d'une page ou d'une application. Le composant est collapsible (il peut se replier) et peut afficher un sous-menu en fonction de la section active.
+* Variantes : 
+> Version déployée (Déployé) : le menu est complètement ouvert, montrant les icônes et les libellés de chaque section. C'est l'état visible dans l'image.
+> Version repliée (Replié) : le menu est réduit à une largeur minimale, n'affichant que les icônes. Un bouton de bascule est visible pour le redéployer.
+> Version avec sous-menu : si l'utilisateur est dans une section qui contient des sous-sections (par exemple, "Mon Parcours"), un sous-menu peut apparaître sous l'élément principal, soit de manière permanente, soit au survol de l'élément de menu.
+* Styles : l'arrière-plan du menu est blanc avec une ombre portée sur la droite et/ou un contour gris si sur fond blanc. L'élément de menu actif a un fond bleu foncé pour se démarquer (variantes avec les couleurs des compétences). Le texte et les icônes sont en gris foncé par défaut et en blanc lorsqu'ils sont actifs.
+* Taille : 
+> Largeur déployée : une largeur fixe, assez large pour contenir les icônes et le texte -> 266 px
+> Largeur repliée : une largeur minimale, juste assez grande pour l'icône et un petit padding -> 71px
+> Hauteur : la hauteur du menu s'étend sur toute la hauteur de la fenêtre du navigateur.
+* État : 
+> Par défaut : l'état du menu lorsqu'il est chargé pour la première fois est activé sur la première section du menu. Pour les niveaux de compétences et les AMS, la section active est le niveau de compétence ou l'activité en cours.
+> Actif : l'élément de menu correspondant à la page actuelle. Il est visuellement mis en évidence (ex. : fond bleu foncé, texte blanc).
+> Survol : lorsque l'utilisateur passe la souris sur un élément, le contour et le label s'active dans la couleur du thème.
+> Replié/Déployé : l'état visuel du menu, qui change en fonction de l'action de l'utilisateur sur le bouton de bascule.
+* Comportement : 
+> Persistance : le menu latéral reste en place lorsque l'utilisateur fait défiler la page.
+> Basculement : un bouton permet de passer de l'état "déployé" à l'état "replié" et vice-versa. L'icône du bouton change pour indiquer l'action.
+> Sous-menu : lorsque le menu est en mode "déployé", le sous-menu s'affiche sous l'élément parent. Il peut rester visible jusqu'à ce que l'utilisateur clique sur un autre élément principal ou qu'il soit fermé. Ce sous-menu se met à jour en fonction de l'endroit où se trouve l'utilisateur sur la page.
+* Clic :
+> Clic sur un élément de menu principal : redirige vers la page ou la section correspondante. Si l'élément a un sous-menu, le clic peut le faire apparaître ou le masquer.
+> Clic sur le bouton de bascule : replie ou déploie le menu latéral.
+* Si désactivé : Un élément de menu peut être désactivé si l'utilisateur n'a pas la permission d'y accéder. L'élément serait alors affiché en gris plus clair et ne serait pas cliquable. Un message peut apparaître au survol pour expliquer la raison (ex : "Ce niveau de compétence n'est pas encore initié")
+* Contraintes : 
+> Accessibilité : le menu doit être navigable au clavier et compatible avec les lecteurs d'écran. Les étiquettes et les états doivent être bien définis.
+> Responsive : la version repliée est essentielle pour l'affichage sur des écrans plus petits.
+> Gestion des états : l'état actif du menu et du sous-menu doit être mis à jour correctement à chaque changement de page.
+> Performance : le mécanisme de bascule (animation de déploiement/repli) doit être fluide pour ne pas ralentir l'interface utilisateur.
+* Exemple visuel : 
+<img width="158" height="351" alt="Capture d’écran 2025-09-19 à 11 36 06" src="https://github.com/user-attachments/assets/92aa0c48-1fee-4252-9507-f21a4fb4342e" />
+<img width="49" height="351" alt="Capture d’écran 2025-09-19 à 11 36 15" src="https://github.com/user-attachments/assets/8fa37bf1-9160-4ef2-ab26-e506cc6dbeb1" />
 
-### La pagination :
+
+### La pagination
+* Description : composant qui apparaît en haut de la page. Il sert de point de navigation principal et contient des informations clés pour l'utilisateur, comme le nom de l'application, l'état de la session, les notifications et des outils de recherche. Il s'agit d'un élément réactif qui persiste sur l'ensemble du site.
+* Variantes : il existe des variantes en fonction du profil de l'utilisateur : étudiant, enseignant, administrateur
+* Styles : la couleur principale est le bleu foncé pour les liens et les icônes, et un gris clair pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
+* Taille : le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
+* État : /
+Propriétés : on retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers.
+* Comportement : Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
+* Clic : 
+> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
+> Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "MESSAGERIE", liste des notifications pour "NOTIFICATIONS").
+> Clic sur le champ de recherche : place le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
+> Clic sur le profil de l'utilisateur : ouvre un menu déroulant avec des options supplémentaires (profil, paramètres, déconnexion).
+* Si désactivé : Selon les paramétrages des établissements, les principaux liens de navigation "Reussir ma Formation" ou "Construire mon projet de vie" peuvent être visibles ou non visibles par les enseignants et étudiants.
+* Contraintes : 
+> Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
+> Accessibilité : il doit être accessible aux utilisateurs ayant des limitations visuelles (via les technologies d'assistance comme les lecteurs d'écran). Le contraste des couleurs doit respecter les normes d'accessibilité (WCAG).
+> Limites de caractères : la longueur des noms d'utilisateurs et des nombres de notifications doit être gérée pour ne pas déborder.
+> Surcharge : le header ne doit pas contenir trop d'informations pour éviter d'être encombré.
+* Exemple visuel : 
 
 ## Catégorie Composants interactifs et boutons
 
