@@ -222,16 +222,121 @@ Comportement :
 * Exemple visuel : [capture des 5 états du bouton].
 
 ### Autres boutons : 
+* Description : 
+> Composant qui se trouve en bas de chaque page web. Il sert de point de navigation secondaire et contient des informations importantes pour l'utilisateur, telles que des liens vers les pages "À propos", "Aide", "Ressources" et les mentions légales. Il comprend également des liens vers les réseaux sociaux et l'avis de droit d'auteur.
+* Styles : 
+> Sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables sont en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques. Une zone bleu de 100px est présente pour y intégrer les informations des établissements sous licence.
+* Taille : 
+> Le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages : 572px
+* Propriétés : 
+> On retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
+* Comportement : 
+> Le footer est fixe en bas de chaque page web.
+* Clic : 
+> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
+> Clic sur le bouton "Contacter l'administrateur" : ouvre une fenêtre modale avec un formulaire de contact ou redirige vers une page de contact spécifique.
+> Clic sur les icônes de réseaux sociaux : ouvre une nouvelle fenêtre de navigateur qui dirige l'utilisateur vers le profil de l'entreprise sur le réseau social sélectionné.
+* Si désactivé : 
+> Si un lien ou un bouton est désactivé, il devrait être affiché en gris plus clair et ne pas répondre aux clics, pour indiquer qu'il n'est pas actif pour le moment.
+* Contraintes : 
+> Accessibilité : le contraste des couleurs doit respecter les normes d'accessibilité (WCAG) pour être lisible par tous.
+> Adaptabilité : le footer doit s'adapter aux différentes tailles d'écran, en particulier pour les versions mobiles, où les colonnes peuvent se superposer.
+> Maintenance : les liens et les icônes doivent être facilement mis à jour via un système de gestion de contenu (CMS) ou un fichier de configuration, sans nécessiter de changements dans le code.
+* Exemple visuel : 
 
-### Sélecteur : 
+### Sélecteurs : 
+* Description : 
+> -
+* Styles : 
+> -
+* Taille : 
+> -
+* Propriétés : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
-### Stepper : 
+### Stepper :* Description : 
+> -
+* Styles : 
+> -
+* Taille : 
+> -
+* Propriétés : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Filtres : 
+* Description : 
+> -
+* Styles : 
+> -
+* Taille : 
+> -
+* Propriétés : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel :  
 
 ### Drop and down : 
+* Description : 
+> -
+* Styles : 
+> -
+* Taille : 
+> -
+* Propriétés : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Accordéons : 
+* Description : 
+> -
+* Styles : 
+> -
+* Taille : 
+> -
+* Propriétés : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ## Catégorie Affichage de contenu et widget
 
