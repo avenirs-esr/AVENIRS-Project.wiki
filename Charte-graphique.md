@@ -88,19 +88,25 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 ## Catégorie Navigation et structure de page
 
 ### Le header
-* Description : composant qui apparaît en haut de la page. Il sert de point de navigation principal et contient des informations clés pour l'utilisateur, comme le nom de l'application, l'état de la session, les notifications et des outils de recherche. Il s'agit d'un élément réactif qui persiste sur l'ensemble du site.
-* Variantes : il existe des variantes en fonction du profil de l'utilisateur : étudiant, enseignant, administrateur
-* Styles : la couleur principale est le bleu foncé pour les liens et les icônes, et un gris clair pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
-* Taille : le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
-* État : /
-* Propriétés : on retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers.
-* Comportement : Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
+* Description
+> Composant qui apparaît en haut de la page. Il sert de point de navigation principal et contient des informations clés pour l'utilisateur, comme le nom de l'application, l'état de la session, les notifications et des outils de recherche. Il s'agit d'un élément réactif qui persiste sur l'ensemble du site.
+* Variantes : 
+> Il existe des variantes en fonction du profil de l'utilisateur : étudiant, enseignant
+* Styles : 
+> La couleur principale est le bleu foncé pour les liens et les icônes, et blanc pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
+* Taille : 
+> Le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages : 168px
+* Propriétés : 
+> On retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers entre enseignant et étudiant.
+* Comportement : 
+> Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
 * Clic : 
 > Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
 > Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "MESSAGERIE", liste des notifications pour "NOTIFICATIONS").
-> Clic sur le champ de recherche : place le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
+> Clic sur le champ de recherche : placer le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
 > Clic sur le profil de l'utilisateur : ouvre un menu déroulant avec des options supplémentaires (profil, paramètres, déconnexion).
-* Si désactivé : Selon les paramétrages des établissements, les principaux liens de navigation "Reussir ma Formation" ou "Construire mon projet de vie" peuvent être visibles ou non visibles par les enseignants et étudiants.
+* Si désactivé : 
+> Selon les paramétrages des établissements, les principaux liens de navigation "Réussir ma Formation" ou "Construire mon projet de vie" peuvent être visibles ou non visibles par les enseignants et étudiants.
 * Contraintes : 
 > Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
 > Accessibilité : il doit être accessible aux utilisateurs ayant des limitations visuelles (via les technologies d'assistance comme les lecteurs d'écran). Le contraste des couleurs doit respecter les normes d'accessibilité (WCAG).
@@ -110,32 +116,39 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 <img width="842" height="238" alt="Capture d’écran 2025-09-19 à 10 54 16" src="https://github.com/user-attachments/assets/c34296a8-f49e-4e94-8e53-4f110fb52de6" />
 
 ### Le Footer
-* Description : composant qui se trouve en bas de chaque page web. Il sert de point de navigation secondaire et contient des informations importantes pour l'utilisateur, telles que des liens vers les pages "À propos", "Aide", "Ressources" et les mentions légales. Il comprend également des liens vers les réseaux sociaux et l'avis de droit d'auteur.
-* Variantes : /
-* Styles : sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables peuvent être en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques.
-* Taille : le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
-* État : /
-* Propriétés : on retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
-* Comportement : Le footer est fixe en bas de chaque page web.
+* Description : 
+> Composant qui se trouve en bas de chaque page web. Il sert de point de navigation secondaire et contient des informations importantes pour l'utilisateur, telles que des liens vers les pages "À propos", "Aide", "Ressources" et les mentions légales. Il comprend également des liens vers les réseaux sociaux et l'avis de droit d'auteur.
+* Styles : 
+> Sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables sont en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques. Une zone bleu de 100px est présente pour y intégrer les informations des établissements sous licence.
+* Taille : 
+> Le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages : 572px
+* Propriétés : 
+> On retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
+* Comportement : 
+> Le footer est fixe en bas de chaque page web.
 * Clic : 
-> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante (ex. "About", "Privacy Policy").
+> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
 > Clic sur le bouton "Contacter l'administrateur" : ouvre une fenêtre modale avec un formulaire de contact ou redirige vers une page de contact spécifique.
 > Clic sur les icônes de réseaux sociaux : ouvre une nouvelle fenêtre de navigateur qui dirige l'utilisateur vers le profil de l'entreprise sur le réseau social sélectionné.
-* Si désactivé : Si un lien ou un bouton est désactivé, il devrait être affiché en gris plus clair et ne pas répondre aux clics, pour indiquer qu'il n'est pas actif pour le moment.
+* Si désactivé : 
+> Si un lien ou un bouton est désactivé, il devrait être affiché en gris plus clair et ne pas répondre aux clics, pour indiquer qu'il n'est pas actif pour le moment.
 * Contraintes : 
 > Accessibilité : le contraste des couleurs doit respecter les normes d'accessibilité (WCAG) pour être lisible par tous.
 > Adaptabilité : le footer doit s'adapter aux différentes tailles d'écran, en particulier pour les versions mobiles, où les colonnes peuvent se superposer.
 > Maintenance : les liens et les icônes doivent être facilement mis à jour via un système de gestion de contenu (CMS) ou un fichier de configuration, sans nécessiter de changements dans le code.
 * Exemple visuel : 
-<img width="464" height="157" alt="Capture d’écran 2025-09-19 à 11 12 41" src="https://github.com/user-attachments/assets/6daa0c7b-0687-4b13-80f2-3cecd4d4ccdd" />
+<img width="791" height="315" alt="Capture d’écran 2025-09-19 à 12 13 35" src="https://github.com/user-attachments/assets/0008bb3a-84c5-4e3f-9df2-bf54c8a7b74f" />
+
 
 ### Le menu latéral
-* Description : Le menu latéral est un composant de navigation secondaire qui apparaît sur le côté de l'écran. Il offre un accès rapide aux différentes sections d'une page ou d'une application. Le composant est collapsible (il peut se replier) et peut afficher un sous-menu en fonction de la section active.
+* Description : 
+> Le menu latéral est un composant de navigation secondaire qui apparaît sur le côté de l'écran. Il offre un accès rapide aux différentes sections d'une page ou d'une application. Le composant est collapsible (il peut se replier) et peut afficher un sous-menu en fonction de la section active.
 * Variantes : 
 > Version déployée (Déployé) : le menu est complètement ouvert, montrant les icônes et les libellés de chaque section. C'est l'état visible dans l'image.
 > Version repliée (Replié) : le menu est réduit à une largeur minimale, n'affichant que les icônes. Un bouton de bascule est visible pour le redéployer.
 > Version avec sous-menu : si l'utilisateur est dans une section qui contient des sous-sections (par exemple, "Mon Parcours"), un sous-menu peut apparaître sous l'élément principal, soit de manière permanente, soit au survol de l'élément de menu.
-* Styles : l'arrière-plan du menu est blanc avec une ombre portée sur la droite et/ou un contour gris si sur fond blanc. L'élément de menu actif a un fond bleu foncé pour se démarquer (variantes avec les couleurs des compétences). Le texte et les icônes sont en gris foncé par défaut et en blanc lorsqu'ils sont actifs.
+* Styles : 
+> L'arrière-plan du menu est blanc avec une ombre portée sur la droite et/ou un contour gris si sur fond blanc. L'élément de menu actif a un fond bleu foncé pour se démarquer (variantes avec les couleurs des compétences). Le texte et les icônes sont en gris foncé par défaut et en blanc lorsqu'ils sont actifs.
 * Taille : 
 > Largeur déployée : une largeur fixe, assez large pour contenir les icônes et le texte -> 266 px
 > Largeur repliée : une largeur minimale, juste assez grande pour l'icône et un petit padding -> 71px
@@ -164,22 +177,27 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 
 
 ### La pagination
-* Description : La pagination est un composant qui permet aux utilisateurs de naviguer à travers des résultats de recherche ou des listes de données volumineuses. Il est divisé en deux parties : un contrôle de pagination supérieur et un contrôle de pagination inférieur.
+* Description : 
+> La pagination est un composant qui permet aux utilisateurs de naviguer à travers des résultats de recherche ou des listes de données volumineuses. Il est divisé en deux parties : un contrôle de pagination supérieur et un contrôle de pagination inférieur.
 * Variantes : Le composant a une seule variante visible qui inclut tous les contrôles de navigation et d'affichage. Pour une version mobile, les éléments devront être réorganisés et simplifiés.
 * Styles : 
 > Couleurs : les éléments non actifs sont en gris clair. Les boutons actifs et les icônes de navigation sont en bleu foncé, la couleur principale de l'interface.
 > Typographie : le texte des labels, comme "Nombre de résultats par page", est de 14px
 > Éléments : les boutons de la liste de résultats ont un fond blanc et une bordure grise. Le bouton actif est un rectange plein bleu. Les boutons de navigation sont rectangulaires et contiennent des icônes de flèches.
-* Taille : le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
-* État : la hauteur des boutons est standard pour l'interface et la largeur des éléments varie en fonction du texte et du nombre de résultats.
+* Taille : 
+> Le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
+* État : 
+> La hauteur des boutons est standard pour l'interface et la largeur des éléments varie en fonction du texte et du nombre de résultats.
 * Propriétés : 
 > Le haut du composant : on retrouve les différentes options pour l'affichage du nombre d'éléments par page, la page actuelle affichée, le nombre total de pages disponibles et les curseurs pour défiler les pages.
 > Le bas du composant : les libellés "page précédente" et "page suivante" ainsi que les curseurs de défilement et une indication visuelle de la page où l'utilisateur se trouve.
-* Comportement : La modification du nombre de résultats par page et la navigation vers d'autres pages mettent à jour la liste des cartes affichées. Le nombre total de pages et la page actuelle sont mis à jour dynamiquement en fonction du nombre total de résultats et de l'option de résultats par page sélectionnée.
+* Comportement : 
+> La modification du nombre de résultats par page et la navigation vers d'autres pages mettent à jour la liste des cartes affichées. Le nombre total de pages et la page actuelle sont mis à jour dynamiquement en fonction du nombre total de résultats et de l'option de résultats par page sélectionnée.
 * Clic : 
 > Clic sur une option de résultats par page : met à jour la liste pour afficher le nombre de cartes sélectionné.
 > Clic sur les boutons de navigation : les boutons "Page précédente" et "Page suivante" permettent d'aller à la page correspondante. Les icônes de double flèche permettent de sauter à la première ou à la dernière page.
-* Si désactivé : Comme mentionné dans les états, si l'utilisateur est sur la première ou la dernière page, les boutons de navigation pertinents sont désactivés pour éviter les clics invalides. Ils apparaissent en gris et ne répondent pas au survol.
+* Si désactivé : 
+> Comme mentionné dans les états, si l'utilisateur est sur la première ou la dernière page, les boutons de navigation pertinents sont désactivés pour éviter les clics invalides. Ils apparaissent en gris et ne répondent pas au survol.
 * Contraintes : 
 > Cohérence : les deux sections de pagination (haut et bas) doivent être synchronisées, affichant la même page actuelle et le même nombre total de pages.
 > Responsive : les contrôles doivent pouvoir se redimensionner et adapter pour des vues plus petites.
