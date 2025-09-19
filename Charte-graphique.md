@@ -109,7 +109,25 @@ Propriétés : on retrouve le logo, les liens principaux de la navigation, les n
 * Exemple visuel : 
 <img width="842" height="238" alt="Capture d’écran 2025-09-19 à 10 54 16" src="https://github.com/user-attachments/assets/c34296a8-f49e-4e94-8e53-4f110fb52de6" />
 
-### Le Footer :
+### Le Footer
+* Description : composant qui se trouve en bas de chaque page web. Il sert de point de navigation secondaire et contient des informations importantes pour l'utilisateur, telles que des liens vers les pages "À propos", "Aide", "Ressources" et les mentions légales. Il comprend également des liens vers les réseaux sociaux et l'avis de droit d'auteur.
+* Variantes : /
+* Styles : sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables peuvent être en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques.
+* Taille : le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
+* État : /
+Propriétés : on retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
+* Comportement : Le footer est fixe en bas de chaque page web.
+* Clic : 
+> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante (ex. "About", "Privacy Policy").
+> Clic sur le bouton "Contacter l'administrateur" : ouvre une fenêtre modale avec un formulaire de contact ou redirige vers une page de contact spécifique.
+> Clic sur les icônes de réseaux sociaux : ouvre une nouvelle fenêtre de navigateur qui dirige l'utilisateur vers le profil de l'entreprise sur le réseau social sélectionné.
+* Si désactivé : Si un lien ou un bouton est désactivé, il devrait être affiché en gris plus clair et ne pas répondre aux clics, pour indiquer qu'il n'est pas actif pour le moment.
+* Contraintes : 
+> Accessibilité : le contraste des couleurs doit respecter les normes d'accessibilité (WCAG) pour être lisible par tous.
+> Adaptabilité : le footer doit s'adapter aux différentes tailles d'écran, en particulier pour les versions mobiles, où les colonnes peuvent se superposer.
+> Maintenance : les liens et les icônes doivent être facilement mis à jour via un système de gestion de contenu (CMS) ou un fichier de configuration, sans nécessiter de changements dans le code.
+* Exemple visuel : 
+<img width="464" height="157" alt="Capture d’écran 2025-09-19 à 11 12 41" src="https://github.com/user-attachments/assets/6daa0c7b-0687-4b13-80f2-3cecd4d4ccdd" />
 
 ### Le menu latéral :
 
