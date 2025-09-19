@@ -337,7 +337,7 @@ RG : Il n'est pas possible d'enregistrer une formation déclarée :
 - sans période 
 - sans statut
 
-RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
+RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation déclarée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
 
 #### Tableau de fonctionnalités de l'épic : **[Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
 
@@ -354,7 +354,6 @@ RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette sectio
 Attributs d'une expérience vérifiée
 - un titre | Taille du champs : 
 - une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
-
 
 RG : Il est possible pour l'apprenant d'associer des objets COFOLIO à une formation vérifiée (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres) 
 
