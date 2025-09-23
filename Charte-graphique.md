@@ -307,22 +307,25 @@ Comportement :
 
 ### Filtres : 
 * Description : 
-> -
+> Une zone de filtres est un espace dédié qui permet aux utilisateurs de trier, affiner ou réduire un ensemble de données, comme des produits, des résultats de recherche, ou des listes d'éléments. Elle se compose d'un ou plusieurs composants de filtrage (sélecteurs, champs de recherche, cases à cocher) qui agissent sur la liste principale. Son objectif est de permettre à l'utilisateur de trouver rapidement l'information pertinente.
 * Styles : 
-> -
+> Les filtres sont regroupés dans une zone délimitée pour une meilleure organisation. Chaque filtre a un libellé clair pour indiquer son rôle. Les composants de filtrage (sélecteurs, boutons, etc.) sont cohérents avec le reste du design de l'application, en bleu. La présence d'un bouton de "réinitialisation" est présent en fin de liste.
 * Taille : 
-> -
-* Propriétés : 
-> -
+> La taille de la zone de filtres varie en fonction du nombre de filtres. Actuellement, la zone est horizontale et peut s'étendre sur toute la largeur de l'écran. Il est recommandé de limiter la zone à une ligne de filtres mais s'il y en a trop, ils se mettront à la ligne.
 * Comportement : 
-> -
+> L'application de filtres met à jour la liste des résultats de manière dynamique, sans nécessiter le rechargement de la page. Les filtres peuvent fonctionner de manière cumulative, où la sélection de plusieurs filtres continue de réduire le nombre de résultats. Le bouton de réinitialisation efface toutes les sélections de filtres.
 * Clic : 
-> -
+> Clic sur un filtre : Ouvre un menu déroulant ou une liste pour choisir des options de filtrage.
+> Sélection d'une option : Met à jour la liste principale en conséquence.
+> Clic sur le bouton "Réinitialiser" : Ramène tous les filtres à leur état par défaut et réaffiche l'ensemble des données.
 * Si désactivé : 
-> -
+> Un filtre peut être désactivé si il n'y a aucune option de filtrage disponible. Dans ce cas, il est généralement grisé et ne répond pas aux clics..
 * Contraintes : 
-> -
+> Performance : L'application de filtres ne doit pas entraîner de latence significative, même avec un grand nombre de données.
+> Accessibilité : La navigation au clavier doit être possible, et les filtres doivent être compatibles avec les technologies d'assistance.
 * Exemple visuel :  
+<img width="627" height="45" alt="Capture d’écran 2025-09-23 à 17 16 57" src="https://github.com/user-attachments/assets/2f441399-621e-45a3-b915-a3bf3aecbb9e" />
+
 
 ### Drop and down : 
 * Description : 
