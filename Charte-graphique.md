@@ -351,22 +351,24 @@ Comportement :
 
 ### Accordéons : 
 * Description : 
-> -
+> Les accordéons sont des composants qui organisent le contenu de manière concise en le dissimulant dans des panneaux dépliables. Ils sont idéaux pour structurer des listes longues ou des informations complexes, permettant à l'utilisateur de se concentrer sur une section à la fois. Ils se composent d'un en-tête cliquable et d'un contenu qui peut être masqué ou révélé.
 * Styles : 
-> -
+> Les en-têtes contiennent un titre et une icône et parfois sont de véritables cards (Compétences). Le style de l'en-tête de l'accordéon change lorsque le panneau est ouvert pour indiquer son état actif. Le contenu du panneau est masqué ou affiché sous l'en-tête.
 * Taille : 
-> -
-* Propriétés : 
-> -
+> La largeur de l'accordéon s'adapte à la zone de l'interface dans laquelle il est placé (écran principal ou drawer). Sa hauteur est variable et s'ajuste pour afficher tout le contenu une fois déplié.
 * Comportement : 
-> -
+> L'accordéon est un conteneur dynamique. Lorsque l'en-tête est cliqué, il s'anime en s'ouvrant ou en se fermant, révélant ou masquant son contenu. Tous les groupes d'accordéons sont configurés pour qu'un seul puisse être ouvert à la fois. Pour que plusieurs puissent être ouverts simultanément, il faut le préciser au développement.
 * Clic : 
-> -
+> Un clic sur l'en-tête de l'accordéon bascule son état d'ouverture. Si l'accordéon était fermé, il s'ouvre, et s'il était ouvert, il se ferme. Dans un groupe d'accordéons où un seul peut être ouvert à la fois, l'ouverture d'un accordéon ferme automatiquement les autres.
 * Si désactivé : 
-> -
+> Un accordéon peut être désactivé si son contenu n'est pas disponible ou si l'utilisateur n'a pas les permissions d'y accéder. Dans cet état, l'en-tête de l'accordéon est grisé et ne répond pas aux clics.
 * Contraintes : 
-> -
+> Accessibilité : L'accordéon doit être navigable au clavier, et les lecteurs d'écran doivent pouvoir le lire et détecter son état (ouvert/fermé).
+> Lisibilité : Les titres doivent être courts et clairs.
+> Performance : Les animations d'ouverture et de fermeture doivent être fluides et ne pas causer de ralentissements de l'interface.
 * Exemple visuel : 
+<img width="813" height="574" alt="Capture d’écran 2025-09-23 à 17 41 22" src="https://github.com/user-attachments/assets/fe805398-4221-4285-89c4-ec53481d9741" />
+
 
 ## Catégorie Affichage de contenu et widget
 
