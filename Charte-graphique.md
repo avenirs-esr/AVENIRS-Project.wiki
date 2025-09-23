@@ -235,7 +235,7 @@ aucune action, curseur non interactif.
 * Contraintes : 
 > Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
 *Exemple visuel : 
-<img width="1420" height="1042" alt="boutons" src="https://github.com/user-attachments/assets/529684fe-f7b1-494a-b790-2a147d8b75e7" />
+<img width="474" height="350" alt="Capture d’écran 2025-09-23 à 11 50 34" src="https://github.com/user-attachments/assets/8cd57c39-1631-4118-8bed-f98816869a32" />
 
 
 ### Autres boutons : 
