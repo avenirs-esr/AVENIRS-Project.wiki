@@ -285,23 +285,25 @@ Comportement :
 <img width="693" height="302" alt="Capture d’écran 2025-09-23 à 14 19 32" src="https://github.com/user-attachments/assets/97477f3b-565e-48f8-8044-1728becb0dc2" />
 
 
-### Stepper :* Description : 
-> -
+### Stepper :
+* Description : 
+> composant de l'interface utilisateur qui guide l'utilisateur à travers un processus à plusieurs étapes, dans un ordre séquentiel. Il est conçu pour donner à l'utilisateur un aperçu de sa progression et pour faciliter le passage d'une étape à l'autre. Il existe deux variantes principales pour ce composant : le stepper vertical et le stepper horizontal.
 * Styles : 
-> -
+> Les steppers, qu'ils soient verticaux ou horizontaux, utilisent des indicateurs visuels pour représenter chaque étape : des cercles numérotés. L'étape active est mise en évidence par une couleur d'accentuation (le bleu) et un cercle en contour de plus par rapport aux étapes précédentes. Les étapes futures sont en transparence de bleu.
 * Taille : 
-> -
-* Propriétés : 
-> -
+> La taille s'adapte en respectant le contenant.
 * Comportement : 
-> -
+> Stepper horizontal : chaque étape est affichée l'une à côté de l'autre, ce qui donne une vue d'ensemble rapide du processus.
+> Stepper vertical : chaque étape est empilée, souvent avec un espace plus grand en dessous pour des informations supplémentaires ou des formulaires. Le stepper vertical est plus approprié pour des processus avec de nombreuses étapes.
 * Clic : 
-> -
-* Si désactivé : 
-> -
+> Ces steppers sont des indicateurs du processus en cours. Ils ne permettent pas d'aller à l'étape souhaitée au clic sur l'élément en question. Ils se mettent jour en fonction de l'avancement du processus.
 * Contraintes : 
-> -
+> Logique de progression : le stepper doit suivre la logique du processus, s'assurant que les étapes sont complétées dans le bon ordre.
+> Lisibilité : la taille du texte et les icônes doivent être suffisamment grandes pour être lisibles.
+> Responsive : le stepper horizontal peut avoir du mal à s'adapter à des écrans étroits, il pourrait alors se transformer en un stepper vertical ou en une autre solution de navigation.
 * Exemple visuel : 
+<img width="584" height="236" alt="Capture d’écran 2025-09-23 à 14 27 32" src="https://github.com/user-attachments/assets/c99777f0-606b-482d-8d1c-287de0ec7447" />
+
 
 ### Filtres : 
 * Description : 
