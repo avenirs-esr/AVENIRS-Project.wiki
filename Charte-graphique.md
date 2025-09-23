@@ -231,7 +231,7 @@ Comportement :
 * Clic : 
 > exécute l’action définie par le contexte (soumission, redirection, ouverture modale).
 * Si désactivé : 
-aucune action, curseur non interactif.
+> aucune action, curseur non interactif.
 * Contraintes : 
 > Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
 * Exemple visuel : 
@@ -267,7 +267,7 @@ aucune action, curseur non interactif.
 
 ### Sélecteurs : 
 * Description : 
-> -
+> composants d'interface qui permettent à l'utilisateur de choisir une option parmi une liste. Dans ce cas, nous avons deux types de sélecteurs: un groupe de trois sélecteurs en cascade qui dépendent les uns des autres, et un groupe de deux sous-sélecteurs qui apparaissent dans des boîtes de dialogue ou des zones contextuelles.
 * Styles : 
 > -
 * Taille : 
