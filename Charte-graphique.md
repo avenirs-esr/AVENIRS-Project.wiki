@@ -234,28 +234,18 @@ Comportement :
 aucune action, curseur non interactif.
 * Contraintes : 
 > Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
-*Exemple visuel : 
+* Exemple visuel : 
 <img width="474" height="350" alt="Capture d’écran 2025-09-23 à 11 50 34" src="https://github.com/user-attachments/assets/8cd57c39-1631-4118-8bed-f98816869a32" />
 
 
 ### Autres boutons : 
 * Description : 
-> Le composant "autres boutons" regroupe trois types d'éléments d'interface utilisateur essentiels pour recueillir les choix des utilisateurs : le bouton radio, la case à cocher et l'interrupteur. Le bouton radio est utilisé pour des sélections mutuellement exclusives où un seul choix est possible, tandis que la case à cocher permet de sélectionner une ou plusieurs options de manière indépendante. L'interrupteur sert à basculer rapidement entre deux états, comme "on" et "off" ou "activé" et "désactivé".
+> Le composant "autres boutons" regroupe trois types d'éléments d'interface utilisateur essentiels pour recueillir les choix des utilisateurs : le bouton radio, la case à cocher et l'interrupteur. Le bouton radio est utilisé pour des sélections mutuellement exclusives où un seul choix est possible, tandis que la case à cocher permet de sélectionner une ou plusieurs options de manière indépendante. L'interrupteur sert à basculer rapidement entre deux états, "activé" et "désactivé".
 * Styles : 
 > Les styles de ces boutons sont minimalistes et clairs. Le bouton radio est représenté par un cercle qui se remplit d'un point lors de la sélection. La case à cocher est un carré qui affiche une coche lorsque cochée. L'interrupteur est un bouton qui glisse d'un côté à l'autre sur une piste, la couleur de la piste changeant pour indiquer l'état.
 * Taille : 
 > Ces boutons sont de petite taille pour optimiser l'espace, avec un libellé à côté. La taille du curseur et de la piste de l'interrupteur est également proportionnelle à la taille du texte associé.
 * Propriétés : 
-> Description
-Le composant "autres boutons" regroupe trois types d'éléments d'interface utilisateur essentiels pour recueillir les choix des utilisateurs : le bouton radio, la case à cocher et l'interrupteur. Le bouton radio est utilisé pour des sélections mutuellement exclusives où un seul choix est possible, tandis que la case à cocher permet de sélectionner une ou plusieurs options de manière indépendante. L'interrupteur sert à basculer rapidement entre deux états, comme "on" et "off" ou "activé" et "désactivé".
-
-Styles
-Les styles de ces boutons sont minimalistes et clairs. Le bouton radio est représenté par un cercle qui se remplit d'un point lors de la sélection. La case à cocher est un carré qui affiche une coche lorsque cochée. L'interrupteur est un bouton qui glisse d'un côté à l'autre sur une piste, la couleur de la piste changeant pour indiquer l'état.
-
-Taille
-Ces boutons sont généralement de petite taille pour optimiser l'espace, avec un libellé à côté. La taille du curseur et de la piste de l'interrupteur est également proportionnelle à la taille du texte associé.
-
-Propriétés
 > Bouton radio : Une propriété de nom de groupe qui garantit que le choix est unique au sein de ce groupe, et un libellé pour chaque option.
 > Case à cocher : Une propriété pour indiquer si la case est cochée.
 > Interrupteur : Une propriété pour indiquer si l'interrupteur est activé ou désactivé.
