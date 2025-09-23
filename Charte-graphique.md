@@ -267,22 +267,23 @@ Comportement :
 
 ### Sélecteurs : 
 * Description : 
-> composants d'interface qui permettent à l'utilisateur de choisir une option parmi une liste. Dans ce cas, nous avons deux types de sélecteurs: un groupe de trois sélecteurs en cascade qui dépendent les uns des autres, et un groupe de deux sous-sélecteurs qui apparaissent dans des boîtes de dialogue ou des zones contextuelles.
+> composants d'interface qui permettent à l'utilisateur de choisir une option parmi une liste. Dans ce cas, nous avons deux types de sélecteurs: un groupe de deux sélecteurs en cascade qui dépendent les uns des autres, et un groupe de deux sous-sélecteurs qui apparaissent dans des boîtes de dialogue ou des zones contextuelles.
 * Styles : 
-> -
+> Les sélecteurs ont une apparence uniforme. Le sélecteur principal est imposant et peut contenir jusqu'à trois onglets. Le sous-sélecteur est plus discret et se comporte comme un filtre tri. Les derniers sélecteurs permettent de créer des onglets dans les blocs et les modales pour gagner de la place et catégoriser. 
 * Taille : 
-> -
-* Propriétés : 
-> -
+> Le sélecteur principal fait la largeur de l'écran avec hauteur fixe de 63px. Le sous-sélecteur peut avoir une hauteur de 40px ou 56px.
 * Comportement : 
-> -
+> Au clic sur un onglet du sélecteur principal, il est ensuite possible de cliquer sur le sélecteur secondaire. Ils sont indissociables, c'est-à-dire que le sélecteur secondaire dépend de l'onglet sélectionné. Pour les sélecteurs de zones, ils se comportent comme des onglets.
 * Clic : 
-> -
+> Au clic sur un sélecteur, l'onglet de l'écran se met à jour pour afficher le contenu sélectionné.
 * Si désactivé : 
-> -
+> Si un onglet est désactivé, il s'affiche en gris et l'utilisateur ne peut pas cliquer dessus.
 * Contraintes : 
-> -
+> Accessibilité : La navigation au clavier doit être possible pour parcourir les options.
+> Responsive : Les sélecteurs doivent s'adapter à la taille de l'écran, surtout pour les versions mobiles, où ils peuvent s'afficher en plein écran.
 * Exemple visuel : 
+<img width="693" height="302" alt="Capture d’écran 2025-09-23 à 14 19 32" src="https://github.com/user-attachments/assets/97477f3b-565e-48f8-8044-1728becb0dc2" />
+
 
 ### Stepper :* Description : 
 > -
