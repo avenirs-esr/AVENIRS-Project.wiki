@@ -165,7 +165,8 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 * Clic :
 > Clic sur un élément de menu principal : redirige vers la page ou la section correspondante. Si l'élément a un sous-menu, le clic peut le faire apparaître ou le masquer.
 > Clic sur le bouton de bascule : replie ou déploie le menu latéral.
-* Si désactivé : Un élément de menu peut être désactivé si l'utilisateur n'a pas la permission d'y accéder. L'élément serait alors affiché en gris plus clair et ne serait pas cliquable. Un message peut apparaître au survol pour expliquer la raison (ex : "Ce niveau de compétence n'est pas encore initié")
+* Si désactivé : 
+> Un élément de menu peut être désactivé si l'utilisateur n'a pas la permission d'y accéder. L'élément serait alors affiché en gris plus clair et ne serait pas cliquable. Un message peut apparaître au survol pour expliquer la raison (ex : "Ce niveau de compétence n'est pas encore initié")
 * Contraintes : 
 > Accessibilité : le menu doit être navigable au clavier et compatible avec les lecteurs d'écran. Les étiquettes et les états doivent être bien définis.
 > Responsive : la version repliée est essentielle pour l'affichage sur des écrans plus petits.
@@ -209,40 +210,70 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 
 ### Boutons : 
 **Bouton principal (Primary Button)**
-* Description : Sert à déclencher une action principale sur une page (valider, sauvegarder, publier).
-* Variantes : bleus, gris, couleurs des compétences
-* Styles : flat, stroke
-* Tailles : 2 tailles
-* États : Enabled, Hover, Disabled
-Propriétés : Texte facultatif (max. 25 caractères, verbe d’action), Icône facultative à gauche, au moins un des deux éléments doit être présent. Issue à privilégier : utilisation texte + icône
+* Description : 
+> composant interactif de l'interface utilisateur. Il est conçu pour déclencher une action ou un événement lorsqu'il est cliqué. Il peut être utilisé pour soumettre un formulaire, annuler une action, ouvrir une fenêtre, ou naviguer vers une autre page.
+* Variantes : 
+> bleus, gris, couleurs des compétences 
+> flat, stroke
+> 2 tailles
+* États : 
+> Par défaut (Default) : l'apparence normale du bouton.
+> Survol (Hover) : lorsque la souris passe sur le bouton, le fond et le texte change de couleur ou la bordure apparait pour indiquer qu'il est cliquable.
+> Actif (Active) : l'état du bouton lorsqu'il est pressé.
+> Désactivé (Disabled) : le bouton est grisé, n'est pas cliquable et n'a aucun effet de survol. Il indique que l'action n'est pas possible dans le contexte actuel.
+> Chargement (Loading) : un indicateur de chargement (spinner) apparaît à la place du texte ou de l'icône, signalant que l'action est en cours.
+Propriétés : 
+> Texte facultatif (max. 25 caractères, verbe d’action), Icône facultative à gauche, au moins un des deux éléments doit être présent. Issue à privilégier : utilisation texte + icône
 Comportement :
-* Clic = exécute l’action définie par le contexte (soumission, redirection, ouverture modale).
-* Si désactivé = aucune action, curseur non interactif.
-* Contraintes : Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
-* Exemple visuel : [capture des 5 états du bouton].
+> Interaction : le bouton réagit au clic.
+> Validation : le bouton peut rester désactivé jusqu'à ce que les conditions nécessaires à l'action soient remplies (ex. : un formulaire valide).
+> Feedback : après un clic, le bouton peut changer d'état (ex. : passer à l'état de chargement, puis à l'état désactivé) pour donner un retour visuel à l'utilisateur.
+* Clic : 
+> exécute l’action définie par le contexte (soumission, redirection, ouverture modale).
+* Si désactivé : 
+aucune action, curseur non interactif.
+* Contraintes : 
+> Responsive : s’adapte en largeur 100% sur mobile avec texte qui disparait au besoin.
+*Exemple visuel : 
+<img width="1420" height="1042" alt="boutons" src="https://github.com/user-attachments/assets/529684fe-f7b1-494a-b790-2a147d8b75e7" />
+
 
 ### Autres boutons : 
 * Description : 
-> Composant qui se trouve en bas de chaque page web. Il sert de point de navigation secondaire et contient des informations importantes pour l'utilisateur, telles que des liens vers les pages "À propos", "Aide", "Ressources" et les mentions légales. Il comprend également des liens vers les réseaux sociaux et l'avis de droit d'auteur.
+> Le composant "autres boutons" regroupe trois types d'éléments d'interface utilisateur essentiels pour recueillir les choix des utilisateurs : le bouton radio, la case à cocher et l'interrupteur. Le bouton radio est utilisé pour des sélections mutuellement exclusives où un seul choix est possible, tandis que la case à cocher permet de sélectionner une ou plusieurs options de manière indépendante. L'interrupteur sert à basculer rapidement entre deux états, comme "on" et "off" ou "activé" et "désactivé".
 * Styles : 
-> Sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables sont en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques. Une zone bleu de 100px est présente pour y intégrer les informations des établissements sous licence.
+> Les styles de ces boutons sont minimalistes et clairs. Le bouton radio est représenté par un cercle qui se remplit d'un point lors de la sélection. La case à cocher est un carré qui affiche une coche lorsque cochée. L'interrupteur est un bouton qui glisse d'un côté à l'autre sur une piste, la couleur de la piste changeant pour indiquer l'état.
 * Taille : 
-> Le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages : 572px
+> Ces boutons sont de petite taille pour optimiser l'espace, avec un libellé à côté. La taille du curseur et de la piste de l'interrupteur est également proportionnelle à la taille du texte associé.
 * Propriétés : 
-> On retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
+> Description
+Le composant "autres boutons" regroupe trois types d'éléments d'interface utilisateur essentiels pour recueillir les choix des utilisateurs : le bouton radio, la case à cocher et l'interrupteur. Le bouton radio est utilisé pour des sélections mutuellement exclusives où un seul choix est possible, tandis que la case à cocher permet de sélectionner une ou plusieurs options de manière indépendante. L'interrupteur sert à basculer rapidement entre deux états, comme "on" et "off" ou "activé" et "désactivé".
+
+Styles
+Les styles de ces boutons sont minimalistes et clairs. Le bouton radio est représenté par un cercle qui se remplit d'un point lors de la sélection. La case à cocher est un carré qui affiche une coche lorsque cochée. L'interrupteur est un bouton qui glisse d'un côté à l'autre sur une piste, la couleur de la piste changeant pour indiquer l'état.
+
+Taille
+Ces boutons sont généralement de petite taille pour optimiser l'espace, avec un libellé à côté. La taille du curseur et de la piste de l'interrupteur est également proportionnelle à la taille du texte associé.
+
+Propriétés
+> Bouton radio : Une propriété de nom de groupe qui garantit que le choix est unique au sein de ce groupe, et un libellé pour chaque option.
+> Case à cocher : Une propriété pour indiquer si la case est cochée.
+> Interrupteur : Une propriété pour indiquer si l'interrupteur est activé ou désactivé.
 * Comportement : 
-> Le footer est fixe en bas de chaque page web.
+> Bouton radio : La sélection d'un bouton en désélectionne automatiquement tous les autres dans le même groupe.
+> Case à cocher : L'utilisateur peut cocher autant de cases qu'il le souhaite, sans que cela n'affecte les autres cases.
+> Interrupteur : Un simple clic sur l'interrupteur bascule son état de manière immédiate.
 * Clic : 
-> Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
-> Clic sur le bouton "Contacter l'administrateur" : ouvre une fenêtre modale avec un formulaire de contact ou redirige vers une page de contact spécifique.
-> Clic sur les icônes de réseaux sociaux : ouvre une nouvelle fenêtre de navigateur qui dirige l'utilisateur vers le profil de l'entreprise sur le réseau social sélectionné.
+> Bouton radio : Le clic sur un bouton radio sélectionne cette option et désélectionne les autres.
+> Case à cocher : Le clic alterne entre l'état "coché" et "non coché".
+> Interrupteur : Le clic change l'état de l'interrupteur entre "Activé" et "Désactivé".
 * Si désactivé : 
-> Si un lien ou un bouton est désactivé, il devrait être affiché en gris plus clair et ne pas répondre aux clics, pour indiquer qu'il n'est pas actif pour le moment.
+> Lorsque ces boutons sont désactivés, ils sont visuellement grisés. Ils conservent leur état (coché/décoché ou activé/désactivé), mais l'utilisateur ne peut pas le modifier.
 * Contraintes : 
-> Accessibilité : le contraste des couleurs doit respecter les normes d'accessibilité (WCAG) pour être lisible par tous.
-> Adaptabilité : le footer doit s'adapter aux différentes tailles d'écran, en particulier pour les versions mobiles, où les colonnes peuvent se superposer.
-> Maintenance : les liens et les icônes doivent être facilement mis à jour via un système de gestion de contenu (CMS) ou un fichier de configuration, sans nécessiter de changements dans le code.
+> Tous ces boutons doivent respecter des contraintes d'accessibilité pour les utilisateurs naviguant au clavier ou utilisant des lecteurs d'écran. Les libellés doivent être clairs et ne doivent pas être liés à un seul bouton, mais à l'ensemble de l'option. Le contraste des couleurs doit également être suffisant pour une bonne lisibilité.
 * Exemple visuel : 
+<img width="605" height="227" alt="Capture d’écran 2025-09-23 à 11 49 22" src="https://github.com/user-attachments/assets/7774bf44-bc2f-47f2-8a21-f84c1c6773a9" />
+
 
 ### Sélecteurs : 
 * Description : 
