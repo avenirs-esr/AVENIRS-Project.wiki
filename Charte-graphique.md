@@ -327,24 +327,27 @@ Comportement :
 <img width="627" height="45" alt="Capture d’écran 2025-09-23 à 17 16 57" src="https://github.com/user-attachments/assets/2f441399-621e-45a3-b915-a3bf3aecbb9e" />
 
 
-### Drop and down : 
+### modaux contextuels : 
 * Description : 
-> -
+> Ces panneaux apparaissent après une action de l'utilisateur, comme le clic sur un bouton de filtre ou sur un lien de menu. Ils sont conçus pour offrir des fonctionnalités spécifiques (filtrage, notification, navigation) sans rediriger l'utilisateur vers une autre page.
 * Styles : 
-> -
+> Le style général est un panneau flottant avec des coins légèrement arrondis et une ombre portée ou un contour bleu pour le faire ressortir du reste de l'interface. Les couleurs d'accentuation sont le bleu foncé pour les titres et icônes, et le blanc pour l'arrière-plan du panneau. Les boutons de validation et d'annulation ("Valider", "Fermer") sont en texte, et les boutons d'action sont mis en évidence par leur couleur ou leur position. Les icônes sont simples et en ligne.
 * Taille : 
-> -
-* Propriétés : 
-> -
+> La taille des panneaux est variable et s'adapte à leur contenu. Un menu déroulant et un panneau de filtres sont plus étroits, tandis que les panneaux de notifications sont plus larges pour accommoder le contenu. Leur position est également variable, apparaissant près de l'élément qui les a déclenchés.
 * Comportement : 
-> -
+> Ces panneaux apparaissent en surcouche du reste de l'interface. Ils ne sont pas ancrés à un endroit fixe de la page, mais sont positionnés en fonction du composant qui les a appelés. Ils restent visibles jusqu'à ce que l'utilisateur interagisse avec un bouton d'action ("Fermer") ou clique en dehors du panneau. Les boutons "Réinitialiser" et "Fermer" apparaissent uniquement si au moins une case est cochée dans les filtres.
 * Clic : 
-> -
+> Clic sur un élément de filtre (case à cocher) : Coche ou décoche l'option correspondante. Cela active ou désactive également l'affichage des boutons "Réinitialiser" et "Fermer". 
+> Clic sur un bouton d'action : Exécute l'action correspondante (fermer le panneau, valider une sélection, etc.).
+> Clic à l'extérieur du panneau : Ferme le panneau sans valider les changements.
 * Si désactivé : 
-> -
+> Si un panneau est désactivé, il ne s'affichera pas car le clic sur le parent composant sera inactif.
 * Contraintes : 
-> -
+> Accessibilité : La navigation doit être possible au clavier, et le panneau doit être bien géré par les lecteurs d'écran.
+> Positionnement : Le panneau doit s'afficher correctement sur différentes résolutions d'écran sans être masqué.
 * Exemple visuel : 
+<img width="635" height="606" alt="Capture d’écran 2025-09-23 à 17 28 01" src="https://github.com/user-attachments/assets/987cea32-6fb2-4c74-9574-f919e41aadf1" />
+
 
 ### Accordéons : 
 * Description : 
