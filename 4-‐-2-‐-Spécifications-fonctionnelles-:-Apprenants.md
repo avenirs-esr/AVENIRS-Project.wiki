@@ -289,14 +289,14 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | ⏳ |  |
-| Apprenant | [Associer une trace à un niveau de compétence depuis la bibliothèque de traces](https://github.com/avenirs-esr/AVENIRS-Project/issues/212) | Sprint 5 | 📝 |  |
-| Apprenant | [Consulter la liste exhaustive de mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/223) | Sprint 5 | 📝 |  |
+| Apprenant | [Associer une trace à un niveau de compétence depuis la bibliothèque de traces](https://github.com/avenirs-esr/AVENIRS-Project/issues/212) | Sprint 5 | ⏳ |  |
+| Apprenant | [Consulter la liste exhaustive de mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/223) | Sprint 5 | ⏳ |  |
 | Apprenant | [Consulter le détail de la trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/40) | Sprint 5 | 📝 |  |
 | Apprenant | [Déclarer l'authenticité de ma trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/405) | Sprint 3 | ⏳ |  |
 | Apprenant | [Déclarer l'usage de l'IA](https://github.com/avenirs-esr/AVENIRS-Project/issues/407) | Sprint 3 | ⏳ |  |
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | ⏳ |  |
 | Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 5 | 📝 |  |
-| Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | 📝 |  |
+| Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | ⏳ |  |
 | Apprenant | [Rechercher une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/151) | Sprint 5 | 📝 |  |
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | ⏳ |  |
 <!-- US_TABLE_END_5 -->
@@ -544,10 +544,10 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ✅ |  |
-| Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | ✅ |  |
-| Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | ✅ |  |
-| Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/121) | Sprint 1 | ✅ |  |
+| Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ⏳ |  |
+| Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | ⏳ |  |
+| Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | ⏳ |  |
+| Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/121) | Sprint 1 | ⏳ |  |
 <!-- US_TABLE_END_3 -->
 
 <!-- US_TABLE_START_38 -->
@@ -564,7 +564,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter la liste des Open badges](https://github.com/avenirs-esr/AVENIRS-Project/issues/386) | — | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive de mes compétences complémentaires](https://github.com/avenirs-esr/AVENIRS-Project/issues/84) | Sprint 3 | ⏳ |  |
 | Apprenant | [Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées](https://github.com/avenirs-esr/AVENIRS-Project/issues/83) | Sprint 3 | ⏳ |  |
-| Apprenant | [Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/401) | Sprint 3 | ✅ |  |
+| Apprenant | [Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/401) | Sprint 3 | ⏳ |  |
 | Apprenant | [Consulter le détail d'une compétence visées par une formation passée](https://github.com/avenirs-esr/AVENIRS-Project/issues/387) | — | 📝 |  |
 | Apprenant | [Consulter le détail d'une expérience](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | — | 📝 |  |
 | Apprenant | [Consulter le statut d'un niveau de compétence terminé depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées](https://github.com/avenirs-esr/AVENIRS-Project/issues/396) | — | 📝 |  |
