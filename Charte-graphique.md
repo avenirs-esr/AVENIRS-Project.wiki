@@ -400,9 +400,9 @@ Comportement :
 * Taille : 
 > Il existe des tailles différentes des cards. Certaines cards comme les objets "compétences" et "AMS" prennent toute la largeur de l'espace réservé au contenu. En hauteur, elles se limitent à 174px. Les cards "traces" originales font du 660x223px. Ensuite, toutes ces cards sont disponibles en version minimale avec des informations sommaire, notamment pour la page d'accueil.
 * Comportement : 
-> 
+> -
 * Clic : 
-> Un clic sur la card, l'utilisateur accède au détail de l'objet correspondant. Ainsi, quand il clique sur une card "Compétence", il accède au détail de la compétence en question, avec ses niveaux mais également sa progression dans la compétence et son évaluation. 
+> Au clic sur la card, l'utilisateur accède au détail de l'objet correspondant. Ainsi, quand il clique sur une card "Compétence", il accède au détail de la compétence en question, avec ses niveaux mais également sa progression dans la compétence et son évaluation. 
 * Si désactivé : 
 > Si une card est désactivée, elle apparaitre en grisé et sans aucun badge ni statut.
 * Contraintes : 
@@ -411,18 +411,111 @@ Comportement :
 <img width="693" height="596" alt="Capture d’écran 2025-09-25 à 15 31 35" src="https://github.com/user-attachments/assets/22a5db29-e9ac-4470-8f9d-9c5a2834a4a3" />
 
 ### Blocs Texte :
+* Description : 
+> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+* Styles : 
+> -
+* Taille : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Tableaux :
+* Description : 
+> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+* Styles : 
+> Les tableaux utilisent une grille de lignes et de colonnes pour organiser l'information. Les en-têtes de colonne sont en gras pour se distinguer des données. Les cellules peuvent avoir un fond de couleur différente pour une meilleure lisibilité, ainsi que des contours. On privilégie les tons de gris et le blanc pour laisser de la place à l'information.
+* Taille : 
+> Aucune taille prédéfinie
+* Comportement : 
+> Certains tableaux croisés sont personnalisables par l'utilisateur. Il peut choisir la donnée entrante. D'autres tableaux possèdent du contenu cliquable qui redirige vers plus de détail. 
+* Clic : 
+> Au clic sur le contenu, l'utilisateur est redirigé vers la page correspondante.
+* Si désactivé : 
+> Si un tableau est désactivé, il n'est pas cliquable et ne possède pas de contenu. Si une donnée est désactivée, elle est grisée et non cliquable.
+* Contraintes : 
+> Lisibilité : le tableau doit être facile à lire, même avec de nombreuses données.
+> Responsive : sur les petits écrans, le tableau doit se transformer pour rester utilisable (ex. : en masquant certaines colonnes ou en s'affichant en mode "liste").
+* Exemple visuel : 
+<img width="859" height="455" alt="Capture d’écran 2025-09-25 à 15 37 58" src="https://github.com/user-attachments/assets/f7622bbc-3016-4c4f-9b3b-e22a87ace538" />
+
 
 ## Catégorie Fenêtres d'information et modales
 
 ### Messages d'alerte :
+* Description : 
+> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+* Styles : 
+> -
+* Taille : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Drawer:
+* Description : 
+> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+* Styles : 
+> -
+* Taille : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Fenêtre modale :
+* Description : 
+> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+* Styles : 
+> -
+* Taille : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Messagerie :
+* Description : 
+> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+* Styles : 
+> -
+* Taille : 
+> -
+* Comportement : 
+> -
+* Clic : 
+> -
+* Si désactivé : 
+> -
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 
 # LA BIBLIOTHÈQUE ICONOGRAPHIQUE
