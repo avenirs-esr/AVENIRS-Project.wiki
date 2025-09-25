@@ -393,6 +393,21 @@ Comportement :
 <img width="400" height="374" alt="Frame 220" src="https://github.com/user-attachments/assets/560075e0-4ccf-4aac-ab4d-a261062a6bd0" />
 
 ### Cards : 
+* Description : 
+> Les cards sont des objets majeurs de COFOLIO. Elles représentent des éléments tangibles pour l'utilisateur : Compétences, AMS, Traces, CV, Pages libres etc. Chaque card possède sa propre identité propre, déclinée sous différentes tailles, ce qui permet de créer des repères visuels et des points de contact rapides pour l'utilisateur.
+* Styles : 
+> Bien que chaque card est sa propre identité, le style général est semblable. Il y a une couleur prédominante, toujours positionnée au même endroit. La card est complétée par un titre, un sous-titre et des badges et statuts.
+* Taille : 
+> Il existe des tailles différentes des cards. Certaines cards comme les objets "compétences" et "AMS" prennent toute la largeur de l'espace réservé au contenu. En hauteur, elles se limitent à 174px. Les cards "traces" originales font du 660x223px. Ensuite, toutes ces cards sont disponibles en version minimale avec des informations sommaire, notamment pour la page d'accueil.
+* Comportement : 
+> 
+* Clic : 
+> Un clic sur la card, l'utilisateur accède au détail de l'objet correspondant. Ainsi, quand il clique sur une card "Compétence", il accède au détail de la compétence en question, avec ses niveaux mais également sa progression dans la compétence et son évaluation. 
+* Si désactivé : 
+> Si une card est désactivée, elle apparaitre en grisé et sans aucun badge ni statut.
+* Contraintes : 
+> -
+* Exemple visuel : 
 
 ### Blocs Texte :
 
