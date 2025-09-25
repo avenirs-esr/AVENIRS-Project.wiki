@@ -372,11 +372,29 @@ Comportement :
 
 ## Catégorie Affichage de contenu et widget
 
-### Widget :
+### Widget : 
+* Description : 
+> Un widget est un module réutilisable qui affiche des informations spécifiques et permet des interactions limitées. Il est conçu pour être compact et placé en page d'accueil pour fournir un aperçu rapide des données clés ou des fonctionnalités. Les widgets agissent comme des "fenêtres" sur des applications ou des données plus vastes, permettant à l'utilisateur d'accéder à l'essentiel sans naviguer vers une nouvelle page.
+* Styles : 
+> un design épuré, avec des coins arrondis et un fond blanc pour les distinguer visuellement du reste de la page. La hiérarchie du composant est comme suite : Titre, sous-titre, information, bouton d'accès vers la page correspondante. Ces informations prendront souvent l'aspect de cards. Le style peut varier en fonction du type d'information affichée, mais il maintient une cohérence visuelle pour s'intégrer harmonieusement.
+* Taille : 
+> Leur taille est dépendante de l'information contenue. Il est tout de même préconisé de se servir des deux largeurs prédéfinies sur la page d'accueil (400px / 912px). La hauteur peut varier sans problème. 
+* Comportement : 
+> Il faut penser les widget comme un ensemble sur une grille de 3 colonnes. Leurs comportements s'adaptent à cette grille. Dans un premier temps, ils ne sont pas personnalisables mais à terme, ils pourraient être amenés à évoluer en ce sens pour devenir modulables dans leur taille et sur la grille. Dans chaque widget, il s'agit d'un simple affichage avec bouton de redirection. 
+* Clic : 
+> Au clic sur le bouton de redirection, l'utilisateur est automatiquement reconduit sur les page où se trouvent le contenu.
+* Contraintes : 
+> Simplicité : Un widget doit être simple et ne pas surcharger l'utilisateur d'informations. Son rôle est de donner un aperçu.
+> Réactivité : Le widget doit être réactif et s'adapter à différentes tailles d'écran sans perdre en lisibilité.
+> Performance : Les widgets doivent se charger rapidement pour ne pas ralentir l'interface. Les données affichées doivent être à jour.
+> Interactivité limitée : Le but d'un widget n'est pas de remplacer l'application complète, mais de la compléter. Les interactions doivent donc être limitées et bien définies.
+* Exemple visuel : 
+<img width="912" height="771" alt="Frame 219" src="https://github.com/user-attachments/assets/62363860-ee29-4d94-ba8e-c202881c4100" />
+<img width="400" height="374" alt="Frame 220" src="https://github.com/user-attachments/assets/560075e0-4ccf-4aac-ab4d-a261062a6bd0" />
+
+### Cards : 
 
 ### Blocs Texte :
-
-### Cards :
 
 ### Tableaux :
 
