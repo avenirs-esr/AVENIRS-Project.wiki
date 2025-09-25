@@ -408,6 +408,7 @@ Comportement :
 * Contraintes : 
 > -
 * Exemple visuel : 
+<img width="693" height="596" alt="Capture d’écran 2025-09-25 à 15 31 35" src="https://github.com/user-attachments/assets/22a5db29-e9ac-4470-8f9d-9c5a2834a4a3" />
 
 ### Blocs Texte :
 
