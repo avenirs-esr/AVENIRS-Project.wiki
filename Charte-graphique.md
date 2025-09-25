@@ -412,20 +412,20 @@ Comportement :
 
 ### Blocs Texte :
 * Description : 
-> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+> Les blocs de texte sont conçu pour afficher des informations textuelles de manière structurée et organisée. Ils peuvent varier en complexité, allant d'un simple paragraphe à un conteneur plus élaboré qui inclut un titre, un sous-titre, et d'autres éléments. Son but est de présenter clairement le contenu à l'utilisateur, que ce soit une description, un ensemble de données ou des instructions.
 * Styles : 
-> -
+> Ils ont un style minimaliste pour ne pas distraire du contenu. Ils ont très souvent un fond gris ou blanc, un contour fin gris quand c'est un fond blanc, ou même être une simple ligne de texte sur la page, notamment pour les titres. La typographie est cruciale pour la lisibilité, avec des tailles de police, des poids et des couleurs variés pour créer une hiérarchie visuelle entre les titres, les sous-titres et les paragraphes. Certains blocs peuvent inclure des éléments décoratifs comme des icônes ou des "badges" pour catégoriser ou mettre en évidence l'information.
 * Taille : 
-> -
+> La taille d'un bloc de texte est variable et s'adapte à son contenu. Il peut être une petite boîte compacte ou une section plus large qui s'étend sur la page. La hauteur s'ajuste pour contenir tout le texte, et la largeur peut être fixe ou réactive pour s'adapter à la taille de l'écran.
 * Comportement : 
-> -
-* Clic : 
-> -
-* Si désactivé : 
-> -
+> La plupart des blocs de texte sont statiques et ne réagissent pas au clic. Cependant, certains peuvent avoir des fonctionnalités interactives. Un bloc peut s'agrandir pour afficher plus de détails (avec un lien "Afficher plus de détail"), ou un bouton peut servir de lien pour filtrer renvoyer à d'autres contenus. Le comportement est généralement simple et se limite à la présentation de l'information.
 * Contraintes : 
-> -
+> Lisibilité : Le texte doit être facilement lisible, avec un contraste de couleur suffisant entre le texte et l'arrière-plan.
+> Cohérence : Les styles et les tailles de texte doivent être cohérents dans toute l'interface pour une expérience utilisateur prévisible.
+> Responsive : Les blocs de texte doivent s'adapter à la taille de l'écran sans causer de débordement de texte ou de problèmes de mise en page.
 * Exemple visuel : 
+<img width="466" height="653" alt="Capture d’écran 2025-09-25 à 17 04 07" src="https://github.com/user-attachments/assets/4c1a7254-f9a8-4b0b-8b6c-d26498086bcc" />
+
 
 ### Tableaux :
 * Description : 
