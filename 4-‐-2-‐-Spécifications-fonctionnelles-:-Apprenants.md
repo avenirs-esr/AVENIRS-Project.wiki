@@ -138,7 +138,7 @@ Attributs affichés d'une compétences ROME 4.0  :
 | Apprenant | [Consulter la page évaluation d'une compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/508) | — | 📝 |  |
 | Apprenant | [Consulter la page progression d’une compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/532) | — | 📝 |  |
 | Apprenant | [Consulter le commentaire du jury depuis la page évaluation d’un niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/525) | — | 📝 |  |
-| Apprenant | [Consulter le détail d'une compétence visée par ma formation](https://github.com/avenirs-esr/AVENIRS-Project/issues/39) | Sprint 5 | 📝 |  |
+| Apprenant | [Consulter le détail d'une compétence visée par ma formation](https://github.com/avenirs-esr/AVENIRS-Project/issues/39) | Sprint 5 | ⏳ |  |
 | Apprenant | [Consulter le nombre d'activités de mise en situation rencontrées depuis l'encart "Ma progression dans les niveaux"](https://github.com/avenirs-esr/AVENIRS-Project/issues/468) | — | 📝 |  |
 | Apprenant | [Consulter le nombre de familles de situations rencontrées depuis l'encart "Ma progression dans les niveaux"](https://github.com/avenirs-esr/AVENIRS-Project/issues/469) | — | 📝 |  |
 | Apprenant | [Consulter le nombre de traces déposées depuis l'encart "Ma progression dans les niveaux"](https://github.com/avenirs-esr/AVENIRS-Project/issues/475) | — | 📝 |  |
@@ -297,7 +297,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | ⏳ |  |
 | Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 5 | 📝 |  |
 | Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | ⏳ |  |
-| Apprenant | [Rechercher une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/151) | Sprint 5 | 📝 |  |
+| Apprenant | [Rechercher une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/151) | Sprint 5 | ⏳ |  |
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | ⏳ |  |
 <!-- US_TABLE_END_5 -->
 
