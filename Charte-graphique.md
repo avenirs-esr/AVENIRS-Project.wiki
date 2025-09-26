@@ -451,54 +451,75 @@ Comportement :
 
 ### Messages d'alerte :
 * Description : 
-> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+> Un message d'alerte est un composant qui fournit un retour d'information important, contextuel et non intrusif à l'utilisateur. Il est utilisé pour informer d'un succès, d'un avertissement, d'une erreur ou d'une simple notification. Contrairement aux modaux qui bloquent l'interface, les messages d'alerte apparaissent souvent dans le flux de la page ou en haut de l'écran pour être remarqués sans interrompre le flux de travail.
 * Styles : 
-> -
+> Les messages d'alerte utilisent des codes couleur standardisés pour communiquer leur intention :
+Succès : vert, pour indiquer qu'une action a réussi.
+Erreur : rouge ou rose, pour signaler un problème critique ou une action ayant échoué.
+Information : bleu, pour une information générale ou une notification neutre.
+Les blocs sont rectangulaire, ont des coins arrondis, et contiennent un texte court et clair, une icône pertinente et parfois un bouton de fermeture.
 * Taille : 
-> -
+> Il existe trois tailles. La première est de 480 px de largeur. Elle est utilisée pour les zones précises. La seconde fait 1087px et est utilisée pour l'écran entier. La dernière est plus spécifique et est utilisée lorsqu'il n'y aucunes informations disponibles. Elle fait la largeur de l'écran et ne possède pas de bouton de fermeture.
 * Comportement : 
-> -
+> Affichage : Le message apparaît après qu'un événement se soit produit : la soumission d'un formulaire, une page chargée ou un clic sur un bouton.
+> Fermeture : Le message d'alerte critique reste visible jusqu'à ce que l'utilisateur le ferme manuellement. Les alertes non critiques peuvent disparaître automatiquement après quelques secondes. Les informations de non disponibilité des contenus ne peuvent pas être enlevés.
+> Position : Les messages sont souvent fixés en haut de la fenêtre ou apparaissent au-dessus du contenu concerné.
 * Clic : 
-> -
-* Si désactivé : 
-> -
+> Le clic est limité au bouton de fermeture (croix "x") quand il est présent. Dans certains cas, le texte de l'alerte peut être cliquable pour fournir plus de détails sur l'erreur ou la réussite.
 * Contraintes : 
-> -
+> Clarté : Le message doit être immédiatement compréhensible.
+> Non-intrusif : Il ne doit pas bloquer le reste de l'interface ou nécessiter une interaction immédiate (sauf en cas d'erreur critique).
+> Accessibilité : La couleur et l'icône doivent être accompagnées d'un texte clair, et le rôle du message doit être accessible aux lecteurs d'écran.
 * Exemple visuel : 
+<img width="851" height="376" alt="Capture d’écran 2025-09-26 à 15 57 22" src="https://github.com/user-attachments/assets/31ad515e-d113-456f-8c35-ef084bc52c08" />
+
 
 ### Drawer:
 * Description : 
-> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+> Le drawer, panneau latéral coulissant, est un composant qui apparaît en surcouche, glissant depuis le bord de l'écran droit, pour afficher du contenu contextuel ou des formulaires. Il est utilisé pour permettre à l'utilisateur d'effectuer des tâches spécifiques (comme ajouter une nouvelle trace, modifier son profil) sans perdre le contexte de la page principale qui reste visible en arrière-plan
 * Styles : 
-> -
+> Le drawer est un panneau rectangulaire avec un fond uni blanc et une ombre portée pour le distinguer du contenu derrière lui. Il a un en-tête clair qui contient un titre de l'action ("Ajouter une trace") et une icône d'action. Le pied de page est réservé aux boutons d'action principaux, alignés à droite, avec un bouton principal mis en évidence ("ENREGISTRER") et un bouton secondaire ou d'annulation ("QUITTER").
 * Taille : 
-> -
+> La largeur du drawer est définie pour occuper une partie signification de l'écran, tout en laissant le contenu principal visible. Il a une taille fixe : il fait la hauteur de l'écran et 560px de largeur.
 * Comportement : 
-> -
+> Le tiroir apparaît avec une animation de glissement fluide depuis le bord de l'écran. Le contenu de la page principale devient légèrement grisé pour attirer l'attention sur le tiroir. Le tiroir reste ouvert tant que l'utilisateur n'a pas cliqué sur une action pour le fermer ("QUITTER", "ENREGISTRER").
 * Clic : 
-> -
+> Clic sur le bouton d'action principal ("ENREGISTRER/VALIDER") : Déclenche l'exécution de l'action, puis ferme le tiroir.
+> Clic sur le bouton d'annulation ("QUITTER/FERMER/ANNULER") : Ferme le tiroir et annule les modifications en cours.
+> Clic en dehors du tiroir : possible évolution, cela ferme le tiroir et annule les modifications.
 * Si désactivé : 
-> -
+> Le bouton d'action principal ("ENREGISTRER") est désactivé (grisé) et ne répond pas au clic tant que le formulaire n'est pas valide ou qu'il n'y a pas de données à enregistrer.
 * Contraintes : 
-> -
+> Accessibilité : Le tiroir doit être navigable au clavier, et la navigation doit être confinée à l'intérieur du tiroir tant qu'il est ouvert pour respecter l'ordre de tabulation.
+> Conservation des données : Une alerte doit être affichée si l'utilisateur tente de fermer le tiroir ("QUITTER") alors qu'il y a des modifications non enregistrées.
+> Performance : L'animation de glissement doit être fluide et rapide.
 * Exemple visuel : 
+<img width="303" height="516" alt="Capture d’écran 2025-09-26 à 15 57 57" src="https://github.com/user-attachments/assets/189aa705-454a-48aa-929b-1778ae9d3ab1" />
+
 
 ### Fenêtre modale :
 * Description : 
-> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+> La fenêtre modale apparaît au premier plan, suspendant temporairement l'interaction avec le contenu principal de la page. Elle est utilisée pour attirer l'attention de l'utilisateur pour permettre l'exécution d'une tâche critique, comme l'affichage des détails d'un élément ("Détail de ma trace") ou la confirmation d'une action.
 * Styles : 
-> -
+> La fenêtre modale est un conteneur rectangulaire blanc avec des coins arrondis et une ombre portée, centré dans l'écran. L'arrière-plan de la page est assombri pour concentrer l'attention sur la fenêtre. Elle a un en-tête contenant un titre informatif. Ce type de modale présente des actions clairement séparées : un bouton d'actions contextuelles en haut à droite (souvent un menu déroulant d'options) et une action de fermeture en bas à droite.
 * Taille : 
-> -
+> La taille est variable, mais la modale est conçue pour être suffisamment grande pour afficher le contenu détaillé sans nécessiter de défilement excessif. Elle ne prend jamais la totalité de l'écran, ce qui permet de conserver un lien visuel avec la page parente.
 * Comportement : 
-> -
+> Lorsqu'elle est ouverte, la fenêtre modale rend le contenu de la page principale non interactif. L'utilisateur doit interagir avec la modale pour retourner à la page. La fermeture se fait soit par le bouton d'action dédié ou parfois en cliquant sur l'arrière-plan désactivé (notamment pour les contenus d'affichage sans action comme le détail d'une trace)
 * Clic : 
-> -
+> Clic sur le bouton "PLUS D'ACTIONS" : Ouvre un menu déroulant d'actions contextuelles (modifier, supprimer, exporter, etc.).
+> Clic sur le bouton "FERMER LA FENÊTRE/QUITTER/VALIDER/ENREGISTRER" : Dissimule la modale et rend l'interface de la page parente à nouveau interactive.
+> Clic sur le "backdrop" : Méthode alternative pour fermer la fenêtre modale.
 * Si désactivé : 
-> -
+> Les actions à l'intérieur de la modale peuvent être désactivées si l'utilisateur n'a pas les permissions requises. Le bouton de fermeture n'est jamais désactivé.
 * Contraintes : 
-> -
+> Focus : Dès son apparition, la modale doit recevoir le focus clavier pour des raisons d'accessibilité.
+> Défilement : Si le contenu dépasse la hauteur de la fenêtre, seul le contenu de la modale doit pouvoir défiler, pas la page en arrière-plan.
+> Empilement : Il est fortement déconseillé d'ouvrir une modale par-dessus une autre modale.
+> Accessibilité : L'échappement (touche Echap) doit pouvoir fermer la modale.
 * Exemple visuel : 
+<img width="731" height="498" alt="Capture d’écran 2025-09-26 à 15 58 53" src="https://github.com/user-attachments/assets/aeb8a412-130f-4273-8f64-e01f0073beda" />
+
 
 ### Messagerie :
 * Description : 
@@ -516,6 +537,7 @@ Comportement :
 * Contraintes : 
 > -
 * Exemple visuel : 
+<img width="605" height="593" alt="Capture d’écran 2025-09-26 à 15 59 50" src="https://github.com/user-attachments/assets/7bc25280-32b7-4148-9ad6-5c8b143e939b" />
 
 
 # LA BIBLIOTHÈQUE ICONOGRAPHIQUE
