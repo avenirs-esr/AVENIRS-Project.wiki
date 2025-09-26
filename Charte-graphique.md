@@ -480,18 +480,18 @@ Les blocs sont rectangulaire, ont des coins arrondis, et contiennent un texte co
 * Styles : 
 > Le drawer est un panneau rectangulaire avec un fond uni blanc et une ombre portée pour le distinguer du contenu derrière lui. Il a un en-tête clair qui contient un titre de l'action ("Ajouter une trace") et une icône d'action. Le pied de page est réservé aux boutons d'action principaux, alignés à droite, avec un bouton principal mis en évidence ("ENREGISTRER") et un bouton secondaire ou d'annulation ("QUITTER").
 * Taille : 
-> La largeur du drawer est définie pour occuper une partie signification de l'écran, tout en laissant le contenu principal visible. Il a une taille fixe : il fait la hauteur de l'écran et 560px de largeur.
+> La largeur du drawer est définie pour occuper une partie signification de l'écran, tout en laissant le contenu principal visible. Il a une taille fixe. Il fait la hauteur de l'écran et 560px de largeur.
 * Comportement : 
-> Le tiroir apparaît avec une animation de glissement fluide depuis le bord de l'écran. Le contenu de la page principale devient légèrement grisé pour attirer l'attention sur le tiroir. Le tiroir reste ouvert tant que l'utilisateur n'a pas cliqué sur une action pour le fermer ("QUITTER", "ENREGISTRER").
+> Le drawer apparaît avec une animation de glissement fluide depuis le bord de l'écran. Le contenu de la page principale devient légèrement grisé pour attirer l'attention sur le drawer. Il reste ouvert tant que l'utilisateur n'a pas cliqué sur une action pour le fermer ("QUITTER", "ENREGISTRER").
 * Clic : 
-> Clic sur le bouton d'action principal ("ENREGISTRER/VALIDER") : Déclenche l'exécution de l'action, puis ferme le tiroir.
-> Clic sur le bouton d'annulation ("QUITTER/FERMER/ANNULER") : Ferme le tiroir et annule les modifications en cours.
-> Clic en dehors du tiroir : possible évolution, cela ferme le tiroir et annule les modifications.
+> Clic sur le bouton d'action principal ("ENREGISTRER/VALIDER") : Déclenche l'exécution de l'action, puis ferme le drawer.
+> Clic sur le bouton d'annulation ("QUITTER/FERMER/ANNULER") : Ferme le drawer et annule les modifications en cours.
+> Clic en dehors du drawer : possible évolution, cela ferme le tiroir et annule les modifications.
 * Si désactivé : 
 > Le bouton d'action principal ("ENREGISTRER") est désactivé (grisé) et ne répond pas au clic tant que le formulaire n'est pas valide ou qu'il n'y a pas de données à enregistrer.
 * Contraintes : 
-> Accessibilité : Le tiroir doit être navigable au clavier, et la navigation doit être confinée à l'intérieur du tiroir tant qu'il est ouvert pour respecter l'ordre de tabulation.
-> Conservation des données : Une alerte doit être affichée si l'utilisateur tente de fermer le tiroir ("QUITTER") alors qu'il y a des modifications non enregistrées.
+> Accessibilité : Le drawer doit être navigable au clavier, et la navigation doit être confinée à l'intérieur du drawer tant qu'il est ouvert pour respecter l'ordre de tabulation.
+> Conservation des données : Une alerte doit être affichée si l'utilisateur tente de fermer le drawer ("QUITTER") alors qu'il y a des modifications non enregistrées.
 > Performance : L'animation de glissement doit être fluide et rapide.
 * Exemple visuel : 
 <img width="303" height="516" alt="Capture d’écran 2025-09-26 à 15 57 57" src="https://github.com/user-attachments/assets/189aa705-454a-48aa-929b-1778ae9d3ab1" />
@@ -523,19 +523,28 @@ Les blocs sont rectangulaire, ont des coins arrondis, et contiennent un texte co
 
 ### Messagerie :
 * Description : 
-> Un tableau est un composant qui organise des données de manière structurée en lignes et en colonnes. Il est utilisé pour présenter des informations de manière claire et concise, ce qui facilite la comparaison et l'analyse des données. Le tableau peut être statique, avec un contenu fixe, ou dynamique, avec des données qui changent.
+> Le composant de messagerie est conçu pour faciliter la communication au sein de COFOLIO, en offrant une expérience d'échanges contextualisés. Il apparaît comme une zone flottante, permettant des échanges de messages, l'accès à différentes conversations (groupes/messages privés), et l'exécution d'actions liées aux messages (répondre, joindre des fichiers). Cette messagerie est disponible dans le COFOLIO étudiant mais également dans le COFOLIO enseignant.
 * Styles : 
-> -
+> Le composant est structuré à partir du drawer. C'est un exemple de l'utilisation possible du drawer. Les messages sont affichés dans des bulles de conversation (comme des "post-it"), souvent alignées à gauche ou à droite pour distinguer l'émetteur du récepteur. L'arrière-plan de la boîte est blanc. Il y a un en-tête pour le titre de la conversation et des éléments de navigation (onglets, boutons retour). La zone de saisie du message est clairement délimitée, et les actions comme "ENVOYER" sont mises en évidence. Il existe deux variantes de la messagerie : une pour les étudiants et une pour les enseignants.
 * Taille : 
-> -
+> La largeur du drawer est définie pour occuper une partie signification de l'écran, tout en laissant le contenu principal visible. Il a une taille fixe. Il fait la hauteur de l'écran et 560px de largeur.
 * Comportement : 
-> -
+> Outre le comportement du drawer, le composant prend en charge différents comportements de conversation :
+> Défilement : Le fil de conversation défile pour afficher les messages les plus récents en bas.
+> Navigation : Des boutons ou onglets permettent de passer d'un fil de discussion à un autre (ex. : "Mon Groupe", "Mes messages").
+> Saisie : La zone de message permet la saisie de texte. Le bouton "ENVOYER" devient actif une fois qu'un message est tapé.
+> Actions : Des boutons d'action contextuels (comme "ACCÉDER aux détails" ou "QUITTER") sont disponibles.
 * Clic : 
-> -
+> Clic sur un message/groupe : Ouvre le fil de conversation correspondant.
+> Clic sur "ENVOYER" : Soumet le message dans la zone de saisie. Le drawer ne se ferme pas.
+> Clic sur les boutons d'attachement : Ouvre une interface de téléchargement de fichier ou de sélection de trace.
+> Clic sur "QUITTER" / "X" : Ferme la boîte de dialogue de messagerie.
 * Si désactivé : 
-> -
+> Le bouton "ENVOYER" est désactivé tant que la zone de message est vide. Les fonctions de joindre des documents peuvent être désactivées si l'utilisateur n'a pas les permissions requises (selon paramétrages).
 * Contraintes : 
-> -
+> Mise à jour : Le composant affiche les nouveaux messages sous un temps x. Ce n'est pas un chat en temps réel.
+> Gestion des pièces jointes : Il doit gérer l'affichage et le téléchargement des différents types de pièces jointes.
+> Accessibilité : L'interface de dialogue doit être gérée correctement par les lecteurs d'écran, et la navigation au clavier doit être possible dans le fil et dans la zone de saisie.
 * Exemple visuel : 
 <img width="605" height="593" alt="Capture d’écran 2025-09-26 à 15 59 50" src="https://github.com/user-attachments/assets/7bc25280-32b7-4148-9ad6-5c8b143e939b" />
 
