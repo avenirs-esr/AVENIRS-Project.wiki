@@ -1,6 +1,8 @@
 # LE LOGOTYPE
 
-Plusieurs versions sont disponibles. Le logo principal à utiliser est sur fond blanc avec baseline. Il est possible de l’utiliser sur fond bleu avec une prédominance de blanc dans le texte. Pour des usages en plus petites dimensions, il est possible de l’utiliser sans sa baseline. [FAVICON À DÉFINIR - CAPTURE ECRAN A VENIR]
+Plusieurs versions sont disponibles. Le logo principal à utiliser est sur fond blanc avec baseline. Il est possible de l’utiliser sur fond bleu avec une prédominance de blanc dans le texte. Pour des usages en plus petites dimensions, il est possible de l’utiliser sans sa baseline.
+ 
+<img width="360" height="404" alt="Capture d’écran 2025-09-29 à 12 16 41" src="https://github.com/user-attachments/assets/d51d9552-c427-4b98-87b2-0aa44e681c3b" />
 
 <img width="932" height="581" alt="Capture d’écran 2025-08-20 à 15 40 46" src="https://github.com/user-attachments/assets/3cd89825-1c97-4345-bd30-403634d19764" />
 
