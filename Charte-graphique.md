@@ -49,9 +49,9 @@ Site de vérification d'accessibilité des contrastes : https://www.siegemedia.c
 
 # LA POLICE DE CARACTÈRES
 
-## Luciole, la police principale
+## [police à définir], la police principale
 
-* La police utilisée dans COFOLIO est Luciole (police définitive en attente), téléchargeable [ici](https://luciole-vision.com/fr/index.html). La future police de caractères COFOLIO doit offrir un meilleure expérience de lecture possible. Pour ce faire, on privilégiera une police avec minimum quatre graisses (light, medium, regular et bold) afin d'apporter le contraste nécessaire dans la plateforme. Les blocs textes étant nombreux et denses, les simples changements de taille ne suffisent pas (de 12 jusqu'à 48px). Afin de compléter ce critère essentiel, il faudra une police moderne et minimaliste pour permettre une lisibilité de lecture claire et agréable. Un caractère amical et léger est un plus pour la satisfaction utilisateur. En complément de la police de caractère et, pour répondre aux enjeux d'accessibilité et de l'école inclusive, il est impératif d'apporter une solution supplémentaire qui pourra substituer la police de caractère principale en cas d'handicap visuel.
+* La police utilisée dans COFOLIO est Luciole [police définitive en attente], téléchargeable [ici] [à définir]. La future police de caractères COFOLIO doit offrir un meilleure expérience de lecture possible. Pour ce faire, on privilégiera une police avec, au minimum, quatre graisses (light, medium, regular et bold) afin d'apporter le contraste nécessaire dans la plateforme. Les blocs textes étant nombreux et denses, les simples changements de taille ne suffisent pas (de 12 jusqu'à 48px). Afin de compléter ce critère essentiel, il faudra une police moderne et minimaliste pour permettre une lisibilité de lecture claire et agréable. Un caractère amical et léger est un plus pour la satisfaction utilisateur. En complément de la police de caractère et, pour répondre aux enjeux d'accessibilité et de l'école inclusive, il est impératif d'apporter une solution supplémentaire qui pourra substituer la police de caractère principale en cas d'handicap visuel.
 <img width="484" height="277" alt="Capture d’écran 2025-08-20 à 15 49 29" src="https://github.com/user-attachments/assets/76639684-513d-4078-a777-5eee29d5d67d" />
 
 * Les règles de hiérarchie :
@@ -96,13 +96,11 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 > La couleur principale est le bleu foncé pour les liens et les icônes, et blanc pour le fond. Les boutons et les liens sont soulignés ou ont un effet de survol. Les icônes sont simples et en ligne. La barre de recherche a des coins légèrement arrondis.
 * Taille : 
 > Le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages : 168px
-* Propriétés : 
-> On retrouve le logo, les liens principaux de la navigation, les notifications, la messagerie, le nom de l'utilisateur, une barre de recherche et la possibilité de changer d'univers entre enseignant et étudiant.
 * Comportement : 
 > Le header est fixe en haut de la fenêtre de navigation, il ne disparaît pas lorsque l'utilisateur fait défiler la page. Le menu de navigation principal change en fonction de la page active.
 * Clic : 
 > Clic sur un lien de navigation : redirige l'utilisateur vers la page correspondante.
-> Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "MESSAGERIE", liste des notifications pour "NOTIFICATIONS").
+> Clic sur les icônes : ouvre des fonctionnalités spécifiques (boîte de réception pour "Messagerie", liste des notifications pour "Notifications").
 > Clic sur le champ de recherche : placer le curseur dans le champ pour que l'utilisateur puisse taper sa requête. Le clic sur l'icône de la loupe lance la recherche.
 > Clic sur le profil de l'utilisateur : ouvre un menu déroulant avec des options supplémentaires (profil, paramètres, déconnexion).
 * Si désactivé : 
@@ -122,8 +120,6 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 > Sensiblement identique au header, l'arrière-plan est blanc, tandis que le texte est en gris foncé ou en noir pour un contraste optimal. Les liens cliquables sont en bleu pour se démarquer. Les icônes des réseaux sociaux reprennent les couleurs de leurs marques. Une zone bleu de 100px est présente pour y intégrer les informations des établissements sous licence.
 * Taille : 
 > Le footer a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages : 572px
-* Propriétés : 
-> On retrouve le logo, les liens principaux vers les pages annexes, les mentions légales et les réseaux sociaux.
 * Comportement : 
 > Le footer est fixe en bas de chaque page web.
 * Clic : 
@@ -144,8 +140,8 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 * Description : 
 > Le menu latéral est un composant de navigation secondaire qui apparaît sur le côté de l'écran. Il offre un accès rapide aux différentes sections d'une page ou d'une application. Le composant est collapsible (il peut se replier) et peut afficher un sous-menu en fonction de la section active.
 * Variantes : 
-> Version déployée (Déployé) : le menu est complètement ouvert, montrant les icônes et les libellés de chaque section. C'est l'état visible dans l'image.
-> Version repliée (Replié) : le menu est réduit à une largeur minimale, n'affichant que les icônes. Un bouton de bascule est visible pour le redéployer.
+> Version déployée : le menu est complètement ouvert, montrant les icônes et les libellés de chaque section. C'est l'état visible dans l'image.
+> Version repliée : le menu est réduit à une largeur minimale, n'affichant que les icônes. Un bouton de bascule est visible pour le redéployer.
 > Version avec sous-menu : si l'utilisateur est dans une section qui contient des sous-sections (par exemple, "Mon Parcours"), un sous-menu peut apparaître sous l'élément principal, soit de manière permanente, soit au survol de l'élément de menu.
 * Styles : 
 > L'arrière-plan du menu est blanc avec une ombre portée sur la droite et/ou un contour gris si sur fond blanc. L'élément de menu actif a un fond bleu foncé pour se démarquer (variantes avec les couleurs des compétences). Le texte et les icônes sont en gris foncé par défaut et en blanc lorsqu'ils sont actifs.
@@ -153,7 +149,7 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 > Largeur déployée : une largeur fixe, assez large pour contenir les icônes et le texte -> 266 px
 > Largeur repliée : une largeur minimale, juste assez grande pour l'icône et un petit padding -> 71px
 > Hauteur : la hauteur du menu s'étend sur toute la hauteur de la fenêtre du navigateur.
-* État : 
+* États : 
 > Par défaut : l'état du menu lorsqu'il est chargé pour la première fois est activé sur la première section du menu. Pour les niveaux de compétences et les AMS, la section active est le niveau de compétence ou l'activité en cours.
 > Actif : l'élément de menu correspondant à la page actuelle. Il est visuellement mis en évidence (ex. : fond bleu foncé, texte blanc).
 > Survol : lorsque l'utilisateur passe la souris sur un élément, le contour et le label s'active dans la couleur du thème.
@@ -184,14 +180,9 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 * Styles : 
 > Couleurs : les éléments non actifs sont en gris clair. Les boutons actifs et les icônes de navigation sont en bleu foncé, la couleur principale de l'interface.
 > Typographie : le texte des labels, comme "Nombre de résultats par page", est de 14px
-> Éléments : les boutons de la liste de résultats ont un fond blanc et une bordure grise. Le bouton actif est un rectange plein bleu. Les boutons de navigation sont rectangulaires et contiennent des icônes de flèches.
-* Taille : 
-> Le header a une hauteur fixe pour assurer une cohérence visuelle sur toutes les pages
+> Éléments : les boutons de la liste de résultats ont un fond blanc et une bordure grise. Le bouton actif est un rectangle plein bleu. Les boutons de navigation sont rectangulaires et contiennent des icônes de flèches.
 * État : 
 > La hauteur des boutons est standard pour l'interface et la largeur des éléments varie en fonction du texte et du nombre de résultats.
-* Propriétés : 
-> Le haut du composant : on retrouve les différentes options pour l'affichage du nombre d'éléments par page, la page actuelle affichée, le nombre total de pages disponibles et les curseurs pour défiler les pages.
-> Le bas du composant : les libellés "page précédente" et "page suivante" ainsi que les curseurs de défilement et une indication visuelle de la page où l'utilisateur se trouve.
 * Comportement : 
 > La modification du nombre de résultats par page et la navigation vers d'autres pages mettent à jour la liste des cartes affichées. Le nombre total de pages et la page actuelle sont mis à jour dynamiquement en fonction du nombre total de résultats et de l'option de résultats par page sélectionnée.
 * Clic : 
@@ -211,8 +202,8 @@ Les composants sont répartis en quatre catégories, elles-mêmes scindées par 
 ### Boutons : 
 **Bouton principal (Primary Button)**
 * Description : 
-> composant interactif de l'interface utilisateur. Il est conçu pour déclencher une action ou un événement lorsqu'il est cliqué. Il peut être utilisé pour soumettre un formulaire, annuler une action, ouvrir une fenêtre, ou naviguer vers une autre page.
-* Variantes : 
+> Il est conçu pour déclencher une action ou un événement lorsqu'il est cliqué. Il peut être utilisé pour soumettre un formulaire, annuler une action, ouvrir une fenêtre, ou naviguer vers une autre page.
+* Style : 
 > bleus, gris, couleurs des compétences 
 > flat, stroke
 > 2 tailles
@@ -245,10 +236,6 @@ Comportement :
 > Les styles de ces boutons sont minimalistes et clairs. Le bouton radio est représenté par un cercle qui se remplit d'un point lors de la sélection. La case à cocher est un carré qui affiche une coche lorsque cochée. L'interrupteur est un bouton qui glisse d'un côté à l'autre sur une piste, la couleur de la piste changeant pour indiquer l'état.
 * Taille : 
 > Ces boutons sont de petite taille pour optimiser l'espace, avec un libellé à côté. La taille du curseur et de la piste de l'interrupteur est également proportionnelle à la taille du texte associé.
-* Propriétés : 
-> Bouton radio : Une propriété de nom de groupe qui garantit que le choix est unique au sein de ce groupe, et un libellé pour chaque option.
-> Case à cocher : Une propriété pour indiquer si la case est cochée.
-> Interrupteur : Une propriété pour indiquer si l'interrupteur est activé ou désactivé.
 * Comportement : 
 > Bouton radio : La sélection d'un bouton en désélectionne automatiquement tous les autres dans le même groupe.
 > Case à cocher : L'utilisateur peut cocher autant de cases qu'il le souhaite, sans que cela n'affecte les autres cases.
@@ -267,7 +254,7 @@ Comportement :
 
 ### Sélecteurs : 
 * Description : 
-> composants d'interface qui permettent à l'utilisateur de choisir une option parmi une liste. Dans ce cas, nous avons deux types de sélecteurs: un groupe de deux sélecteurs en cascade qui dépendent les uns des autres, et un groupe de deux sous-sélecteurs qui apparaissent dans des boîtes de dialogue ou des zones contextuelles.
+> composants permettent de choisir une option parmi une liste. Dans ce cas, nous avons deux types de sélecteurs: un groupe de deux sélecteurs en cascade qui dépendent les uns des autres, et un groupe de deux sous-sélecteurs qui apparaissent dans des boîtes de dialogue ou des zones contextuelles.
 * Styles : 
 > Les sélecteurs ont une apparence uniforme. Le sélecteur principal est imposant et peut contenir jusqu'à trois onglets. Le sous-sélecteur est plus discret et se comporte comme un filtre tri. Les derniers sélecteurs permettent de créer des onglets dans les blocs et les modales pour gagner de la place et catégoriser. 
 * Taille : 
@@ -287,7 +274,7 @@ Comportement :
 
 ### Stepper :
 * Description : 
-> composant de l'interface utilisateur qui guide l'utilisateur à travers un processus à plusieurs étapes, dans un ordre séquentiel. Il est conçu pour donner à l'utilisateur un aperçu de sa progression et pour faciliter le passage d'une étape à l'autre. Il existe deux variantes principales pour ce composant : le stepper vertical et le stepper horizontal.
+> composant qui guide à travers un processus à plusieurs étapes, dans un ordre séquentiel. Il est conçu pour donner à l'utilisateur un aperçu de sa progression et pour faciliter le passage d'une étape à l'autre. Il existe deux variantes principales pour ce composant : le stepper vertical et le stepper horizontal.
 * Styles : 
 > Les steppers, qu'ils soient verticaux ou horizontaux, utilisent des indicateurs visuels pour représenter chaque étape : des cercles numérotés. L'étape active est mise en évidence par une couleur d'accentuation (le bleu) et un cercle en contour de plus par rapport aux étapes précédentes. Les étapes futures sont en transparence de bleu.
 * Taille : 
@@ -319,7 +306,7 @@ Comportement :
 > Sélection d'une option : Met à jour la liste principale en conséquence.
 > Clic sur le bouton "Réinitialiser" : Ramène tous les filtres à leur état par défaut et réaffiche l'ensemble des données.
 * Si désactivé : 
-> Un filtre peut être désactivé si il n'y a aucune option de filtrage disponible. Dans ce cas, il est généralement grisé et ne répond pas aux clics..
+> Un filtre peut être désactivé si il n'y a aucune option de filtrage disponible. Dans ce cas, il est grisé et ne répond pas aux clics.
 * Contraintes : 
 > Performance : L'application de filtres ne doit pas entraîner de latence significative, même avec un grand nombre de données.
 > Accessibilité : La navigation au clavier doit être possible, et les filtres doivent être compatibles avec les technologies d'assistance.
@@ -327,7 +314,7 @@ Comportement :
 <img width="627" height="45" alt="Capture d’écran 2025-09-23 à 17 16 57" src="https://github.com/user-attachments/assets/2f441399-621e-45a3-b915-a3bf3aecbb9e" />
 
 
-### modaux contextuels : 
+### Panneaux contextuels : 
 * Description : 
 > Ces panneaux apparaissent après une action de l'utilisateur, comme le clic sur un bouton de filtre ou sur un lien de menu. Ils sont conçus pour offrir des fonctionnalités spécifiques (filtrage, notification, navigation) sans rediriger l'utilisateur vers une autre page.
 * Styles : 
@@ -396,23 +383,21 @@ Comportement :
 * Description : 
 > Les cards sont des objets majeurs de COFOLIO. Elles représentent des éléments tangibles pour l'utilisateur : Compétences, AMS, Traces, CV, Pages libres etc. Chaque card possède sa propre identité propre, déclinée sous différentes tailles, ce qui permet de créer des repères visuels et des points de contact rapides pour l'utilisateur.
 * Styles : 
-> Bien que chaque card est sa propre identité, le style général est semblable. Il y a une couleur prédominante, toujours positionnée au même endroit. La card est complétée par un titre, un sous-titre et des badges et statuts.
+> Bien que chaque card est sa propre identité, le style général est semblable. Il y a une couleur prédominante, toujours positionnée dans l'en-tête de la card. Elle est complétée par un titre, un sous-titre, des badges et statuts.
 * Taille : 
 > Il existe des tailles différentes des cards. Certaines cards comme les objets "compétences" et "AMS" prennent toute la largeur de l'espace réservé au contenu. En hauteur, elles se limitent à 174px. Les cards "traces" originales font du 660x223px. Ensuite, toutes ces cards sont disponibles en version minimale avec des informations sommaire, notamment pour la page d'accueil.
-* Comportement : 
-> -
 * Clic : 
 > Au clic sur la card, l'utilisateur accède au détail de l'objet correspondant. Ainsi, quand il clique sur une card "Compétence", il accède au détail de la compétence en question, avec ses niveaux mais également sa progression dans la compétence et son évaluation. 
 * Si désactivé : 
-> Si une card est désactivée, elle apparaitre en grisé et sans aucun badge ni statut.
+> Si une card est désactivée, elle apparaitre en grisé, sans aucun badge ni statut et n'est pas cliquable.
 * Contraintes : 
-> -
+> Accessibilité : Il faut que les cards contiennent le minimum d'informations nécessaires à l'utilisateur. Ces informations doivent résultées des informations présentes dans le détail de la card.
 * Exemple visuel : 
 <img width="693" height="596" alt="Capture d’écran 2025-09-25 à 15 31 35" src="https://github.com/user-attachments/assets/22a5db29-e9ac-4470-8f9d-9c5a2834a4a3" />
 
 ### Blocs Texte :
 * Description : 
-> Les blocs de texte sont conçu pour afficher des informations textuelles de manière structurée et organisée. Ils peuvent varier en complexité, allant d'un simple paragraphe à un conteneur plus élaboré qui inclut un titre, un sous-titre, et d'autres éléments. Son but est de présenter clairement le contenu à l'utilisateur, que ce soit une description, un ensemble de données ou des instructions.
+> Les blocs de texte sont conçus pour afficher des informations textuelles de manière structurée et organisée. Ils peuvent varier en complexité, allant d'un simple paragraphe à un conteneur plus élaboré qui inclut un titre, un sous-titre, et d'autres éléments. Son but est de présenter clairement le contenu à l'utilisateur, que ce soit une description, un ensemble de données ou des instructions.
 * Styles : 
 > Ils ont un style minimaliste pour ne pas distraire du contenu. Ils ont très souvent un fond gris ou blanc, un contour fin gris quand c'est un fond blanc, ou même être une simple ligne de texte sur la page, notamment pour les titres. La typographie est cruciale pour la lisibilité, avec des tailles de police, des poids et des couleurs variés pour créer une hiérarchie visuelle entre les titres, les sous-titres et les paragraphes. Certains blocs peuvent inclure des éléments décoratifs comme des icônes ou des "badges" pour catégoriser ou mettre en évidence l'information.
 * Taille : 
@@ -476,22 +461,22 @@ Les blocs sont rectangulaire, ont des coins arrondis, et contiennent un texte co
 
 ### Drawer:
 * Description : 
-> Le drawer, panneau latéral coulissant, est un composant qui apparaît en surcouche, glissant depuis le bord de l'écran droit, pour afficher du contenu contextuel ou des formulaires. Il est utilisé pour permettre à l'utilisateur d'effectuer des tâches spécifiques (comme ajouter une nouvelle trace, modifier son profil) sans perdre le contexte de la page principale qui reste visible en arrière-plan
+> Le drawer est un composant qui apparaît en surcouche, glissant depuis le bord de l'écran droit, pour afficher du contenu contextuel ou des formulaires. Il est utilisé pour permettre à l'utilisateur d'effectuer des tâches spécifiques (comme ajouter une nouvelle trace, modifier son profil) sans perdre le contexte de la page principale qui reste visible en arrière-plan.
 * Styles : 
-> Le drawer est un panneau rectangulaire avec un fond uni blanc et une ombre portée pour le distinguer du contenu derrière lui. Il a un en-tête clair qui contient un titre de l'action ("Ajouter une trace") et une icône d'action. Le pied de page est réservé aux boutons d'action principaux, alignés à droite, avec un bouton principal mis en évidence ("ENREGISTRER") et un bouton secondaire ou d'annulation ("QUITTER").
+> Le drawer est un panneau rectangulaire avec un fond uni blanc et une ombre portée pour le distinguer du contenu derrière lui. Il a un en-tête clair qui contient un titre de l'action ("Ajouter une trace") et une icône d'action. Le pied de page est réservé aux boutons d'action principaux, alignés à droite, avec un bouton principal mis en évidence ("enregistrer") et un bouton secondaire ou d'annulation ("quitter").
 * Taille : 
 > La largeur du drawer est définie pour occuper une partie signification de l'écran, tout en laissant le contenu principal visible. Il a une taille fixe. Il fait la hauteur de l'écran et 560px de largeur.
 * Comportement : 
-> Le drawer apparaît avec une animation de glissement fluide depuis le bord de l'écran. Le contenu de la page principale devient légèrement grisé pour attirer l'attention sur le drawer. Il reste ouvert tant que l'utilisateur n'a pas cliqué sur une action pour le fermer ("QUITTER", "ENREGISTRER").
+> Le drawer apparaît avec une animation de glissement fluide depuis le bord de l'écran. Le contenu de la page principale devient légèrement grisé pour attirer l'attention sur le drawer. Il reste ouvert tant que l'utilisateur n'a pas cliqué sur une action pour le fermer ("quitter", "enregistrer").
 * Clic : 
 > Clic sur le bouton d'action principal ("ENREGISTRER/VALIDER") : Déclenche l'exécution de l'action, puis ferme le drawer.
 > Clic sur le bouton d'annulation ("QUITTER/FERMER/ANNULER") : Ferme le drawer et annule les modifications en cours.
 > Clic en dehors du drawer : possible évolution, cela ferme le tiroir et annule les modifications.
 * Si désactivé : 
-> Le bouton d'action principal ("ENREGISTRER") est désactivé (grisé) et ne répond pas au clic tant que le formulaire n'est pas valide ou qu'il n'y a pas de données à enregistrer.
+> Le bouton d'action principal est désactivé (grisé) et ne répond pas au clic tant que le formulaire n'est pas valide ou qu'il n'y a pas de données à enregistrer.
 * Contraintes : 
 > Accessibilité : Le drawer doit être navigable au clavier, et la navigation doit être confinée à l'intérieur du drawer tant qu'il est ouvert pour respecter l'ordre de tabulation.
-> Conservation des données : Une alerte doit être affichée si l'utilisateur tente de fermer le drawer ("QUITTER") alors qu'il y a des modifications non enregistrées.
+> Conservation des données : Une alerte doit être affichée si l'utilisateur tente de fermer le drawer ("quitter") alors qu'il y a des modifications non enregistrées.
 > Performance : L'animation de glissement doit être fluide et rapide.
 * Exemple visuel : 
 <img width="303" height="516" alt="Capture d’écran 2025-09-26 à 15 57 57" src="https://github.com/user-attachments/assets/189aa705-454a-48aa-929b-1778ae9d3ab1" />
@@ -525,7 +510,7 @@ Les blocs sont rectangulaire, ont des coins arrondis, et contiennent un texte co
 * Description : 
 > Le composant de messagerie est conçu pour faciliter la communication au sein de COFOLIO, en offrant une expérience d'échanges contextualisés. Il apparaît comme une zone flottante, permettant des échanges de messages, l'accès à différentes conversations (groupes/messages privés), et l'exécution d'actions liées aux messages (répondre, joindre des fichiers). Cette messagerie est disponible dans le COFOLIO étudiant mais également dans le COFOLIO enseignant.
 * Styles : 
-> Le composant est structuré à partir du drawer. C'est un exemple de l'utilisation possible du drawer. Les messages sont affichés dans des bulles de conversation (comme des "post-it"), souvent alignées à gauche ou à droite pour distinguer l'émetteur du récepteur. L'arrière-plan de la boîte est blanc. Il y a un en-tête pour le titre de la conversation et des éléments de navigation (onglets, boutons retour). La zone de saisie du message est clairement délimitée, et les actions comme "ENVOYER" sont mises en évidence. Il existe deux variantes de la messagerie : une pour les étudiants et une pour les enseignants.
+> Le composant est structuré à partir du drawer. C'est un exemple de l'utilisation possible du drawer. Les messages sont affichés dans des bulles de conversation (comme des "post-it"), alignées à gauche ou à droite pour distinguer l'émetteur du récepteur. L'arrière-plan de la boîte est blanc. Il y a un en-tête pour le titre de la conversation et des éléments de navigation (onglets, boutons retour). La zone de saisie du message est clairement délimitée, et les actions comme "ENVOYER" sont mises en évidence. Il existe deux variantes de la messagerie : une pour les étudiants et une pour les enseignants.
 * Taille : 
 > La largeur du drawer est définie pour occuper une partie signification de l'écran, tout en laissant le contenu principal visible. Il a une taille fixe. Il fait la hauteur de l'écran et 560px de largeur.
 * Comportement : 
@@ -555,3 +540,23 @@ La bibliothèque d’icônes est issue de [RemixIcon](https://remixicon.com/) ou
 
 Les icônes sont généralement utilisés à côté des titres, dans les badges et dans certains composants UI « Card ». Leur taille est de 24x24 px à l’exception des badges où leur dimension est de 16x16 px. La couleur est souvent associé à la couleur du texte associé.
 
+
+# LES BONNES PRATIQUES
+
+
+**Ce qu'il faut faire :** 
+
+✅ Toujours utiliser les couleurs de la palette
+✅ Respecter les dimensions et couleurs du logo
+✅ Respecter la hiérarchie typographique
+✅ Réutiliser le plus possible les composants même pour créer de nouveaux éléments
+✅ Vérifier le contraste pour l’accessibilité
+✅ Utiliser les icônes des bibliothèques disponibles sur RemixIcon ou Iconify
+
+**Ce qu'il ne faut pas faire : **
+
+❌ Ne pas utiliser d’icônes d’un autre style
+❌ Ne pas changer les proportions du logo
+❌ Ne pas ajouter de nouvelles couleurs sans validation
+❌ Ne pas dénaturer les composants existants, notamment les cards
+❌ Ne pas ajouter un nouveau composant sans validation
