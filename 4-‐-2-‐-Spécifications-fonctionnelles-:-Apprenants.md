@@ -71,10 +71,10 @@ Eléments caractéristiques d'une compétence APC :
 
 Les attributs d'une compétence : 
 - un rattachement à une formation (provenance SI Scolarité)
-- un titre | Taille du champs : 
-- des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
-- des familles de situations à rencontrer  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
-- des niveaux de compétence | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus 
+- des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 140 caractères espaces inclus
+- des familles de situations à rencontrer  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 140 caractères espaces inclus
+- des niveaux de compétence | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 140 caractères espaces inclus
 
  
 Les attributs d'un niveau de compétence sont : 
@@ -188,12 +188,12 @@ RG : Dans le cas où les AMS sont rattachées à des établissements différents
 Eléments caractéristiques d'une AMS en APC : 
 
 Les attributs d'une AMS : 
-- un titre | Taille du champs : 
-- un descriptif | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des éléments associés : pièce jointe de format variable | Nombre minimum : 0| Nombre maximum : 30
-- des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
-- un ou plusieurs familles de situations rencontrées  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 
-- un ou plusieurs niveaux de compétence liés | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 
+- des critères d'évaluation | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 140 caractères espaces inclus
+- un ou plusieurs familles de situations rencontrées  | Nombre minimum : 1| Nombre maximum : 10 | Taille du champs : 140 caractères espaces inclus
+- un ou plusieurs niveaux de compétence liés | Nombre minimum : 1| Nombre maximum : 5| Taille du champs : 140 caractères espaces inclus
 - Une période (date et heure de début et date et heure de fin); la date et l'heure de fin constituent la "date butoir" 
 - Un ensemble d'activités : il s'agit d'un découpage de l'AMS. La fonctionnalité est décrite plus bas. | Nombre minimum : 0| Nombre maximum : 10 
 - Des apprentissages principaux travaillés dans l'AMS : il s'agit de tout ou partie des apprentissages principaux rattachés aux compétences liées à l'AMS. 
@@ -215,15 +215,15 @@ Précisions sur le fonctionnement des "activités" à l'intérieur de l'"activit
 Pour chaque AMS, les activités peuvent être prévues pour être réalisées de façon séquentielle par l'enseignant (i.e. il faut avoir terminé la première activité pour accéder à la seconde) ou pas. 
 
 Les attributs d'une activité (au sein d'une AMS) : 
-- Un titre long  | Taille du champs : 
-- Un titre court  | Taille du champs : 
-- une consigne | Taille du champs :
+- Un titre long  | Taille du champs : 80 caractères espaces inclus
+- Un titre court  | Taille du champs : 40 caractères espaces inclus
+- une consigne | Taille du champs : 400 caractères espaces inclus
 - une cardinalité (optionnel) 
 - des pièces jointes ajoutées par l'enseignant  | Nombre minimum : 0| Nombre maximum : 10
 - un ou plusieurs niveaux de compétence lié(s) : il s'agit de tout ou partie des niveaux de compétence rattachés à l'AMS. | Nombre minimum : 1| Nombre maximum : le nombre de niveaux de compétence travaillé dans l'AMS.
 - un ou plusieurs apprentissages principaux par niveau de compétence concernés par l'activité en particulier : il s'agit de tout ou partie des apprentissages principaux liés aux niveaux de compétence rattachés à l'AMS | Nombre minimum : 1| Nombre maximum : le nombre d'apprentissage principaux d'un niveaux de compétence travaillé dans l'AMS.
 - des traces déposées par l'apprenant dans le cadre de l'activité en question | Nombre minimum : 0| Nombre maximum : 10
-- des commentaires enseignant | Taille du champs :
+- des commentaires enseignant | Taille du champs : 400 caractères espaces inclus
 
 
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des Activités de Mises en Situations (AMS)** 
@@ -259,10 +259,10 @@ RG : l'apprenant ne peut supprimer une trace qui est associée à une AMS  dont 
 RG : l'apprenant ne peut supprimer une trace qui est associée à un niveau de compétence dont le statut est "soumise pour évaluation", "validée" ou "non validé" 
 
 Eléments caractéristiques d'une trace : 
-- un titre| Taille du champs : 
+- un titre| Taille du champs : 80 caractères espaces inclus
 - une version : identifiant technique non visible de l'utilisateur
 - un format **[Est-ce qu'on prévoit de pouvoir de faire une recherche par type de format?]
-- une note personnelle (visible uniquement de l'apprenant)| Taille du champs :
+- une note personnelle (visible uniquement de l'apprenant)| Taille du champs : 200 caractères espaces inclus
 - des déclarations : d'authenticité, de possession (individuelle ou en groupe), d'utilisation de l'intelligence artificielle | Champs : toggle ON/OFF
 - un élément ajouté par l'apprenant constitutif de la trace| Nombre minimum : 1 |Formats possible **[A compléter par équipe tech]**
 - des associations à des éléments APC (niveaux de compétence, AMS) **[à voir avec métier / Polytech : EST-CE QU'ON DOIT POUVOIR ASSOCIER à UN APPRENTISSAGE PCPAL?]**
@@ -312,7 +312,7 @@ Origine de la donnée : importer depuis un ou plusieurs SI externe
 RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette section (à voir avec le GT COFOLIO si une zone de commentaire / note personnelle doit tout de même être ajoutée + possibilité de mettre une PJ pour mettre un diplôme ?) 
 
 Attributs d'une formation vérifiée
-- un titre | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
 - des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
 - des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
 - une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
@@ -328,11 +328,11 @@ Origine de la donnée : Renseigner manuellement par l'utilisateur apprenant
 RG : Tous les champs sont à renseigner manuellement par l'utilisateur. 
 
 Attributs d'une formation déclarée
-- un titre | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
 - des niveaux (facultatif) | Nombre minimum : 1| Nombre maximum : 5
 - des niveaux de compétence (facultatif) | Nombre minimum : 1| Nombre maximum : 5
 - une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
-- un statut (champ texte libre) | Taille du champs :  
+- un statut (champ texte libre) | Taille du champs :  30 caractères espaces inclus
 - une évaluation (facultatif) 
 
 RG : Il n'est pas possible d'enregistrer une formation déclarée : 
@@ -355,7 +355,7 @@ Origine de la donnée : importer depuis un ou plusieurs SI externe
 RG : Il n'est pas possible d'ajouter d'éléments manuellement dans cette section (à voir avec le GT COFOLIO si une zone de commentaire / note personnelle doit tout de même être ajoutée + possibilité de mettre une PJ ?) 
 
 Attributs d'une expérience vérifiée
-- un titre | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
 - une période (date et heure de début et date et heure de fin ou A VERIFIER EN FONCTION DE CE QU'IL EST POSSIBLE D'AVOIR)
 - un statut : calculé automatiquement en fonction de la période renseignée liste des statuts possibles "en cours" ; "terminée" (à vérifier avec le métier) 
 - un descriptif (optionnel) - A VOIR AUTRE INFO A RECEVOIR
@@ -370,7 +370,7 @@ Origine de la donnée : Renseigner manuellement par l'utilisateur apprenant
 RG : Tous les champs sont à renseigner manuellement par l'utilisateur. 
 
 Attributs d'une expérience déclarée
-- un titre | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
 - un statut : calculé automatiquement en fonction de la période renseignée liste des statuts possibles "en cours" ; "terminée" (à vérifier avec le métier) 
 - un descriptif (optionnel) - A VOIR AUTRE INFO A RECEVOIR
 - une référence à contacter (nom, prénom, adresse mail)  (optionnel)  - A VOIR AUTRE INFO A RECEVOIR
@@ -421,8 +421,8 @@ A voir si on propose sinon une catégorie "Autre" à personnaliser
 RG : A l'écran "me connaitre" de l'utilisateur les rubriques choisies sont classées par ordre d'ajout/modification. 
 
 Attributs des objets "Me connaître" 
-- un titre | Taille du champs : 
-- un descriptif | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- un descriptif | Taille du champs : 200 caractères espaces inclus
 - des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités) 
 
 #### Mes futurs possibles
@@ -439,38 +439,38 @@ Fiche Mobilité géographique
 PROPOSITION A VALIDER AU GT Projet de vie 
 
 Attributs d'une fiche "Expérience"  
-- un titre | Taille du champs : 
-- une organisation | Champ texte ; Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- une organisation | Champ texte ; Taille du champs : 40 caractères espaces inclus
 - un espace pour mettre une URL 
-- un descriptif | Taille du champs : 
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
 
 RG : Il n'est pas possible d'enregistrer une fiche expérience: 
 - sans titre
 
 Attributs d'une fiche "Formation"  
-- un titre | Taille du champs : 
-- une organisation | Champ texte ; Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- une organisation | Champ texte ; Taille du champs : 40 caractères espaces inclus
 - un espace pour mettre une URL 
-- un descriptif | Taille du champs : 
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
 
 RG : Il n'est pas possible d'enregistrer une fiche formation : 
 - sans titre
 
 Attributs d'une fiche "Métier"  
-- un titre | Taille du champs : 
-- une organisation | Champ texte ; Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- une organisation | Champ texte ; Taille du champs : 40 caractères espaces inclus
 - un espace pour mettre une URL 
-- un descriptif | Taille du champs : 
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
 
 RG : Il n'est pas possible d'enregistrer une fiche métier : 
 - sans titre
 
 Attributs d'une fiche "Mobilité géographique"  
-- un titre | Taille du champs : 
-- un descriptif | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des associations potentiels aux objets COFOLIO (niveaux de compétences APC, compétences déclarées, AMS, expériences, traces, pages libres, activités)
 
 RG : Il n'est pas possible d'enregistrer une fiche Mobilité géographique : 
@@ -495,8 +495,8 @@ Origine de la donnée :à renseigner manuellement par un utilisateur
 Ces activités sont disponibles en auto inscription ou sont obligatoires. 
 
 Attributs d'une activités poussées par utilisateur staff
-- un titre | Taille du champs : 
-- un descriptif | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des éléments associés : pièce jointe de format variable | Nombre minimum : 0| Nombre maximum : 30
 - Une période (date et heure de début et date et heure de fin); la date et l'heure de fin constituent la "date butoir" (facultatif) 
 - Un ensemble de sous-activités : il s'agit d'un découpage de l'Activité.| Nombre minimum : 0| Nombre maximum : 10 
@@ -517,8 +517,8 @@ RG : Il peut en créer jusqu'à 30. Au delà l'utilisateur est invité à suppri
 RG : Un système de notification avant suppression d'activités non consultées depuis plus de 3 mois (A VOIR AVEC GT PROJET DE VIE)
 
 Attributs d'une activités créée par utilisateur "student" 
-- un titre | Taille du champs : 
-- un descriptif | Taille du champs : 
+- un titre | Taille du champs : 80 caractères espaces inclus
+- un descriptif | Taille du champs : 400 caractères espaces inclus
 - des éléments associés : pièce jointe de format variable | Nombre minimum : 0| Nombre maximum : 30
 - Une période (date et heure de début et date et heure de fin); la date et l'heure de fin constituent la "date butoir" (facultatif) 
 - Un ensemble de sous-activités : il s'agit d'un découpage de l'activité.| Nombre minimum : 0| Nombre maximum : 10 
