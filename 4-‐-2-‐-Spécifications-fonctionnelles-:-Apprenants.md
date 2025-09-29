@@ -295,7 +295,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Déclarer l'authenticité de ma trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/405) | Sprint 3 | ⏳ |  |
 | Apprenant | [Déclarer l'usage de l'IA](https://github.com/avenirs-esr/AVENIRS-Project/issues/407) | Sprint 3 | ⏳ |  |
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | ⏳ |  |
-| Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 5 | 📝 |  |
+| Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 5 | ⏳ |  |
 | Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | ⏳ |  |
 | Apprenant | [Rechercher une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/151) | Sprint 5 | ⏳ |  |
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | ⏳ |  |
