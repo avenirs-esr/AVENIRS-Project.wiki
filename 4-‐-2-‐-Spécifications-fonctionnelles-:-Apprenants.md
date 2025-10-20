@@ -235,6 +235,7 @@ Les attributs d'une activité (au sein d'une AMS) :
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s)](https://github.com/avenirs-esr/AVENIRS-Project/issues/200) | Sprint 2 | ✅ |  |
 | Apprenant | [Consulter le détail d'une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/41) | — | 📝 |  |
 | Apprenant | [Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/27) | — | 📝 |  |
 <!-- US_TABLE_END_6 -->
