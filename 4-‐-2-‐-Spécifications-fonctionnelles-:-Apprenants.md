@@ -240,17 +240,30 @@ Les attributs d'une activité (au sein d'une AMS) :
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Ajouter le logo de l’organisation d’accueil à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/216) | — | 📝 |  |
+| Apprenant | [Ajouter un document contractuel à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/215) | — | 📝 |  |
+| Apprenant | [Ajouter un écrit réflexif à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/217) | — | 📝 |  |
+| Apprenant | [Ajouter une description à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/214) | — | 📝 |  |
+| Apprenant | [Associer des apprentissages principaux à une SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/219) | — | 📝 |  |
+| Apprenant | [Associer des compétences à une SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/218) | — | 📝 |  |
 | Apprenant | [Consulter l’aide à la rédaction](https://github.com/avenirs-esr/AVENIRS-Project/issues/210) | — | 📝 |  |
+| Apprenant | [Consulter la liste exhaustive des AMS archivées](https://github.com/avenirs-esr/AVENIRS-Project/issues/201) | — | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s)](https://github.com/avenirs-esr/AVENIRS-Project/issues/200) | Sprint 2 | ✅ |  |
+| Apprenant | [Consulter la page évaluation d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/205) | — | 📝 |  |
 | Apprenant | [Consulter le détail d’une activité dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/76) | — | 📝 |  |
 | Apprenant | [Consulter le détail d'une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/41) | — | 📝 |  |
 | Apprenant | [Consulter le détail du suivi d’activité par compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/204) | — | 📝 |  |
 | Apprenant | [Consulter le niveau de compétence associé à une AMS ](https://github.com/avenirs-esr/AVENIRS-Project/issues/22) | — | 📝 |  |
 | Apprenant | [Consulter le planning de mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/75) | — | 📝 |  |
+| Apprenant | [Consulter les éléments associés à l’activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/203) | — | 📝 |  |
 | Apprenant | [Consulter mes prochains rendus depuis le planning de mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/197) | — | 📝 |  |
+| Apprenant | [Consulter mes résultats depuis la page évaluation d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/206) | — | 📝 |  |
 | Apprenant | [Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/27) | — | 📝 |  |
 | Apprenant | [Filtrer mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/158) | — | 📝 |  |
+| Apprenant | [Lier un élément à la justification de mes résultats et de ma démarche](https://github.com/avenirs-esr/AVENIRS-Project/issues/209) | — | 📝 |  |
+| Apprenant | [M'auto-évaluer dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/207) | — | 📝 |  |
 | Apprenant | [Modifier une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/16) | — | 📝 |  |
+| Apprenant | [Personnaliser la période d’affichage du planning des AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/264) | — | 📝 |  |
 | Apprenant | [Rechercher une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/160) | — | 📝 |  |
 | Apprenant | [Trier mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/159) | — | 📝 |  |
 | Apprenant | [Widget "Consulter mes dernières AMS" accéder à toutes mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/174) | — | 📝 |  |
@@ -311,6 +324,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Ajouter une trace depuis une page niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/195) | — | 📝 |  |
 | Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | ⏳ |  |
 | Apprenant | [Associer une trace à un niveau de compétence depuis la bibliothèque de traces](https://github.com/avenirs-esr/AVENIRS-Project/issues/212) | Sprint 5 | ⏳ |  |
+| Apprenant | [Associer une trace à une AMS depuis la bibliothèque de traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/211) | — | 📝 |  |
 | Apprenant | [Associer une trace à une AMS depuis la bibliothèque des traces non associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/311) | — | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive de mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/223) | Sprint 5 | ⏳ |  |
 | Apprenant | [Consulter le détail de la trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/40) | Sprint 5 | ⏳ |  |
@@ -593,6 +607,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter le statut d'un niveau de compétence terminé depuis la liste exhaustive des compétences visées par mes formations actuelles ou passées](https://github.com/avenirs-esr/AVENIRS-Project/issues/396) | — | 📝 |  |
 | Apprenant | [Consulter une compétence provenant d'un autre référentiel que ROME 4.0](https://github.com/avenirs-esr/AVENIRS-Project/issues/395) | — | 📝 |  |
 | Apprenant | [M'auto-positionner lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/392) | Sprint 3 | ⏳ |  |
+| Apprenant | [Modifier la période d'affichage de la frise chronologique synthèse de mon parcours](https://github.com/avenirs-esr/AVENIRS-Project/issues/243) | — | 📝 |  |
 | Apprenant | [Naviguer sur la page "Bâtir mon projet"](https://github.com/avenirs-esr/AVENIRS-Project/issues/389) | Sprint 3 | ⏳ |  |
 | Apprenant | [Naviguer sur la page "Mon parcours"](https://github.com/avenirs-esr/AVENIRS-Project/issues/388) | Sprint 3 | ⏳ |  |
 <!-- US_TABLE_END_38 -->
@@ -629,6 +644,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Consulter le détail d'une formation vérifiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/240) | — | 📝 |  |
 | Apprenant | [Consulter mes dernières formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/81) | — | 📝 |  |
 <!-- US_TABLE_END_574 -->
 
@@ -644,3 +660,13 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter mes dernières expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/82) | — | 📝 |  |
 | Apprenant | [Supprimer une expérience professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/18) | — | 📝 |  |
 <!-- US_TABLE_END_584 -->
+
+<!-- US_TABLE_START_9 -->
+#### Tableau de fonctionnalités de l'épic : **[Edition et partage de synthèses](https://github.com/avenirs-esr/AVENIRS-Project/issues/9)**
+
+*Légende :* ✅ Terminé · ⏳ En cours/Review/Recette · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Exporter la frise chronologique synthèse de mon parcours](https://github.com/avenirs-esr/AVENIRS-Project/issues/242) | — | 📝 |  |
+<!-- US_TABLE_END_9 -->
