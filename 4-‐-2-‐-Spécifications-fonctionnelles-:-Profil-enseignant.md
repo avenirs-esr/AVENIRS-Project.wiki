@@ -14,7 +14,7 @@ Gestion du profil et des éléments relatifs à la personnalisation et l'individ
 
 Gestion des évaluations : paramétrage, complétion, publication
 
-•	****Gestion des AMS****	à créer
+•	****Gestion des AMS****	(https://github.com/avenirs-esr/AVENIRS-Project/issues/786)
 
 Gestion des AMS : paramétrage, complétion, publication depuis la bibliothèque des AMS
 
