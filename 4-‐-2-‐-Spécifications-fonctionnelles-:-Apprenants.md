@@ -524,7 +524,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter un élément dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/559) | Sprint 7 | ⏳ |  |
+| Apprenant | [Ajouter un élément dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/559) | Sprint 7 | 🏁 |  |
 | Apprenant | [Ajouter une catégorie optionnelle dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/728) | Sprint 7 | 🏁 |  |
 | Apprenant | [Ajouter une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/61) | Sprint 3 | 🏁 |  |
 | Apprenant | [Choisir le nombre de compétences APC affichées par page](https://github.com/avenirs-esr/AVENIRS-Project/issues/426) | Sprint 3 | 🏁 |  |
@@ -539,7 +539,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Modifier le détails d'un élément d'une catégorie de la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/729) | Sprint 7 | ⏳ |  |
 | Apprenant | [Naviguer sur la page "Bâtir mon projet"](https://github.com/avenirs-esr/AVENIRS-Project/issues/389) | Sprint 3 | 🏁 |  |
 | Apprenant | [Naviguer sur la page "Mon parcours"](https://github.com/avenirs-esr/AVENIRS-Project/issues/388) | Sprint 3 | 🏁 |  |
-| Apprenant | [Supprimer un élément depuis la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/730) | Sprint 7 | ⏳ |  |
+| Apprenant | [Supprimer un élément depuis la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/730) | Sprint 7 | 🏁 |  |
 | Apprenant | [Supprimer une catégorie de la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/731) | Sprint 7 | 🏁 |  |
 <!-- US_TABLE_END_38 -->
 
