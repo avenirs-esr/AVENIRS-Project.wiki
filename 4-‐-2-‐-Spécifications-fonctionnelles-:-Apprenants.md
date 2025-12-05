@@ -566,25 +566,23 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_START_574 -->
 #### Tableau de fonctionnalités de l'épic : **[Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
 
-*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review/Recette · 📝 À faire · ❌ Won’t do
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Consulter le détail d'une formation vérifiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/240) | — | 📝 |  |
-| Apprenant | [Consulter mes dernières formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/81) | — | 📝 |  |
+| Apprenant | [Ajouter une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/799) | Sprint 7 | 📝 |  |
+| Apprenant | [Consulter la liste exhaustive de mes formations déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/553) | Sprint 7 | 📝 |  |
 <!-- US_TABLE_END_574 -->
 
 <!-- US_TABLE_START_584 -->
 #### Tableau de fonctionnalités de l'épic : **[Gestion des expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/584)**
 
-*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review/Recette · 📝 À faire · ❌ Won’t do
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter une expérience professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | — | 📝 |  |
-| Apprenant | [Consulter le détail d'une expérience](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | — | 📝 |  |
-| Apprenant | [Consulter mes dernières expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/82) | — | 📝 |  |
-| Apprenant | [Supprimer une expérience professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/18) | — | 📝 |  |
+| Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 7 | 📝 |  |
+| Apprenant | [Consulter la liste exhaustive de mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/659) | Sprint 7 | 📝 |  |
 <!-- US_TABLE_END_584 -->
 
 <!-- US_TABLE_START_9 -->
