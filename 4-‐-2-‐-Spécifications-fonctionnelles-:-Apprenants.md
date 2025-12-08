@@ -133,7 +133,7 @@ Attributs affichés d'une compétences ROME 4.0  :
 | Apprenant | [Consulter le détail d'une compétence visée par ma formation](https://github.com/avenirs-esr/AVENIRS-Project/issues/39) | Sprint 5 | 🏁 |  |
 | Apprenant | [Consulter les statuts d'une compétence visée par ma ou mes formation(s)](https://github.com/avenirs-esr/AVENIRS-Project/issues/251) | Sprint 3 | 🏁 |  |
 | Apprenant | [Filtrer mes compétences](https://github.com/avenirs-esr/AVENIRS-Project/issues/155) | Sprint 3 | ✅ |  |
-| Apprenant | [Gérer les associations d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/703) | Sprint 6 | ⏳ |  |
+| Apprenant | [Gérer les associations d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/703) | Sprint 6 | 🏁 |  |
 | Apprenant | [Trier mes compétences ](https://github.com/avenirs-esr/AVENIRS-Project/issues/156) | Sprint 3 | 🏁 |  |
 <!-- US_TABLE_END_4 -->
 
@@ -203,7 +203,7 @@ Les attributs d'une activité (au sein d'une AMS) :
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s)](https://github.com/avenirs-esr/AVENIRS-Project/issues/200) | Sprint 2 | ✅ |  |
+| Apprenant | [Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s)](https://github.com/avenirs-esr/AVENIRS-Project/issues/200) | Sprint 2 | 🏁 |  |
 <!-- US_TABLE_END_6 -->
 
 
@@ -263,7 +263,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Déclarer l'usage de l'IA](https://github.com/avenirs-esr/AVENIRS-Project/issues/407) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | 🏁 |  |
 | Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 5 | 🏁 |  |
-| Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | ⏳ |  |
+| Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | 🏁 |  |
 | Apprenant | [Rechercher une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/151) | Sprint 5 | 🏁 |  |
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | 🏁 |  |
 <!-- US_TABLE_END_5 -->
@@ -550,7 +550,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Consulter le header de mon COFOLIO d'apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/68) | Sprint 1 | ✅ |  |
+| Apprenant | [Consulter le header de mon COFOLIO d'apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/68) | Sprint 1 | 🏁 |  |
 <!-- US_TABLE_END_67 -->
 
 <!-- US_TABLE_START_71 -->
