@@ -532,7 +532,6 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Choisir le nombre de compétences complémentaires affichées par page](https://github.com/avenirs-esr/AVENIRS-Project/issues/427) | Sprint 3 | 🏁 |  |
 | Apprenant | [Consulter l'aide à la construction du projet](https://github.com/avenirs-esr/AVENIRS-Project/issues/403) | Sprint 3 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive de mes compétences complémentaires](https://github.com/avenirs-esr/AVENIRS-Project/issues/84) | Sprint 3 | 🏁 |  |
-| Apprenant | [Consulter la liste exhaustive de mes formations vérifiées](https://github.com/avenirs-esr/AVENIRS-Project/issues/850) | Sprint 8 | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées](https://github.com/avenirs-esr/AVENIRS-Project/issues/83) | Sprint 3 | 🏁 |  |
 | Apprenant | [Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/401) | Sprint 3 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/543) | Sprint 6 | 🏁 |  |
@@ -572,7 +571,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/799) | Sprint 7 | ⏳ |  |
+| Apprenant | [Ajouter une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/799) | Sprint 7 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive de mes formations déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/553) | Sprint 7 | ⏳ |  |
 | Apprenant | [Consulter le détail d'une formation vérifiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/240) | — | 📝 |  |
 <!-- US_TABLE_END_574 -->
@@ -586,7 +585,6 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 7 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive de mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/659) | Sprint 7 | ⏳ |  |
-| Apprenant | [Consulter le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | Sprint 8 | 📝 |  |
 | Apprenant | [Supprimer une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/18) | Sprint 8 | 📝 |  |
 <!-- US_TABLE_END_584 -->
 
