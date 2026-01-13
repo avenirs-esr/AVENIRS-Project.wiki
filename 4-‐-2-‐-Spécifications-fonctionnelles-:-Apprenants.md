@@ -525,6 +525,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [[EVOL#730]Prendre en compte tous les éléments d'une catégorie lors d'une suppression groupée depuis la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/876) | Sprint 8 | 📝 |  |
 | Apprenant | [Ajouter un élément dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/559) | Sprint 7 | 🏁 |  |
 | Apprenant | [Ajouter une catégorie optionnelle dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/728) | Sprint 7 | 🏁 |  |
 | Apprenant | [Ajouter une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/61) | Sprint 3 | 🏁 |  |
@@ -588,7 +589,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 7 | 🏁 |  |
+| Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 8 | ⏳ |  |
 | Apprenant | [Consulter la liste exhaustive de mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/659) | Sprint 8 | ⏳ |  |
 | Apprenant | [Consulter le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | Sprint 8 | 📝 |  |
 | Apprenant | [Modifier mon expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/814) | Sprint 8 | 📝 |  |
