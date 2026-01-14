@@ -21,9 +21,11 @@ Gestion des "compétences APC" et c'est-à-dire celles qui sont visées par la f
 Gestion des traces individuelles ou réalisées en groupe de l'utilisateur. Une trace est un document visant à illustrer d'un niveau d'une compétence, elle est normalement mobilisée dans une justification réflexive (en APC ou dans le projet de vie).
 
 				
-•	[⇩](#gestion-des-activités-de-mise-en-situations) ****Gestion des Activités de Mises en Situations (AMS)****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
+•	[⇩](#gestion-des-activités) ****Gestion des Activités ****	https://github.com/avenirs-esr/AVENIRS-Project/issues/6 
 
-Gestion des activités de mises en situation. Il s'agit de Situation d'Apprentissage et d'Evaluation (SAé), Situation d'Apprentissage Professionnelle (SAP) etc.
+Gestion des activités incluant les activités de mises en situation (AMS) dans la partie APC et les activités du projet de vie.
+Concernant les Activités de Mise en Situation, il s'agit de Situation d'Apprentissage et d'Evaluation (SAé), Situation d'Apprentissage Professionnelle (SAP) etc. Elles sont réalisées dans le cadre de la formation.
+Concernant les activités du Projet de Vie, il s'agit d'activité poussées par les services supports à l'étudiant (enseignants PPP, SUIO,... ). Elles sont poussées aux apprenants et ne sont pas forcément obligatoires.
 
 •	[⇩](#gestion-des-formations) ****Gestion des formations****	https://github.com/avenirs-esr/AVENIRS-Project/issues/574
 
@@ -139,8 +141,9 @@ Attributs affichés d'une compétences ROME 4.0  :
 <!-- US_TABLE_END_4 -->
 
 
-### Gestion des Activités de Mise en Situation
+### Gestion des Activités
 
+Activités de Mise en situation (AMS):
 Dans la méthodologie de l'APC l'apprenant développe ses compétences "visées par ma formation actuelle" à travers des Mises en situation, ou AMS (terme générique). Ces mises en situation sont prévues dans l'offre de formation. Elles peuvent être réalisées et encadrées par des enseignants (comme les Situation d'Apprentissage et d'évaluation, SAé - par exemple) ou par un enseignant et un professionnel externe à l'établissement (comme une Situation d'Apprentissage Professionnel, SAP - aussi plus communément appelée "stage en milieu professionnel"). 
 Les AMS sont travaillées seul ou en groupe. Le groupe peut être déterminé par l'enseignant ou autoformé par les apprenants. 
 Dans le cas où les AMS sont travaillées en groupe il est important que chaque apprenant ait les moyens de valoriser sa contribution personnelle au travail collectif. Le dépôt des preuves et l'évaluation étant individuels.
@@ -194,6 +197,9 @@ Les attributs d'une activité (au sein d'une AMS) :
 - des traces déposées par l'apprenant dans le cadre de l'activité en question | Nombre minimum : 0| Nombre maximum : 10
 - des commentaires enseignant | Taille du champs : 400 caractères espaces inclus
 
+Activités du Projet de vie:
+
+_A rédiger_
 
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des Activités de Mises en Situations (AMS)** 
 
