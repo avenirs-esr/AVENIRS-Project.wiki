@@ -204,7 +204,7 @@ _A rédiger_
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des Activités de Mises en Situations (AMS)** 
 
 <!-- US_TABLE_START_6 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des Activités de Mises en Situations (AMS)](https://github.com/avenirs-esr/AVENIRS-Project/issues/6)**
+#### Tableau de fonctionnalités de l'épic : **[Gestion des Activités](https://github.com/avenirs-esr/AVENIRS-Project/issues/6)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
