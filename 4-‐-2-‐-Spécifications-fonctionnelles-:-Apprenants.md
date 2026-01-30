@@ -220,9 +220,7 @@ _A rédiger_
 | Apprenant | [Modifier les dates de début et fin d'une sous-activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1023) | — | 📝 |  |
 | Apprenant | [Naviguer à l'intérieur de mon activité via le menu latéral](https://github.com/avenirs-esr/AVENIRS-Project/issues/972) | — | 📝 |  |
 | Apprenant | [Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/958) | Sprint 9 | 📝 |  |
-| Apprenant | [Naviguer via le menu latéral de "Toutes les activités disponibles" dans les présentations d'activités dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/980) | — | 📝 |  |
 | Apprenant | [Rechercher une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/976) | — | 📝 |  |
-| Apprenant | [Renseigner ma prise de recul de mon activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/981) | — | 📝 |  |
 <!-- US_TABLE_END_6 -->
 
 
