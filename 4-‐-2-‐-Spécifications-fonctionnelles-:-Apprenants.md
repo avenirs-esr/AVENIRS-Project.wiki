@@ -215,6 +215,7 @@ _A rédiger_
 | Apprenant | [Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/961) | — | 📝 |  |
 | Apprenant | [Consulter toutes les activités disponibles dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/964) | — | 📝 |  |
 | Apprenant | [Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/962) | — | 📝 |  |
+| Apprenant | [M'inscrire à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/979) | — | 📝 |  |
 | Apprenant | [Marquer une sous-activité comme terminée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022) | — | 📝 |  |
 | Apprenant | [Modifier les dates de début et fin d'une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/978) | — | 📝 |  |
 | Apprenant | [Modifier les dates de début et fin d'une sous-activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1023) | — | 📝 |  |
@@ -622,3 +623,13 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Exporter la frise chronologique synthèse de mon parcours](https://github.com/avenirs-esr/AVENIRS-Project/issues/242) | — | 📝 |  |
 <!-- US_TABLE_END_9 -->
+
+<!-- US_TABLE_START_573 -->
+#### Tableau de fonctionnalités de l'épic : **Epic #573**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées"](https://github.com/avenirs-esr/AVENIRS-Project/issues/586) | Sprint 5 | 🏁 |  |
+<!-- US_TABLE_END_573 -->
