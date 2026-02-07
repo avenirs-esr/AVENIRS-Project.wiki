@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 06/02/2026 à 15:57:49*
+*Généré automatiquement le 07/02/2026 à 15:18:22*
 
 ## 📈 Statistiques
 
@@ -314,11 +314,11 @@
     - La liste des activités affichée correspond à l’ensemble des critères sélectionnés.
     - L’application des filtres ne provoque pas de rechargement complet de la page.
     - Les filtres appliqués restent actifs tant que l’apprenant ne les modifie pas ou ne les réinitialise pas.
-- [#963](https://github.com/avenirs-esr/AVENIRS-Project/issues/963): Gérer mon activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#963](https://github.com/avenirs-esr/AVENIRS-Project/issues/963): Télécharger mon activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#964](https://github.com/avenirs-esr/AVENIRS-Project/issues/964): Consulter toutes les activités disponibles dans "Construire mon projet de vie" - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière modification par les services SUIO et l'établissement.
-- [#972](https://github.com/avenirs-esr/AVENIRS-Project/issues/972): Naviguer à l'intérieur de mon activité via le menu latéral - *À Refiner (à corriger)* (OPEN)
+- [#972](https://github.com/avenirs-esr/AVENIRS-Project/issues/972): Naviguer à l'intérieur de mon activité via le menu latéral - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
     - Le changement de section met à jour l’état actif du menu latéral.
