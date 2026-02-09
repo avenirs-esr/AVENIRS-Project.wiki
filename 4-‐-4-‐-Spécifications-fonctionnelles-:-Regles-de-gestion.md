@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 08/02/2026 à 15:19:35*
+*Généré automatiquement le 09/02/2026 à 15:48:43*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 336
-- **linkedUserStories:** 248
-- **orphanUserStories:** 88
+- **totalUserStories:** 365
+- **linkedUserStories:** 276
+- **orphanUserStories:** 89
 
 ## 🚀 Epics et User Stories
 
@@ -17,7 +17,7 @@
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
 
-**État:** OPEN | **User Stories:** 9 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -36,10 +36,14 @@
     - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
     - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
     - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
+- [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1072](https://github.com/avenirs-esr/AVENIRS-Project/issues/1072): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Se déconnecter de cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces
 
-**État:** OPEN | **User Stories:** 30 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 34 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -113,7 +117,7 @@
 - [#196](https://github.com/avenirs-esr/AVENIRS-Project/issues/196): Ajouter une trace depuis la page activité d’une AMS - *À Refiner (à corriger)* (OPEN)
 - [#211](https://github.com/avenirs-esr/AVENIRS-Project/issues/211): Associer une trace à une AMS depuis la bibliothèque de traces associées - *À Refiner (à corriger)* (OPEN)
 - [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée - *À Refiner (à corriger)* (OPEN)
-- [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - si la trace est associée à un élément se situant dans "Construire mon projet de vie" (comme une compétence déclarée) , alors la mention “Projet de vie” apparaît.  **A VERIFIER TSO/MLE**
 - [#612](https://github.com/avenirs-esr/AVENIRS-Project/issues/612): [US]: Implémenter les règles de gestion modification de trace - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -132,15 +136,19 @@
     - le téléchargement ne génère aucune modification de la trace, pas de nouvelle version, pas de mise à jour des informations de date/heure (pas de modification de "Ajoutée le....")
     - le message d’erreur affiché est “Erreur Votre requête a échoué. Veuillez réessayez ultérieurement.”
     - l’échec de téléchargement n’entraîne aucune modification de la trace et n’empêche pas l’accès au détail de la trace
+- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis la bibliothèque de traces - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis la bibliothèque de traces - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
-**État:** OPEN | **User Stories:** 47 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 52 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#703](https://github.com/avenirs-esr/AVENIRS-Project/issues/703): Gérer les associations d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
-- [#12](https://github.com/avenirs-esr/AVENIRS-Project/issues/12): Ajouter une compétence - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#12](https://github.com/avenirs-esr/AVENIRS-Project/issues/12): Ajouter une compétence établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#251](https://github.com/avenirs-esr/AVENIRS-Project/issues/251): Consulter les statuts d'une compétence visée par ma ou mes formation(s) - *Done* (OPEN)
   - **🔍️ Règles de gestion:**
     - le statut d'un niveau de compétence terminé est attribué par l'enseignant **US à créer**
@@ -199,6 +207,11 @@
 - [#530](https://github.com/avenirs-esr/AVENIRS-Project/issues/530): Consulter les commentaires laissés par les membres du jury hors Cofolio depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#531](https://github.com/avenirs-esr/AVENIRS-Project/issues/531): Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
+- [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Joindre un document à une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs association(s) d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#9](https://github.com/avenirs-esr/AVENIRS-Project/issues/9): Edition et partage de synthèses
 
@@ -215,7 +228,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 61 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 66 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -332,7 +345,7 @@
     - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
 - [#974](https://github.com/avenirs-esr/AVENIRS-Project/issues/974): Gérer une sous activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Associer mes activités dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le champ de recherche est intitulé "Chercher une activité".
@@ -377,7 +390,6 @@
     - Lors de la désinscription, un message s'affiche "êtes-vous certain.e de vouloir vous désinscrire de cette activité ?"
     - Au clic sur "Annuler", aucune action n'est effectuée et l'apprenant reste sur la page de détail.
     - Au clic sur "Confirmer", un message s'affiche : "Vous avez été désinscrit.e avec succès." L'apprenant reste sur la page de présentation de l'activité . Le bouton "Me désinscrire" se transforme en "M'inscrire" et le bouton "Accéder à mon activité" n'est plus disponible.
-- [#1017](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017): xxx en attente - *N/A* (OPEN)
 - [#1018](https://github.com/avenirs-esr/AVENIRS-Project/issues/1018): Ajouter une activité à ma bibliothèque d’activités dans "Construire mon projet de vie" - *N/A* (OPEN)
 - [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): xxx en attente - *N/A* (OPEN)
 - [#1020](https://github.com/avenirs-esr/AVENIRS-Project/issues/1020): Consulter les traces et livrables d’une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
@@ -415,6 +427,12 @@
     - le statut "terminé" n'est pas considéré comme une "modification" dans le cas présent, toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
+- [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) commentaire(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Envoyer son activité dans "Construire son projet de vie" pour recevoir un feedback de la part d'un conseiller référent - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
@@ -963,7 +981,12 @@
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): Gestion des formations
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1086](https://github.com/avenirs-esr/AVENIRS-Project/issues/1086): Supprimer un document joint à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#43](https://github.com/avenirs-esr/AVENIRS-Project/issues/43): Gestion des cohortes
 
@@ -979,7 +1002,7 @@
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): Gestion des expériences
 
-**État:** OPEN | **User Stories:** 7 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1030,6 +1053,14 @@
     - un contrôle sur le fait que l'élément renseigné est bien de type "lien" est effectué.
     - si ce n'est pas un lien, le message d'erreur "Lien non valide"
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que l’expérience est en cours d’édition.
+- [#1017](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017): xxx en attente - *À Refiner (à corriger)* (OPEN)
+- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis la liste exhaustive des expériences déclarées - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis la liste exhaustive des expériences déclarées - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1092](https://github.com/avenirs-esr/AVENIRS-Project/issues/1092): Joindre un document à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1093](https://github.com/avenirs-esr/AVENIRS-Project/issues/1093): Supprimer un document joint à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1094](https://github.com/avenirs-esr/AVENIRS-Project/issues/1094): Télécharger un document joint à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#574](https://github.com/avenirs-esr/AVENIRS-Project/issues/574): Gestion des formations
 
@@ -1260,6 +1291,7 @@
     - Les rubriques correspondant aux informations principales de la fiche ne sont pas supprimables. Elles incluent :
     - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
+- [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
