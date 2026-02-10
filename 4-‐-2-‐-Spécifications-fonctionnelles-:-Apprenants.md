@@ -240,7 +240,7 @@ _A rédiger_
 | Apprenant | [Se désinscrire d'une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/973) | Sprint 9 | 📝 |  |
 | Apprenant | [Télécharger mon activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/963) | — | 📝 |  |
 | Apprenant | [Terminer une activité dans "Construire mon projet de vie'](https://github.com/avenirs-esr/AVENIRS-Project/issues/1062) | Sprint 9 | 📝 |  |
-| Apprenant | [xxx en attente](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019) | — | 📝 |  |
+| Apprenant | [Transformer un document joint en trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019) | — | 📝 |  |
 <!-- US_TABLE_END_6 -->
 
 
@@ -292,6 +292,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Accéder à un document joint transformé en trace depuis une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017) | — | 📝 |  |
 | Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | 🏁 |  |
 | Apprenant | [Associer une trace à un niveau de compétence depuis la bibliothèque de traces](https://github.com/avenirs-esr/AVENIRS-Project/issues/212) | Sprint 5 | 🏁 |  |
 | Apprenant | [Choisir le nombre d’AMS affichées par page](https://github.com/avenirs-esr/AVENIRS-Project/issues/198) | Sprint 2 | 🏁 |  |
@@ -644,7 +645,6 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | Sprint 8 | 🏁 |  |
 | Apprenant | [Modifier mon expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/814) | Sprint 8 | ⏳ |  |
 | Apprenant | [Supprimer une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/18) | Sprint 8 | ⏳ |  |
-| Apprenant | [xxx en attente](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017) | — | 📝 |  |
 <!-- US_TABLE_END_584 -->
 
 <!-- US_TABLE_START_9 -->
