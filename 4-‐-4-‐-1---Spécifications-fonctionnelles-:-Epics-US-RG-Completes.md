@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 10/02/2026 à 09:16:33*
+*Généré automatiquement le 11/02/2026 à 15:54:57*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
 - **totalUserStories:** 365
-- **linkedUserStories:** 276
-- **orphanUserStories:** 89
+- **linkedUserStories:** 277
+- **orphanUserStories:** 88
 
 ## 🚀 Epics et User Stories
 
@@ -41,9 +41,9 @@
 - [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Se déconnecter de cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
 
-### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces
+### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 35 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 40 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -127,6 +127,17 @@
     - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs traces à associer
     - Les traces sont classées par section (mes traces non associées et mes traces associées) et par ordre alphabétique
+- [#749](https://github.com/avenirs-esr/AVENIRS-Project/issues/749): Télécharger un document joint - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les documents joints sont affichés dans une section dédiée "Documents joints"
+    - Chaque document joint est représenté par une vignette ou une ligne cliquable
+    - Au clic sur un document joint, l’apprenant accède à la vue de consultation / modification du document joint
+    - Depuis la page de consultation / modification du document joint, le téléchargement est possible
+    - Le téléchargement est déclenché :
+    - Le document téléchargé conserve son nom d’origine et son format
+    - Le téléchargement s’effectue sans rechargement complet de la page
+    - Si le téléchargement échoue, un message d’erreur explicite est affiché indiquant :
+    - Aucun impact n’est appliqué au document joint en cas d’échec du téléchargement
 - [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - l’action “Télécharger ma trace” n’est affichée (ou activée) que si la trace est enregistrée et comporte une pièce jointe fichier téléchargeable
@@ -145,14 +156,76 @@
     - Si le document source n’existe plus, aucun lien d’accès au document n’est proposé
     - Un message informatif est affiché indiquant : "Cette trace a été créée à partir d’un document qui n’est plus disponible"
     - Le contenu de la trace (déclarations, autres associations) reste accessible
+- [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): Transformer un document joint en trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Après l’ajout d’un document joint, un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
+    - Le toaster contient une action intitulée "Transformer en trace"
+    - Au clic sur "Transformer en trace", le processus de création d’une trace à partir du document est déclenché
+    - Dans la section "Documents joints", chaque document affiche un bouton "Transformer en trace"
+    - Cette action est visible tant que le document n’a pas déjà été transformé en trace
+    - Au clic sur "Transformer en trace", le processus de création d’une trace à partir du document est déclenché
+    - Le document joint est utilisé comme support principal de la trace
+    - Les métadonnées du document (nom, type, date d’ajout) sont reprises pour préremplir la trace lorsque cela est possible
+    - L’apprenant est redirigé vers l’interface de création ou de modification de la trace correspondante
+    - Le document est marqué comme "déjà transformé en trace"
+    - L’action "Transformer en trace" n’est plus disponible pour ce document
+    - Une action "Accéder à ma trace" est affichée à la place, permettant d’ouvrir directement la trace associée
+- [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Supprimer un document joint - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Chaque document joint affiche une action "Supprimer le document"
+    - Au clic sur "Supprimer le document", une fenêtre de confirmation s’affiche
+    - Le message de confirmation affiché est : "Êtes-vous certain(e) de vouloir supprimer ce document ?"
+    - La fenêtre de confirmation propose les actions "Annuler" et "Confirmer"
+    - Au clic sur "Annuler", la fenêtre se ferme sans suppression du document
+    - Au clic sur "Confirmer", le document est définitivement supprimé
+    - Le document disparaît immédiatement de la section "Documents joints"
+    - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
 - [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis la bibliothèque de traces - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis la bibliothèque de traces - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L’action "Joindre un document" est disponible depuis :
+    - L’emplacement et le libellé de l’action sont identiques à ceux définis pour une expérience déclarée  #1092
+    - Cette action est accessible en mode consultation ou modification de l’élément
+    - Le clic sur "Joindre un document" ouvre la même fenêtre modale de dépôt que pour une expérience déclarée
+    - L’apprenant peut sélectionner un fichier depuis son appareil
+    - L’apprenant peut renseigner un titre pour le document
+    - Les formats de fichiers autorisés sont identiques : PDF, DOC, DOCX, ODT, JPG, PNG
+    - La taille maximale autorisée par fichier est de 10 Mo
+    - Les messages d’erreur liés au format ou à la taille du fichier sont identiques à ceux définis pour une expérience déclarée
+    - La modale propose les actions "Joindre" et "Annuler"
+    - Au clic sur "Joindre", le document est associé à l’élément concerné
+    - Au clic sur "Annuler", la modale se ferme sans ajout de document
+    - Le document apparaît dans une section dédiée "Documents joints" de l’élément (compétence ou formation)
+    - Chaque document joint affiche a minima :
+    - Le document est immédiatement accessible depuis la page de l’élément
+    - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
+    - Le toaster propose une action "Transformer en trace", selon les mêmes règles que pour une expérience déclarée
+- [#1092](https://github.com/avenirs-esr/AVENIRS-Project/issues/1092): Joindre un document à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action intitulée "Joindre un document" est visible en bas de la page de détail de l’expérience déclarée
+    - Cette action est accessible en mode consultation ou modification de l’expérience
+    - Au clic sur "Joindre un document", une fenêtre modale de dépôt de document s’ouvre
+    - L’apprenant peut sélectionner un fichier depuis son appareil
+    - L’apprenant peut renseigner un titre pour le document
+    - Les formats de fichiers autorisés sont : PDF, DOC, DOCX, ODT, JPG, PNG
+    - La taille maximale autorisée par fichier est de 10 Mo
+    - Si le format du fichier n’est pas autorisé, un message d’erreur est affiché : "Le format du document n'est pas accepté"
+    - Si la taille du fichier dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée de 10 Mo"
+    - La modale propose deux actions : "Joindre" et "Annuler"
+    - Au clic sur "Joindre", le document est associé à l’expérience déclarée
+    - Au clic sur "Annuler", la modale se ferme sans ajout de document
+    - Le document apparaît dans une section dédiée "Documents joints" de l’expérience déclarée
+    - Chaque document joint affiche a minima :
+    - Le document est immédiatement accessible depuis la page de l’expérience
+    - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
+    - Le toaster propose une action permettant de transformer le document en trace via un bouton "Transformer en trace"
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
-**État:** OPEN | **User Stories:** 52 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 51 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -216,16 +289,6 @@
 - [#530](https://github.com/avenirs-esr/AVENIRS-Project/issues/530): Consulter les commentaires laissés par les membres du jury hors Cofolio depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#531](https://github.com/avenirs-esr/AVENIRS-Project/issues/531): Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
-- [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Supprimer un document joint - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Chaque document joint affiche une action "Supprimer le document"
-    - Au clic sur "Supprimer le document", une fenêtre de confirmation s’affiche
-    - Le message de confirmation affiché est : "Êtes-vous certain(e) de vouloir supprimer ce document ?"
-    - La fenêtre de confirmation propose les actions "Annuler" et "Confirmer"
-    - Au clic sur "Annuler", la fenêtre se ferme sans suppression du document
-    - Au clic sur "Confirmer", le document est définitivement supprimé
-    - Le document disparaît immédiatement de la section "Documents joints"
-    - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
 - [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -246,7 +309,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 66 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 65 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -259,10 +322,10 @@
   - **🔍️ Règles de gestion:**
     - Cette période comprend une date de début et une date de fin sous le format : jj/mm/aaaa
     - Ce champ est optionnel
-    - Si l'apprenant choisit de renseigner une période de réalisation personnelle, il doit renseigner la date de début et la date de fin.
+    - Si l'apprenant choisit de renseigner une période de réalisation personnelle, il doit renseigner la date de début et la date de fin, par défaut la date de début est la date du jour.
     - La date de fin ne peut pas être antérieure à la date de début.
     - L'apprenant ne peut pas saisir une date antérieure à la date à laquelle il s'inscrit
-    - Au clic sur "Annuler", un message s'affiche : Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ? Cette action entraînera la perte définitive de toutes les données renseignées.
+    - Au clic sur "Annuler", un message s'affiche : Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ?"
     - Au clic sur "Confirmer",  aucune redirection ne s'applique, l'apprenant reste sur la page de présentation de l'activité. Un message s'affiche "Vous êtes inscrit.e avec succès. Retrouvez cette activité dans votre bibliothèque d’activités."
 - [#200](https://github.com/avenirs-esr/AVENIRS-Project/issues/200): Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s) - *Done* (CLOSED)
 - [#22](https://github.com/avenirs-esr/AVENIRS-Project/issues/22): Consulter le niveau de compétence associé à une AMS  - *Backlog (à relire)* (OPEN)
@@ -312,13 +375,13 @@
 - [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Mes activités" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - une activité est considérée "nouveauté" durant une période de 3 mois à compter de sa date de publication sur COFOLIO
-    - si l'apprenant s'inscrit à une activité de la section elle n'est plus visible dans la section pour l'utilisateur
     - si aucune activité n'est présente dans la section, celle-ci n'est pas affichée
+    - si l'apprenant s'inscrit à une activité de la section elle n'est plus visible dans la section pour l'utilisateur (A mettre dans l'US s'inscrire dans une activité)
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de publication.
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de publication.
     - si une thématique ne contient aucune activité le message "Cette thématique ne contient pas encore d'activité" est affiché
     - si le texte dépasse les trois lignes, il est terminé par des points de suspension
-- [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité dans "Mes activités" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le statut est "inscrit" à une activité s'il s'est inscrit à l'activité #979
     - le statut est "en cours" s'il commencé à rédiger une prise de recul #981
@@ -378,6 +441,7 @@
   - **🔍️ Règles de gestion:**
     - La date de début et la date de fin deviennent modifiables.
     - La date de fin ne peut pas être antérieure à la date de début.
+    - L'apprenant ne peut pas saisir une date antérieure à la date à laquelle il s'inscrit
     - Au clic sur "Confirmer", les dates saisies sont enregistrées et affichées dans le détail de l’activité.
     - Au clic sur "Annuler", la fenêtre modale se ferme sans modification des dates existantes.
     - Les dates mises à jour sont affichées immédiatement dans la page de détail de l’activité.
@@ -395,7 +459,7 @@
     - la rédaction de la prise de recul a pour effet de passer le statut de l'activité en "en cours"
 - [#973](https://github.com/avenirs-esr/AVENIRS-Project/issues/973): Se désinscrire d'une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Au clic sur "Se désinscrire", une modale avec le message suivant s'affiche " Êtes-vous certain(e) de vouloir vous désinscrire de cette activité ? Cette action entraînera la perte définitive de toutes les données et actions associées."
+    - Au clic sur "Se désinscrire", une modale avec le message suivant s'affiche " Êtes-vous certain(e) de vouloir vous désinscrire de cette activité ? Cette action entraînera la perte définitive de toutes les données associées."
     - Au clic sur "Confirmer", l'apprenant est redirigé sur la liste exhaustive de ses activités #959 ou la liste exhaustive des activités disponibles #964. Le redirection dépend de l'origine de son entrée dans l'activité. Un message de confirmation s'affiche " Vous avez été désinscrit.e avec succès."
     - Au clic sur "Annuler", Aucune action n'est effectuée et l'apprenant reste sur la page de détail.
     - Au clic sur le bouton "Se désinscrire", une fenêtre de sélection s'affiche listant toutes les activités avec une case à cocher par activité.
@@ -410,20 +474,6 @@
     - Au clic sur "Annuler", aucune action n'est effectuée et l'apprenant reste sur la page de détail.
     - Au clic sur "Confirmer", un message s'affiche : "Vous avez été désinscrit.e avec succès." L'apprenant reste sur la page de présentation de l'activité . Le bouton "Me désinscrire" se transforme en "M'inscrire" et le bouton "Accéder à mon activité" n'est plus disponible.
 - [#1018](https://github.com/avenirs-esr/AVENIRS-Project/issues/1018): Ajouter une activité à ma bibliothèque d’activités dans "Construire mon projet de vie" - *N/A* (OPEN)
-- [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): Transformer un document joint en trace - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Après l’ajout d’un document joint, un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
-    - Le toaster contient une action intitulée "Transformer en trace"
-    - Au clic sur "Transformer en trace", le processus de création d’une trace à partir du document est déclenché
-    - Dans la section "Documents joints", chaque document affiche un bouton "Transformer en trace"
-    - Cette action est visible tant que le document n’a pas déjà été transformé en trace
-    - Au clic sur "Transformer en trace", le processus de création d’une trace à partir du document est déclenché
-    - Le document joint est utilisé comme support principal de la trace
-    - Les métadonnées du document (nom, type, date d’ajout) sont reprises pour préremplir la trace lorsque cela est possible
-    - L’apprenant est redirigé vers l’interface de création ou de modification de la trace correspondante
-    - Le document est marqué comme "déjà transformé en trace"
-    - L’action "Transformer en trace" n’est plus disponible pour ce document
-    - Une action "Accéder à ma trace" est affichée à la place, permettant d’ouvrir directement la trace associée
 - [#1020](https://github.com/avenirs-esr/AVENIRS-Project/issues/1020): Consulter les traces et livrables d’une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#1022](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022): Marquer une sous-activité comme terminée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -451,12 +501,15 @@
   - **🔍️ Règles de gestion:**
     - Au clic sur le bouton "Terminer", un message s'affiche : Êtes-vous certain(e) de vouloir terminer votre activité ? Vous ne pourrez plus la modifier.
     - Au clic sur "Annuler", aucune action ne se passe, l'apprenant reste sur la page et peut toujours modifier son activité.
-    - Au clic sur Confirmer, l'activité passe au statut "Terminée" et les différentes zones de dépôts et de modification ne sont plus actives (dépôt de traces, gestion des actions, prise de recul).
+    - Au clic sur "Confirmer", l'activité passe au statut "Terminée" et la prise de recul n'est plus modifiable.
+    - le statut de l'activité passe à "Terminée" côté apprenant
+    - La prise de recul n'est plus modifiable
+    - les dates de réalisations personnelles ne sont plus modifiables
 - [#1066](https://github.com/avenirs-esr/AVENIRS-Project/issues/1066): Consulter la liste exhaustive de "Ma bibliothèque d'activité" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le sélecteur est par défaut sur "Toutes les activités disponibles"
     - elles sont rangées par ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
-    - le statut "terminé" n'est pas considéré comme une "modification" dans le cas présent, toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
+    - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
 - [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -1013,29 +1066,10 @@
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): Gestion des formations
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’action "Joindre un document" est disponible depuis :
-    - L’emplacement et le libellé de l’action sont identiques à ceux définis pour une expérience déclarée  #1092
-    - Cette action est accessible en mode consultation ou modification de l’élément
-    - Le clic sur "Joindre un document" ouvre la même fenêtre modale de dépôt que pour une expérience déclarée
-    - L’apprenant peut sélectionner un fichier depuis son appareil
-    - L’apprenant peut renseigner un titre pour le document
-    - Les formats de fichiers autorisés sont identiques : PDF, DOC, DOCX, ODT, JPG, PNG
-    - La taille maximale autorisée par fichier est de 10 Mo
-    - Les messages d’erreur liés au format ou à la taille du fichier sont identiques à ceux définis pour une expérience déclarée
-    - La modale propose les actions "Joindre" et "Annuler"
-    - Au clic sur "Joindre", le document est associé à l’élément concerné
-    - Au clic sur "Annuler", la modale se ferme sans ajout de document
-    - Le document apparaît dans une section dédiée "Documents joints" de l’élément (compétence ou formation)
-    - Chaque document joint affiche a minima :
-    - Le document est immédiatement accessible depuis la page de l’élément
-    - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
-    - Le toaster propose une action "Transformer en trace", selon les mêmes règles que pour une expérience déclarée
 - [#1086](https://github.com/avenirs-esr/AVENIRS-Project/issues/1086): Supprimer un document joint à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#43](https://github.com/avenirs-esr/AVENIRS-Project/issues/43): Gestion des cohortes
@@ -1052,7 +1086,7 @@
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): Gestion des expériences
 
-**État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1107,25 +1141,6 @@
 - [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis la liste exhaustive des expériences déclarées - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis la liste exhaustive des expériences déclarées - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1092](https://github.com/avenirs-esr/AVENIRS-Project/issues/1092): Joindre un document à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une action intitulée "Joindre un document" est visible en bas de la page de détail de l’expérience déclarée
-    - Cette action est accessible en mode consultation ou modification de l’expérience
-    - Au clic sur "Joindre un document", une fenêtre modale de dépôt de document s’ouvre
-    - L’apprenant peut sélectionner un fichier depuis son appareil
-    - L’apprenant peut renseigner un titre pour le document
-    - Les formats de fichiers autorisés sont : PDF, DOC, DOCX, ODT, JPG, PNG
-    - La taille maximale autorisée par fichier est de 10 Mo
-    - Si le format du fichier n’est pas autorisé, un message d’erreur est affiché : "Le format du document n'est pas accepté"
-    - Si la taille du fichier dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée de 10 Mo"
-    - La modale propose deux actions : "Joindre" et "Annuler"
-    - Au clic sur "Joindre", le document est associé à l’expérience déclarée
-    - Au clic sur "Annuler", la modale se ferme sans ajout de document
-    - Le document apparaît dans une section dédiée "Documents joints" de l’expérience déclarée
-    - Chaque document joint affiche a minima :
-    - Le document est immédiatement accessible depuis la page de l’expérience
-    - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
-    - Le toaster propose une action permettant de transformer le document en trace via un bouton "Transformer en trace"
 - [#1093](https://github.com/avenirs-esr/AVENIRS-Project/issues/1093): Supprimer un document joint à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1094](https://github.com/avenirs-esr/AVENIRS-Project/issues/1094): Télécharger un document joint à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
@@ -1315,17 +1330,6 @@
     - une expérience vérifiée peut avoir l’un des types suivants : "Expérience personnelle" ou "Expérience professionnelle"
 - [#662](https://github.com/avenirs-esr/AVENIRS-Project/issues/662): Trier mes expériences vérifiées - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#748](https://github.com/avenirs-esr/AVENIRS-Project/issues/748): Associer un objet à un élément de "Qui je suis" - *Annulée* (OPEN)
-- [#749](https://github.com/avenirs-esr/AVENIRS-Project/issues/749): Télécharger un document joint - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les documents joints sont affichés dans une section dédiée "Documents joints"
-    - Chaque document joint est représenté par une vignette ou une ligne cliquable
-    - Au clic sur un document joint, l’apprenant accède à la vue de consultation / modification du document joint
-    - Depuis la page de consultation / modification du document joint, le téléchargement est possible
-    - Le téléchargement est déclenché :
-    - Le document téléchargé conserve son nom d’origine et son format
-    - Le téléchargement s’effectue sans rechargement complet de la page
-    - Si le téléchargement échoue, un message d’erreur explicite est affiché indiquant :
-    - Aucun impact n’est appliqué au document joint en cas d’échec du téléchargement
 - [#750](https://github.com/avenirs-esr/AVENIRS-Project/issues/750): Ajouter une association dans le détails d'un élément d'une catégorie de la section "Qui je suis [A Faire] - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#837](https://github.com/avenirs-esr/AVENIRS-Project/issues/837): Choisir le nombre d'expériences vérifiées affichées par page - *N/A* (OPEN)
 - [#839](https://github.com/avenirs-esr/AVENIRS-Project/issues/839): [US]: Valoriser dans mes CV - *Backlog à réaliser  (à rédiger)* (OPEN)
