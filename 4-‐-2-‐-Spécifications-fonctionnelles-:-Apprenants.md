@@ -629,7 +629,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter la liste exhaustive de mes formations déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/553) | Sprint 8 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une formation vérifiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/240) | — | 📝 |  |
 | Apprenant | [Filtrer mes formations déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/631) | — | 📝 |  |
-| Apprenant | [Modifier ma formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/632) | Sprint 8 | ⏳ |  |
+| Apprenant | [Modifier ma formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/632) | Sprint 8 | 🏁 |  |
 | Apprenant | [Trier mes formations déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/634) | — | 📝 |  |
 <!-- US_TABLE_END_574 -->
 
