@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 16/02/2026 à 09:31:35*
+*Généré automatiquement le 17/02/2026 à 03:36:41*
 
 ## 📈 Statistiques
 
@@ -377,6 +377,26 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence et trace
+    - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
+    - dans la modale, les deux listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les traces dont le libellé contient cette chaîne.
+    - les caractères correspondant à la saisie sont mis en évidence dans les résultats par une mise en forme en gras et en bleu.
+    - l'apprenant peut sélectionner autant de traces qu'il le souhaite, dans les deux listes.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de traces ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
+    - au clic sur "Associer les éléments sélectionnés (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces éléments ? [liste des éléments sélectionnés] ". Lors de la confirmation, un toaster "Vous avez associé [x] traces. Retrouvez-les dans la catégorie “Mes traces associées”." s'affiche.
+- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le sélecteur est, par défaut, sur "Ma prise de recul"
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence
+    - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
+    - les caractères correspondant à la saisie sont mis en évidence dans les résultats par une mise en forme en gras et en bleu.
+    - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
+    - au clic sur "Associer les éléments sélectionnés (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces éléments ? [liste des éléments sélectionnés] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
