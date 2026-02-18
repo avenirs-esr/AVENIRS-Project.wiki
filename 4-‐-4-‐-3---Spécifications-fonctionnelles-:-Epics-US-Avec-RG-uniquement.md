@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 17/02/2026 à 03:36:41*
+*Généré automatiquement le 18/02/2026 à 03:39:21*
 
 ## 📈 Statistiques
 
@@ -217,6 +217,14 @@
 
 #### ⚡️ User Stories
 
+- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le sélecteur est, par défaut, sur "Ma prise de recul"
+    - Une catégorie est affichée si au moins un élément a été associé
+    - Par défaut, les catégories sont repliées
+    - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
+    - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
+    - Les éléments sont rangés par ordre antéchronologique, du plus récent au plus ancien.
 - [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "annuler", un message s'affiche "Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ?"
@@ -377,19 +385,18 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
-- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence et trace
-    - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
+    - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
     - dans la modale, les deux listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les traces dont le libellé contient cette chaîne.
     - les caractères correspondant à la saisie sont mis en évidence dans les résultats par une mise en forme en gras et en bleu.
     - l'apprenant peut sélectionner autant de traces qu'il le souhaite, dans les deux listes.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de traces ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
     - au clic sur "Associer les éléments sélectionnés (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces éléments ? [liste des éléments sélectionnés] ". Lors de la confirmation, un toaster "Vous avez associé [x] traces. Retrouvez-les dans la catégorie “Mes traces associées”." s'affiche.
-- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le sélecteur est, par défaut, sur "Ma prise de recul"
     - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence
     - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
@@ -397,6 +404,17 @@
     - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
     - au clic sur "Associer les éléments sélectionnés (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces éléments ? [liste des éléments sélectionnés] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
+- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnés (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
@@ -861,11 +879,11 @@
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et aucune modification n’est apportée à la fiche.
     - Au clic sur "Confirmer", la fiche est définitivement supprimée ainsi que l’ensemble de ses associations.
     - Après la suppression, un message de confirmation s’affiche indiquant :
-- [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *N/A* (OPEN)
+- [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les motivations sont rangées dans l'ordre de modification (les plus récentes sont en premier)
     - L'utilisateur peut renseigner jusqu'à 15 (à vérifier avec le métier)
-- [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *N/A* (OPEN)
+- [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les valeurs sont rangées dans l'ordre de modification (les plus récentes sont en premier)
     - L'utilisateur peut renseigner jusqu'à 15 valeur (à vérifier avec le métier)
@@ -874,7 +892,7 @@
     - les souhaits géographiques sont rangés dans l'ordre de modification (les plus récentes sont en premier)
     - tous les champs sont optionnels et peuvent être rempli comme le souhaite l'utilisateur
     - L'utilisateur peut renseigner jusqu'à 15 souhait géographique (à vérifier avec le métier)
-- [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *À Refiner (à corriger)* (OPEN)
+- [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le volet “Ma bio” est le seul élément de la section “Qui je suis” à présenter un comportement différent : aucune action n’est cliquable à l'intérieur de cette catégorie (voir US : Consulter ma bio récapitulative
     - A l'intérieur des volets l’affichage se fait sous forme de cartes repliables : trois cartes sont visibles à l’ouverture, et une navigation permet d’afficher les trois suivants.
