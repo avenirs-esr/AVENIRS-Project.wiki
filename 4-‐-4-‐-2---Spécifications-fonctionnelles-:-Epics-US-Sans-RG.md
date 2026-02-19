@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 18/02/2026 à 03:38:46*
+*Généré automatiquement le 19/02/2026 à 03:37:37*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 365
-- **linkedUserStories:** 277
+- **totalUserStories:** 379
+- **linkedUserStories:** 291
 - **orphanUserStories:** 88
 
 ## 🚀 Epics et User Stories
@@ -37,7 +37,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 40 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -76,11 +76,14 @@
 - [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): Transformer un document joint en trace - *À Refiner (à corriger)* (OPEN)
 - [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Supprimer un document joint - *À Refiner (à corriger)* (OPEN)
 - [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis la bibliothèque de traces - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis la bibliothèque de traces - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#1092](https://github.com/avenirs-esr/AVENIRS-Project/issues/1092): Joindre un document à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): Consulter les éléments associés dans le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
@@ -155,12 +158,12 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 65 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 76 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1036](https://github.com/avenirs-esr/AVENIRS-Project/issues/1036): Ajouter une période de réalisation personnelle lors de l'inscription à une activité dans Construire mon projet de vie - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#200](https://github.com/avenirs-esr/AVENIRS-Project/issues/200): Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s) - *Done* (CLOSED)
 - [#22](https://github.com/avenirs-esr/AVENIRS-Project/issues/22): Consulter le niveau de compétence associé à une AMS  - *Backlog (à relire)* (OPEN)
@@ -221,9 +224,20 @@
 - [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) commentaire(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Envoyer son activité dans "Construire son projet de vie" pour recevoir un feedback de la part d'un conseiller référent - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *À Refiner (à corriger)* (OPEN)
-- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *À Refiner (à corriger)* (OPEN)
-- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Renseigner l'extrait de l'activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
