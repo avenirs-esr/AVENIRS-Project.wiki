@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 18/02/2026 à 03:39:21*
+*Généré automatiquement le 19/02/2026 à 03:37:59*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 365
-- **linkedUserStories:** 277
+- **totalUserStories:** 379
+- **linkedUserStories:** 291
 - **orphanUserStories:** 88
 
 ## 🚀 Epics et User Stories
@@ -27,7 +27,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 40 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -213,19 +213,19 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 65 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 76 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Ma prise de recul"
     - Une catégorie est affichée si au moins un élément a été associé
     - Par défaut, les catégories sont repliées
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
-    - Les éléments sont rangés par ordre antéchronologique, du plus récent au plus ancien.
-- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+    - Les éléments sont rangés par ordre antéchronologique, l'association la plus récente à la plus ancienne.
+- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Au clic sur "annuler", un message s'affiche "Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ?"
     - Au clic sur "confirmer", aucune redirection ne s'applique, l'apprenant reste sur la page de présentation de l'activité. Un message s'affiche "Vous êtes inscrit.e avec succès. Retrouvez cette activité dans votre bibliothèque d’activités."
@@ -385,36 +385,165 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
-- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *À Refiner (à corriger)* (OPEN)
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence et trace
     - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
-    - dans la modale, les deux listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification
+    - dans la modale, les listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification ou création.
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les traces dont le libellé contient cette chaîne.
-    - les caractères correspondant à la saisie sont mis en évidence dans les résultats par une mise en forme en gras et en bleu.
+    - dans la liste de recherche, l'intitulé de la trace s'affiche sur deux lignes.
     - l'apprenant peut sélectionner autant de traces qu'il le souhaite, dans les deux listes.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de traces ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
-    - au clic sur "Associer les éléments sélectionnés (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces éléments ? [liste des éléments sélectionnés] ". Lors de la confirmation, un toaster "Vous avez associé [x] traces. Retrouvez-les dans la catégorie “Mes traces associées”." s'affiche.
-- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *À Refiner (à corriger)* (OPEN)
+    - au clic sur "Associer les traces sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? [liste des traces sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] traces. Retrouvez-les dans la catégorie “Mes traces associées”." s'affiche.
+- [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence
     - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
-    - les caractères correspondant à la saisie sont mis en évidence dans les résultats par une mise en forme en gras et en bleu.
+    - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
     - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
-    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
-    - au clic sur "Associer les éléments sélectionnés (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces éléments ? [liste des éléments sélectionnés] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
-- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
+- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression
-    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer
-    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnés (n)”
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
     - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
     - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
     - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
+- [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ intitulé "Titre de l'activité" est affiché
+    - Le champ "Titre de l'activité" est éditable
+    - L'administrateur peut saisir un titre libre dans le champ "Titre de l'activité"
+    - Le champ est limité à 80 caractères maximum (espaces inclus)
+    - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué
+    - Au clic sur l'action d'enregistrement de l'activité, le titre est sauvegardé avec le reste des informations de l'activité
+    - Après enregistrement, le titre saisi est affiché dans l'activité
+    - Le titre est utilisé comme libellé principal de l'activité dans les listes et dans la page de présentation de l'activité
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
+    - Les thématiques disponibles sont : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses
+    - Une seule thématique peut être sélectionnée par activité
+    - Si aucune thématique n’est sélectionnée, l’enregistrement de l’activité est bloqué
+    - Au clic sur l’action d’enregistrement, la thématique est sauvegardée avec le reste des informations de l’activité
+    - La thématique sélectionnée est affichée sous forme de tag dans les listes d’activités et dans la page de présentation de l’activité
+    - La thématique conditionne l’affichage de l’activité dans les filtres et menus latéraux correspondants
+- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La section "Déroulé de l'activité" est affichée dans le formulaire de création ou de modification
+    - Le déroulé est présenté sous forme d’une liste d’éléments ordonnés
+    - Une action "Ajouter une étape" est disponible dans la section
+    - Chaque élément correspond à un champ texte libre
+    - Chaque élément est limité à 200 caractères maximum (espaces inclus)
+    - Le nombre d’éléments est compris entre 2 et 10 maximum
+    - Si la limite de caractères est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - Chaque élément est éditable individuellement
+    - L’administrateur peut réorganiser les éléments via une action de déplacement
+    - La suppression d’un élément est possible tant que le minimum de 2 éléments est respecté
+    - Chaque étape correspond à une sous-activité distincte
+    - L’intitulé de la sous-activité reprend le texte de l’étape définie par l’administrateur
+    - L’ordre des sous-activités respecte l’ordre défini dans le déroulé
+    - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
+    - Les éléments sont affichés côté apprenant dans l’ordre défini
+    - Les sous-activités générées sont visibles dans le détail de l’activité
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Renseigner l'extrait de l'activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ éditable intitulé "Extrait de l'activité" est affiché dans le formulaire de création ou d’édition d’une activité nationale
+    - Le champ accepte un texte libre
+    - Le champ est limité à 400 caractères maximum (espaces inclus)
+    - Un compteur de caractères restants est affiché
+    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - Dans les listes d’activités, l’extrait est affiché sur 3 lignes maximum
+    - Si le texte dépasse l’espace disponible, il est tronqué et se termine par des points de suspension
+    - Sur la page de présentation de l’activité, l’extrait est affiché dans son intégralité dans la limite des 400 caractères
+    - Au clic sur l’action d’enregistrement de l’activité, l’extrait est sauvegardé
+    - Après enregistrement, l’extrait saisi est affiché dans les vues concernées
+    - En cas de modification ultérieure, la nouvelle version remplace intégralement la précédente **(pour les nouvelles inscriptions seulement ? Cela modifie les activités déjà ajoutées par apprenants ?)**
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
+    - Un bouton "Ajouter un document" permet d’ouvrir un sélecteur de fichiers
+    - Les formats autorisés sont : PDF, DOC, DOCX, ODT, JPG, PNG
+    - La taille maximale autorisée par fichier est de 10 Mo
+    - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du document n'est pas accepté"
+    - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée de 10 Mo"
+    - Un champ permet de renseigner une URL
+    - Chaque document affiche :
+    - Pour un document, une indication du nombre de fichiers associés est affichée (ex : "1 fichier")
+    - Les éléments sont listés dans l’ordre d’ajout
+    - Les documents et liens sont accessibles aux apprenants depuis la page de détail de l’activité
+    - Au clic sur l’action d’enregistrement de l’activité, les documents et liens utiles sont sauvegardés
+    - Après enregistrement, ils sont visibles dans la version publiée de l’activité
+- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié à la demande de feedback est affiché dans le formulaire de création ou d’édition de l’activité
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable
+    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant
+    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
+    - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
+- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ texte intitulé "À réaliser" est affiché dans le formulaire de création ou d’édition
+    - Le champ est éditable
+    - Le champ est un champ texte libre
+    - La taille maximale du champ est de 200 caractères (espaces inclus)
+    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - La mention "À réaliser ..." est affichée sur la card de l’activité
+    - Elle est également affichée dans la page de présentation de l’activité
+    - Si aucune mention n’est renseignée, aucun affichage n’est présenté côté apprenant
+    - Au clic sur l’action d’enregistrement de l’activité, la mention "À réaliser" est sauvegardée
+    - Après enregistrement, la mention est affichée dans l’activité conformément aux règles d’affichage
+- [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ éditable intitulé "Contact référent" est affiché dans le formulaire de création ou d’édition d’une activité nationale
+    - Le champ est un champ texte libre
+    - La taille maximale du champ est de 200 caractères (espaces inclus)
+    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - Le contact référent est affiché dans la page de présentation de l’activité
+    - Si aucun contact référent n’est renseigné, aucun affichage n’est présenté
+    - Au clic sur l’action d’enregistrement de l’activité, le contact référent est sauvegardé
+    - Après enregistrement, l’information est conservée lors des consultations ultérieures de l’activité
+- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de création ou d’édition de l’activité
+    - Cette zone permet de sélectionner un fichier depuis l’appareil de l’utilisateur
+    - Les formats autorisés sont : JPG, PNG
+    - La taille maximale autorisée par fichier est de 5 Mo
+    - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du fichier n'est pas accepté"
+    - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du fichier dépasse la limite autorisée"
+    - L’image est affichée dans les listes d’activités côté apprenant
+    - L’image est affichée dans la page de présentation de l’activité
+    - Si aucune image n’est renseignée, un visuel par défaut est affiché (image par défaut ou image grisée)
+    - Au clic sur l’action d’enregistrement de l’activité, l’image est sauvegardée
+    - Après enregistrement, l’image reste associée à l’activité lors des consultations ultérieures
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ éditable est intitulé "Consigne" et est affiché dans le formulaire de création ou d’édition de l’activité
+    - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
+    - Le champ est limité à 2000 caractères maximum (espaces inclus)  **(Trop grand ?)**
+    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - La consigne est affichée dans la section dédiée du détail de l’activité
+    - La mise en forme saisie par l’administrateur est conservée à l’affichage
+    - Au clic sur l’action d’enregistrement de l’activité, la consigne est sauvegardée
+    - Après enregistrement, la consigne reste associée à l’activité lors des consultations ultérieures
+- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une section éditable intitulée "Période de réalisation" est affichée dans le formulaire de création ou d’édition d’une activité nationale
+    - Le champ est un champ texte multilignes
+    - Le champ est limité à 2000 caractères maximum (espaces inclus)
+    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - Le contenu renseigné est affiché dans la section "Période de réalisation" de la page de détail de l’activité
+    - Si aucun contenu n’est renseigné, la section "Période de réalisation" n’est pas affichée
+    - Au clic sur l’action d’enregistrement de l’activité, le contenu du champ est sauvegardé
+    - Après enregistrement, la période de réalisation est conservée lors des consultations ultérieures de l’activité
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
