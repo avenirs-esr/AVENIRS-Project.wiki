@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 19/02/2026 à 03:37:14*
+*Généré automatiquement le 20/02/2026 à 03:32:38*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 379
-- **linkedUserStories:** 291
+- **totalUserStories:** 384
+- **linkedUserStories:** 296
 - **orphanUserStories:** 88
 
 ## 🚀 Epics et User Stories
@@ -111,12 +111,34 @@
 - [#233](https://github.com/avenirs-esr/AVENIRS-Project/issues/233): Consulter le(s) statut(s) d'association à un niveau de compétence dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - une trace associée à une AMS doit également dépendre d'au moins un niveau de compétence présent dans l'AMS. De ce fait, une trace mobilisée dans une AMS sera aussi mobilisée dans un ou des niveaux de compétence évalués dans l'AMS.
+- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): Consulter les éléments associés dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le sélecteur est, par défaut, sur "Ma trace"
+    - Une catégorie est affichée si au moins un élément a été associé
+    - Par défaut, les catégories sont repliées
+    - Les catégories s'affiche dans un ordre prédéfini : les compétences, les activités puis les expériences.
+    - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
+    - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
+    - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
 - [#231](https://github.com/avenirs-esr/AVENIRS-Project/issues/231): Consulter le tag "projet de vie" dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
 - [#232](https://github.com/avenirs-esr/AVENIRS-Project/issues/232): Consulter le(s) tag(s) "Groupe de traces" dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
 - [#195](https://github.com/avenirs-esr/AVENIRS-Project/issues/195): Ajouter une trace depuis une page niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#196](https://github.com/avenirs-esr/AVENIRS-Project/issues/196): Ajouter une trace depuis la page activité d’une AMS - *À Refiner (à corriger)* (OPEN)
 - [#211](https://github.com/avenirs-esr/AVENIRS-Project/issues/211): Associer une trace à une AMS depuis la bibliothèque de traces associées - *À Refiner (à corriger)* (OPEN)
 - [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée - *À Refiner (à corriger)* (OPEN)
+- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Si une association n'est pas disponible à la suppression alors elle n'apparait pas dans la fenêtre. Les statuts qui empêchent la suppression sont : "Soumise" et "Terminée"
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 - [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - si la trace est associée à un élément se situant dans "Construire mon projet de vie" (comme une compétence déclarée) , alors la mention “Projet de vie” apparaît.  **A VERIFIER TSO/MLE**
@@ -181,9 +203,26 @@
     - Le document disparaît immédiatement de la section "Documents joints"
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
 - [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence, activité, expérience
+    - dans la modale, la liste exhaustive de la bibliothèque des activités #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
+    - l'apprenant peut sélectionner autant d'activités qu'il le souhaite.
+    - lorsqu'une activité est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'activités ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
+- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence, activité, expérience
+    - dans la modale, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les expériences dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - l'apprenant peut sélectionner autant d'expériences qu'il le souhaite.
+    - lorsqu'une expérience est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'expériences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les expériences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? [liste des expériences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] expériences. Retrouvez-les dans la catégorie “Mes expériences associées”." s'affiche.
 - [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’action "Joindre un document" est disponible depuis :
@@ -222,9 +261,27 @@
     - Le document est immédiatement accessible depuis la page de l’expérience
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
     - Le toaster propose une action permettant de transformer le document en trace via un bouton "Transformer en trace"
-- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): Consulter les éléments associés dans le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence, activité, expérience
+    - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
+    - lorsqu'une compétence est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
+- [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - dans le drawer, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
+    - dans le drawer, la liste exhaustive de la bibliothèque des activités #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
+    - dans le drawer, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
+    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range au début de sa liste, au-dessus des propositions non sélectionnées.
+    - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
@@ -312,7 +369,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 76 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 81 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -321,6 +378,7 @@
     - Le sélecteur est, par défaut, sur "Ma prise de recul"
     - Une catégorie est affichée si au moins un élément a été associé
     - Par défaut, les catégories sont repliées
+    - Les catégories s'affiche dans un ordre prédéfini : les compétences puis les traces.
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, l'association la plus récente à la plus ancienne.
@@ -593,7 +651,7 @@
     - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
     - Les éléments sont affichés côté apprenant dans l’ordre défini
     - Les sous-activités générées sont visibles dans le détail de l’activité
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Renseigner l'extrait de l'activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Renseigner l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait de l'activité" est affiché dans le formulaire de création ou d’édition d’une activité nationale
     - Le champ accepte un texte libre
@@ -605,7 +663,6 @@
     - Sur la page de présentation de l’activité, l’extrait est affiché dans son intégralité dans la limite des 400 caractères
     - Au clic sur l’action d’enregistrement de l’activité, l’extrait est sauvegardé
     - Après enregistrement, l’extrait saisi est affiché dans les vues concernées
-    - En cas de modification ultérieure, la nouvelle version remplace intégralement la précédente **(pour les nouvelles inscriptions seulement ? Cela modifie les activités déjà ajoutées par apprenants ?)**
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
@@ -684,6 +741,50 @@
     - Si aucun contenu n’est renseigné, la section "Période de réalisation" n’est pas affichée
     - Au clic sur l’action d’enregistrement de l’activité, le contenu du champ est sauvegardé
     - Après enregistrement, la période de réalisation est conservée lors des consultations ultérieures de l’activité
+- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ dédié au nombre de traces autorisées est affiché dans le formulaire de création ou d’édition de l’activité
+    - Ce champ est visible uniquement si le dépôt de traces est activé pour l’activité
+    - La valeur minimale autorisée est **10** **A CONFIRMER**
+    - L’apprenant ne peut pas déposer plus de traces que le nombre défini
+    - Si la limite est atteinte, l’action permettant d’ajouter une trace n’est plus disponible ou est désactivée
+    - Un message informatif peut indiquer que le nombre maximum de traces autorisées est atteint
+    - Au clic sur l’action d’enregistrement de l’activité, le nombre de traces autorisées est sauvegardé
+    - Après enregistrement, la valeur définie est conservée lors des consultations ultérieures de l’activité
+- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié au dépôt de traces est affiché dans le formulaire de création ou d’édition de l’activité
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable
+    - Lorsque l’option est activée, l’apprenant peut déposer des traces depuis son activité
+    - Lorsque l’option est désactivée, aucune action liée au dépôt de traces n’est visible côté apprenant
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage du dépôt de traces est sauvegardé
+    - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
+- [#1161](https://github.com/avenirs-esr/AVENIRS-Project/issues/1161): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition de l’activité
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable
+    - Lorsque l’option est activée, un label "Obligatoire" est affiché côté apprenant dans les listes et dans le détail de l’activité
+    - Lorsque l’option est désactivée, aucun label obligatoire n’est affiché
+    - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
+    - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
+- [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ "Date de début" est affiché dans le formulaire de création ou d’édition d’une activité nationale
+    - Un champ "Date de fin" est affiché dans le formulaire de création ou d’édition d’une activité nationale
+    - Les champs de dates sont éditables
+    - La saisie d’une date de début et de fin sont optionnelles
+    - Le format de saisie des dates est JJ/MM/AAAA
+    - Si une date de fin est renseignée, elle ne peut pas être antérieure à la date de début
+    - Au clic sur l’action d’enregistrement de l’activité, les dates de début et de fin sont sauvegardées
+    - Après enregistrement, les dates saisies sont visibles lors des consultations ultérieures de l’activité
+- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié à la prise de recul est affiché dans le formulaire de création ou d’édition de l’activité
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable
+    - Lorsque l’option est activée, la section "Ma prise de recul" est accessible côté apprenant
+    - Lorsque l’option est désactivée, aucune section liée à la prise de recul n’est visible côté apprenant
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
+    - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
