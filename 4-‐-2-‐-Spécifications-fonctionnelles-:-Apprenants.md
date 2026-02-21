@@ -578,7 +578,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter le détail d'un élément de "Qui je suis" ](https://github.com/avenirs-esr/AVENIRS-Project/issues/734) | Sprint 7 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/543) | Sprint 6 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/838) | Sprint 8 | 🏁 |  |
-| Apprenant | [Consulter ma bio récapitulative dans "Me connaitre"](https://github.com/avenirs-esr/AVENIRS-Project/issues/556) | Sprint 9 | ⏳ |  |
+| Apprenant | [Consulter ma bio récapitulative dans "Me connaitre"](https://github.com/avenirs-esr/AVENIRS-Project/issues/556) | Sprint 9 | 🏁 |  |
 | Apprenant | [Consulter une catégorie fixe de "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/746) | Sprint 7 | 🏁 |  |
 | Apprenant | [M'auto-positionner lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/392) | Sprint 3 | 🏁 |  |
 | Apprenant | [Modifier le détails d'un élément d'une catégorie de la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/729) | Sprint 7 | 🏁 |  |
