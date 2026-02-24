@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 23/02/2026 à 03:41:30*
+*Généré automatiquement le 24/02/2026 à 03:36:21*
 
 ## 📈 Statistiques
 
@@ -163,7 +163,7 @@
 #### ⚡️ User Stories
 
 - [#975](https://github.com/avenirs-esr/AVENIRS-Project/issues/975): Consulter les éléments associés à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1036](https://github.com/avenirs-esr/AVENIRS-Project/issues/1036): Ajouter une période de réalisation personnelle lors de l'inscription à une activité dans Construire mon projet de vie - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#200](https://github.com/avenirs-esr/AVENIRS-Project/issues/200): Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s) - *Done* (CLOSED)
 - [#22](https://github.com/avenirs-esr/AVENIRS-Project/issues/22): Consulter le niveau de compétence associé à une AMS  - *Backlog (à relire)* (OPEN)
