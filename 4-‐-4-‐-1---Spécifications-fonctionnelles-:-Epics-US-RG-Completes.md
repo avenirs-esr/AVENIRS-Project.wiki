@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 23/02/2026 à 03:41:09*
+*Généré automatiquement le 24/02/2026 à 03:36:06*
 
 ## 📈 Statistiques
 
@@ -382,7 +382,7 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, l'association la plus récente à la plus ancienne.
-- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#979](https://github.com/avenirs-esr/AVENIRS-Project/issues/979): M'inscrire à une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "annuler", un message s'affiche "Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ?"
     - Au clic sur "confirmer", aucune redirection ne s'applique, l'apprenant reste sur la page de présentation de l'activité. Un message s'affiche "Vous êtes inscrit.e avec succès. Retrouvez cette activité dans votre bibliothèque d’activités."
