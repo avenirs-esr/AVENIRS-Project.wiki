@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 24/02/2026 à 03:36:06*
+*Généré automatiquement le 25/02/2026 à 03:36:13*
 
 ## 📈 Statistiques
 
@@ -129,9 +129,9 @@
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
-    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif.
+    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif. [TSO Vérifier ce qui rend la catégorie indisponible à la suppression et faire une US dédiée au besoin]
     - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
-    - Si une association n'est pas disponible à la suppression alors elle n'apparait pas dans la fenêtre. Les statuts qui empêchent la suppression sont : "Soumise" et "Terminée"
+    - Si une association n'est pas disponible à la suppression alors elle n'apparait pas dans la fenêtre. Les statuts qui empêchent la suppression sont : "Soumise" et "Terminée" [TSO : préciser je pense que la formulation attendue est :Si une association n'est pas disponible à la suppression alors elle n'apparait pas dans la fenêtre. Ce qui rend une association impossible à supprimer est si l'association est attaché à un objet dont le statuts  : "Soumise" et "Terminée" -]
     - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
     - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
     - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
@@ -205,8 +205,8 @@
 - [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence, activité, expérience
-    - dans la modale, la liste exhaustive de la bibliothèque des activités #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
+    - le bouton "Associer..." donne accès à l'association à une activité
+    - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
     - l'apprenant peut sélectionner autant d'activités qu'il le souhaite.
@@ -215,7 +215,7 @@
     - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
 - [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence, activité, expérience
+    - le bouton "Associer..." donne accès à l'association d'une expérience déclarée
     - dans la modale, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les expériences dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
@@ -263,7 +263,7 @@
     - Le toaster propose une action permettant de transformer le document en trace via un bouton "Transformer en trace"
 - [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence, activité, expérience
+    - le bouton "Associer..." donne accès à l'association à une compétence déclarée
     - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
@@ -274,12 +274,12 @@
 - [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - dans le drawer, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
-    - dans le drawer, la liste exhaustive de la bibliothèque des activités #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
+    - dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
     - dans le drawer, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
     - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
-    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range au début de sa liste, au-dessus des propositions non sélectionnées.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 
