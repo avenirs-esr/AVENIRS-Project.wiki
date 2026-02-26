@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 25/02/2026 à 03:36:46*
+*Généré automatiquement le 26/02/2026 à 03:33:55*
 
 ## 📈 Statistiques
 
@@ -86,7 +86,7 @@
 - [#233](https://github.com/avenirs-esr/AVENIRS-Project/issues/233): Consulter le(s) statut(s) d'association à un niveau de compétence dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - une trace associée à une AMS doit également dépendre d'au moins un niveau de compétence présent dans l'AMS. De ce fait, une trace mobilisée dans une AMS sera aussi mobilisée dans un ou des niveaux de compétence évalués dans l'AMS.
-- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): Consulter les éléments associés dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): Consulter les éléments associés dans le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Ma trace"
     - Une catégorie est affichée si au moins un élément a été associé
@@ -170,7 +170,7 @@
     - Au clic sur "Confirmer", le document est définitivement supprimé
     - Le document disparaît immédiatement de la section "Documents joints"
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
-- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
     - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
@@ -180,7 +180,7 @@
     - lorsqu'une activité est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'activités ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
-- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+- [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association d'une expérience déclarée
     - dans la modale, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
@@ -228,7 +228,7 @@
     - Le document est immédiatement accessible depuis la page de l’expérience
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
     - Le toaster propose une action permettant de transformer le document en trace via un bouton "Transformer en trace"
-- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *À Refiner (à corriger)* (OPEN)
+- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une compétence déclarée
     - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
@@ -238,7 +238,7 @@
     - lorsqu'une compétence est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
-- [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - dans le drawer, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
     - dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
