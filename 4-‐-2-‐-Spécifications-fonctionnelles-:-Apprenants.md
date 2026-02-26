@@ -238,7 +238,7 @@ _A rédiger_
 | Apprenant | [Se désinscrire d'une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/973) | Sprint 9 | ⏳ |  |
 | Apprenant | [Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101) | Sprint 10 | 📝 |  |
 | Apprenant | [Télécharger mon activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/963) | — | 📝 |  |
-| Apprenant | [Terminer une activité dans "Construire mon projet de vie'](https://github.com/avenirs-esr/AVENIRS-Project/issues/1062) | Sprint 9 | ⏳ |  |
+| Apprenant | [Terminer une activité dans "Construire mon projet de vie'](https://github.com/avenirs-esr/AVENIRS-Project/issues/1062) | Sprint 9 | 🏁 |  |
 <!-- US_TABLE_END_6 -->
 
 
@@ -291,12 +291,17 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | 🏁 |  |
+| Apprenant | [Associer un élément à une trace lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156) | Sprint 10 | 📝 |  |
 | Apprenant | [Associer une trace à un niveau de compétence depuis la bibliothèque de traces](https://github.com/avenirs-esr/AVENIRS-Project/issues/212) | Sprint 5 | 🏁 |  |
+| Apprenant | [Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081) | Sprint 10 | 📝 |  |
+| Apprenant | [Associer une trace à une compétence déclarée depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154) | Sprint 10 | 📝 |  |
+| Apprenant | [Associer une trace à une expérience déclarée depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082) | Sprint 10 | 📝 |  |
 | Apprenant | [Choisir le nombre d’AMS affichées par page](https://github.com/avenirs-esr/AVENIRS-Project/issues/198) | Sprint 2 | 🏁 |  |
 | Apprenant | [Choisir le nombre de traces non associées affichées par page](https://github.com/avenirs-esr/AVENIRS-Project/issues/222) | Sprint 2 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive de mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/223) | Sprint 5 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive de mes traces non associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/224) | Sprint 2 | 🏁 |  |
 | Apprenant | [Consulter le détail de la trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/40) | Sprint 5 | 🏁 |  |
+| Apprenant | [Consulter les éléments associés dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155) | Sprint 10 | 📝 |  |
 | Apprenant | [Déclarer l'authenticité de ma trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/405) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer l'usage de l'IA](https://github.com/avenirs-esr/AVENIRS-Project/issues/407) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | 🏁 |  |
