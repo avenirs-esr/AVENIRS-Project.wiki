@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 27/02/2026 à 03:30:42*
+*Généré automatiquement le 28/02/2026 à 03:11:11*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
 - **totalUserStories:** 384
-- **linkedUserStories:** 296
-- **orphanUserStories:** 88
+- **linkedUserStories:** 298
+- **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
 
@@ -243,11 +243,11 @@
     - dans le drawer, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
     - dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
     - dans le drawer, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
-    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les éléments dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
     - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
-    - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range au début de sa liste, au-dessus des propositions non sélectionnées.
+    - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
@@ -273,6 +273,15 @@
   - **🔍️ Règles de gestion:**
     - la période est composée d'une date de début et d'une date de fin
     - le format des dates est le suivant : "JJ/MM/AAAA"
+- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le sélecteur est, par défaut, sur "Ma compétence déclarée"
+    - Une catégorie est affichée si au moins un élément a été associé
+    - Par défaut, les catégories sont repliées
+    - Les catégories s'affiche dans un ordre prédéfini : les traces, les expériences puis les activités.
+    - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
+    - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
+    - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
@@ -1165,7 +1174,7 @@
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): Gestion des expériences
 
-**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1196,6 +1205,15 @@
     - Si un de ces éléments n'est pas renseigné par l'étudiant alors il ne s'affiche pas dans la card.
     - par défaut, l’affichage est de 4 expériences par page.
     - si le nombre total d'expériences dépasse le nombre sélectionné, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune le nombre d'expériences défini par l’utilisateur.
+- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer un élément à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - dans le drawer, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
+    - dans le drawer, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées. les listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification ou création.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les éléments dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - dans la liste de recherche, l'intitulé de la trace s'affiche sur deux lignes.
+    - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans le zone de sélection. L'apprenant peut à tout moment désélectionner un élément dans cette zone.
+    - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 - [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - les expériences vérifiées sont rangées dans un ordre antéchronologique. Les plus récentes (champs : date de début) apparaissent en premier dans la liste.
@@ -1215,6 +1233,15 @@
     - un contrôle sur le fait que l'élément renseigné est bien de type "lien" est effectué.
     - si ce n'est pas un lien, le message d'erreur "Lien non valide"
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que l’expérience est en cours d’édition.
+- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le sélecteur est, par défaut, sur "Mon expérience déclarée"
+    - Une catégorie est affichée si au moins un élément a été associé
+    - Par défaut, les catégories sont repliées
+    - Les catégories s'affiche dans un ordre prédéfini : les compétences et les traces.
+    - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
+    - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
+    - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
 
 ### ✨ Epic [#574](https://github.com/avenirs-esr/AVENIRS-Project/issues/574): Gestion des formations
 
@@ -1256,7 +1283,7 @@
 
 ### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 5 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1264,6 +1291,17 @@
   - **🔍️ Règles de gestion:**
     - Les critères d'auto-positionnement ne sont pas cumulables.
     - L'intitulé de la compétence, le référentiel ainsi que le chemin d'accès à la compétence ne sont pas modifiables.
+- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - dans le drawer, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées. les listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification ou création.
+    - dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
+    - dans le drawer, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les éléments dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de la trace s'affiche sur deux lignes.
+    - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
+    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
+    - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
+    - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs description lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Champ texte libre de 400 caractères espace compris
