@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 02/03/2026 à 03:31:47*
+*Généré automatiquement le 03/03/2026 à 03:34:34*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 384
-- **linkedUserStories:** 298
+- **totalUserStories:** 386
+- **linkedUserStories:** 300
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -27,7 +27,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 44 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -95,12 +95,11 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *À Refiner (à corriger)* (OPEN)
+- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs compétence(s) déclarée(s) ou expérience(s) déclarée(s) associées à une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
-    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif. [TSO Vérifier ce qui rend la catégorie indisponible à la suppression et faire une US dédiée au besoin]
+    - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
     - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
-    - Si une association n'est pas disponible à la suppression alors elle n'apparait pas dans la fenêtre. Les statuts qui empêchent la suppression sont : "Soumise" et "Terminée" [TSO : préciser je pense que la formulation attendue est :Si une association n'est pas disponible à la suppression alors elle n'apparait pas dans la fenêtre. Ce qui rend une association impossible à supprimer est si l'association est attaché à un objet dont le statuts  : "Soumise" et "Terminée" -]
     - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
     - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
     - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
@@ -249,6 +248,19 @@
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
+- [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des activité(s) associée(s) à une trace - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
+    - Les activités "soumises" et "terminées" ne sont pas disponibles à la suppression et ne s'affichent pas dans la modale.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
@@ -282,6 +294,38 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à l'association d'une expérience déclarée
+    - dans la modale, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les expériences dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - l'apprenant peut sélectionner autant d'expériences qu'il le souhaite.
+    - lorsqu'une expérience est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'expériences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les expériences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? [liste des expériences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] expériences. Retrouvez-les dans la catégorie “Mes expériences associées”." s'affiche.
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à l'association à une activité
+    - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
+    - l'apprenant peut sélectionner autant d'activités qu'il le souhaite.
+    - lorsqu'une activité est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'activités ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
+- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
@@ -1242,6 +1286,37 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
+- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence et trace
+    - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
+    - dans la modale, les listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification ou création.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les traces dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de la trace s'affiche sur deux lignes.
+    - l'apprenant peut sélectionner autant de traces qu'il le souhaite, dans les deux listes.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de traces ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
+    - au clic sur "Associer les traces sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? [liste des traces sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] traces. Retrouvez-les dans la catégorie “Mes traces associées”." s'affiche.
+- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence
+    - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
 ### ✨ Epic [#574](https://github.com/avenirs-esr/AVENIRS-Project/issues/574): Gestion des formations
 
@@ -1283,7 +1358,7 @@
 
 ### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 5 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1305,6 +1380,19 @@
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs description lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Champ texte libre de 400 caractères espace compris
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
+    - Une activité "Soumise" ou "terminée" n'est pas disponible à la suppression et donc ne s'affiche pas dans la modale.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
 ## ❓ User Stories sans Epic
 
