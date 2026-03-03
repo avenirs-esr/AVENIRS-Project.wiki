@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 02/03/2026 à 03:31:27*
+*Généré automatiquement le 03/03/2026 à 03:34:13*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 384
-- **linkedUserStories:** 298
+- **totalUserStories:** 386
+- **linkedUserStories:** 300
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -37,7 +37,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 44 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -68,7 +68,7 @@
 - [#196](https://github.com/avenirs-esr/AVENIRS-Project/issues/196): Ajouter une trace depuis la page activité d’une AMS - *À Refiner (à corriger)* (OPEN)
 - [#211](https://github.com/avenirs-esr/AVENIRS-Project/issues/211): Associer une trace à une AMS depuis la bibliothèque de traces associées - *À Refiner (à corriger)* (OPEN)
 - [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée - *À Refiner (à corriger)* (OPEN)
-- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs association(s) d'une trace - *À Refiner (à corriger)* (OPEN)
+- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une ou plusieurs compétence(s) déclarée(s) ou expérience(s) déclarée(s) associées à une trace - *À Refiner (à corriger)* (OPEN)
 - [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
 - [#612](https://github.com/avenirs-esr/AVENIRS-Project/issues/612): [US]: Implémenter les règles de gestion modification de trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -84,6 +84,7 @@
 - [#1092](https://github.com/avenirs-esr/AVENIRS-Project/issues/1092): Joindre un document à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des activité(s) associée(s) à une trace - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
@@ -139,9 +140,9 @@
 - [#531](https://github.com/avenirs-esr/AVENIRS-Project/issues/531): Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
 - [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs association(s) d'une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#9](https://github.com/avenirs-esr/AVENIRS-Project/issues/9): Edition et partage de synthèses
 
@@ -375,9 +376,9 @@
 - [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
 - [#814](https://github.com/avenirs-esr/AVENIRS-Project/issues/814): Modifier mon expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1093](https://github.com/avenirs-esr/AVENIRS-Project/issues/1093): Supprimer un document joint à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1094](https://github.com/avenirs-esr/AVENIRS-Project/issues/1094): Télécharger un document joint à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
@@ -409,7 +410,7 @@
 
 ### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 5 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -418,6 +419,7 @@
 - [#65](https://github.com/avenirs-esr/AVENIRS-Project/issues/65): Associer une compétence complémentaire à une expérience professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs description lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ## ❓ User Stories sans Epic
 
