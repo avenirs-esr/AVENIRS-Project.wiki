@@ -1,19 +1,19 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 04/03/2026 à 03:26:55*
+*Généré automatiquement le 05/03/2026 à 03:29:54*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 387
-- **linkedUserStories:** 301
+- **totalUserStories:** 389
+- **linkedUserStories:** 303
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
 
-**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -24,6 +24,23 @@
     - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
     - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
     - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
+- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une entrée "Conditions Générales d’Utilisation" est disponible dans le profil
+    - Au clic sur cette entrée, la version en vigueur des CGU s’affiche
+    - Les CGU sont affichées dans leur version complète et non modifiable
+    - Le numéro de version des CGU est affiché
+    - La mention suivante est affichée : "CGU version x.x acceptées le JJ/MM/AAAA à HH:MM"
+- [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les CGU s’affichent automatiquement après authentification
+    - Tant que les CGU en vigueur ne sont pas acceptées, l’utilisateur est redirigé vers cet écran à chaque nouvelle connexion
+    - Deux actions sont proposées : "Accepter" ou "Refuser"
+    - Au clic sur "Refuser", l’utilisateur est déconnecté
+    - L’utilisateur devra accepter les CGU pour accéder à la plateforme lors d’une prochaine connexion
+    - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
+    - Après acceptation, l’utilisateur accède normalement à la plateforme
+    - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
@@ -95,7 +112,7 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des compétence(s) et expérience(s) déclarée(s) associée(s) à une trace - *À Refiner (à corriger)* (OPEN)
+- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) et expérience(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
@@ -169,7 +186,7 @@
     - Au clic sur "Confirmer", le document est définitivement supprimé
     - Le document disparaît immédiatement de la section "Documents joints"
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
-- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une trace à une activité de "Construire mon projet de vie" depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
     - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
@@ -248,11 +265,11 @@
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
-- [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des activité(s) associée(s) à une trace - *À Refiner (à corriger)* (OPEN)
+- [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
-    - Les activités "soumises" et "terminées" ne sont pas disponibles à la suppression et ne s'affichent pas dans la modale.
+    - Les activités "terminées" ne sont pas disponibles à la suppression et ne s'affichent pas dans la modale.
     - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs activité(s) associée(s) à supprimer.
     - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
     - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
@@ -510,7 +527,7 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
-- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer son activité dans "Construire mon projet de vie" à une trace depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence et trace
     - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
@@ -529,7 +546,7 @@
     - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
-- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) d'une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif.
