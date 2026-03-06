@@ -1,19 +1,19 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 05/03/2026 à 03:29:54*
+*Généré automatiquement le 06/03/2026 à 03:27:59*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 389
-- **linkedUserStories:** 303
+- **totalUserStories:** 393
+- **linkedUserStories:** 307
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
 
-**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 16 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -41,10 +41,16 @@
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
     - Après acceptation, l’utilisateur accède normalement à la plateforme
     - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
+- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur dans la bio - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
+    - Les champs "Nom" et "Prénom" ne sont pas éditables
+    - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
+    - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 45 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 47 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -286,6 +292,27 @@
     - Lors du passage en mode modification, l'onglet "Mes éléments associés (n)" est temporairement désactivé.
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentée en début de process de modification (critère 1)
+- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 ou + back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une section "Historique des traces" est accessible dans le back-office
+    - Cette section est accessible uniquement aux profils administrateurs autorisés
+    - Chaque entrée d’historique affiche la date et l’heure de l’action
+    - Chaque entrée indique l’utilisateur concerné
+    - Chaque entrée indique le type d’action réalisée (création, modification, suppression, association, "dissociation")
+    - Chaque entrée indique l’identifiant ou le nom de la trace concernée
+    - Les actions sont affichées par ordre antéchronologique (les plus récentes en premier)
+    - Le détail d’une action affiche les métadonnées associées à l’action enregistrée
+    - Les informations affichées correspondent aux données enregistrées dans les "journaux techniques" de la plateforme
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
+    - Chaque action est enregistrée automatiquement par le système
+    - L’identifiant de la trace concernée est enregistré
+    - L’identifiant de l’utilisateur ayant réalisé l’action est enregistré
+    - Le type d’action réalisée est enregistré
+    - La date et l’heure de l’action sont enregistrées
+    - Les données d’historique sont consultables par l'administrateur national
+    - Les informations sont exploitables à des fins d’analyse technique ou de débug
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
@@ -732,7 +759,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 63 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 64 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1223,6 +1250,13 @@
     - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
+    - Le champ est affiché dans l’onglet "Ma compétence déclarée"
+    - Le champ "Bilan réflexif" est un champ texte éditable
+    - La limite maximale de saisie passe de 400 à 2000 caractères (espaces compris)
+    - Le compteur de caractères est affiché avec cette nouvelle limite
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
