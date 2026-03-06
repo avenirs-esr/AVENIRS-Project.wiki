@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 06/03/2026 à 03:27:59*
+*Généré automatiquement le 06/03/2026 à 14:33:44*
 
 ## 📈 Statistiques
 
@@ -109,16 +109,16 @@
 - [#233](https://github.com/avenirs-esr/AVENIRS-Project/issues/233): Consulter le(s) statut(s) d'association à un niveau de compétence dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - une trace associée à une AMS doit également dépendre d'au moins un niveau de compétence présent dans l'AMS. De ce fait, une trace mobilisée dans une AMS sera aussi mobilisée dans un ou des niveaux de compétence évalués dans l'AMS.
-- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): Consulter les éléments associés dans le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): [EVOL#212] Consulter les éléments associés dans le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Ma trace"
     - Une catégorie est affichée si au moins un élément a été associé
     - Par défaut, les catégories sont repliées
-    - Les catégories s'affiche dans un ordre prédéfini : les compétences, les activités puis les expériences.
+    - Les catégories s'affiche dans un ordre prédéfini : les compétences puis les activités.
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) et expérience(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
@@ -264,11 +264,9 @@
   - **🔍️ Règles de gestion:**
     - dans le drawer, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
     - dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
-    - dans le drawer, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les éléments dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
     - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
-    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 - [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -390,7 +388,6 @@
     - Le sélecteur est, par défaut, sur "Ma prise de recul"
     - Une catégorie est affichée si au moins un élément a été associé
     - Par défaut, les catégories sont repliées
-    - Les catégories s'affiche dans un ordre prédéfini : les compétences puis les traces.
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, l'association la plus récente à la plus ancienne.
