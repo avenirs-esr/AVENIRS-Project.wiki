@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 10/03/2026 à 03:27:28*
+*Généré automatiquement le 10/03/2026 à 09:53:59*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 393
-- **linkedUserStories:** 307
+- **totalUserStories:** 395
+- **linkedUserStories:** 309
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -165,7 +165,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 81 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 83 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -237,8 +237,8 @@
 - [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Renseigner l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -247,9 +247,11 @@
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1161](https://github.com/avenirs-esr/AVENIRS-Project/issues/1161): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
