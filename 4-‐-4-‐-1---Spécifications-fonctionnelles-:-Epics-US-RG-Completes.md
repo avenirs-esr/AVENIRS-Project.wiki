@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 10/03/2026 à 03:26:59*
+*Généré automatiquement le 10/03/2026 à 09:53:35*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 393
-- **linkedUserStories:** 307
+- **totalUserStories:** 395
+- **linkedUserStories:** 309
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -468,7 +468,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 81 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 83 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -749,7 +749,7 @@
     - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
     - Les éléments sont affichés côté apprenant dans l’ordre défini
     - Les sous-activités générées sont visibles dans le détail de l’activité
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Renseigner l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait de l'activité" est affiché dans le formulaire de création ou d’édition d’une activité nationale
     - Le champ accepte un texte libre
@@ -761,7 +761,7 @@
     - Sur la page de présentation de l’activité, l’extrait est affiché dans son intégralité dans la limite des 400 caractères
     - Au clic sur l’action d’enregistrement de l’activité, l’extrait est sauvegardé
     - Après enregistrement, l’extrait saisi est affiché dans les vues concernées
-- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Un bouton "Ajouter un document" permet d’ouvrir un sélecteur de fichiers
@@ -857,14 +857,6 @@
     - Lorsque l’option est désactivée, aucune action liée au dépôt de traces n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage du dépôt de traces est sauvegardé
     - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
-- [#1161](https://github.com/avenirs-esr/AVENIRS-Project/issues/1161): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition de l’activité
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable
-    - Lorsque l’option est activée, un label "Obligatoire" est affiché côté apprenant dans les listes et dans le détail de l’activité
-    - Lorsque l’option est désactivée, aucun label obligatoire n’est affiché
-    - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
-    - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ "Date de début" est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -883,6 +875,31 @@
     - Lorsque l’option est désactivée, aucune section liée à la prise de recul n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
     - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
+- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition d’une activité nationale
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable
+    - Lorsque l’option est activée, l’activité est considérée comme obligatoire
+    - Lorsque l’option est désactivée, l’activité est considérée comme facultative
+    - Lorsque l’activité est obligatoire, un label "obligatoire" est affiché dans la carte de l’activité
+    - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
+    - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
+    - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
+    - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
+    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
+    - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
+    - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
+    - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre permet de sélectionner les utilisateurs STAFF autorisés à modifier l’activité
+    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
+    - Les utilisateurs sélectionnés obtiennent les droits de modification de l’activité
+    - Au clic sur l’action d’enregistrement de l’activité, les droits de modification sont sauvegardés
+    - Les tiers autorisés peuvent accéder au formulaire d’édition de l’activité
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
