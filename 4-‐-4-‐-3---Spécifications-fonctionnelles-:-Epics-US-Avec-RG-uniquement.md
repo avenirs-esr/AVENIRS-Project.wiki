@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 10/03/2026 à 09:54:24*
+*Généré automatiquement le 11/03/2026 à 03:27:05*
 
 ## 📈 Statistiques
 
@@ -250,7 +250,7 @@
     - Le document est immédiatement accessible depuis la page de l’expérience
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été ajouté"
     - Le toaster propose une action permettant de transformer le document en trace via un bouton "Transformer en trace"
-- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une compétence déclarée à une trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une compétence déclarée
     - dans la modale, la liste exhaustive des compétences déclarées #84 s'affiche dans l'ordre d'affichage par défaut : ordre alphabétique en fonction de l'intitulé
@@ -553,13 +553,13 @@
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le bouton "Associer..." donne accès à une liste d'associations possibles : compétence et trace
-    - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées.
+    - le bouton "Associer..." donne accès à une liste d'associations possibles : trace
+    - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la liste sélectionnée est la liste exhaustive des traces non associées.
     - dans la modale, les listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification ou création.
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les traces dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de la trace s'affiche sur deux lignes.
     - l'apprenant peut sélectionner autant de traces qu'il le souhaite, dans les deux listes.
-    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de traces ? ". Lors de la confirmation, l'apprenant revient sur page des éléments associés.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de traces ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les traces sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? [liste des traces sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] traces. Retrouvez-les dans la catégorie “Mes traces associées”." s'affiche.
 - [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -582,7 +582,7 @@
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
-- [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ intitulé "Titre de l'activité" est affiché
     - Le champ "Titre de l'activité" est éditable
@@ -592,7 +592,7 @@
     - Au clic sur l'action d'enregistrement de l'activité, le titre est sauvegardé avec le reste des informations de l'activité
     - Après enregistrement, le titre saisi est affiché dans l'activité
     - Le titre est utilisé comme libellé principal de l'activité dans les listes et dans la page de présentation de l'activité
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
     - Les thématiques disponibles sont : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses
@@ -601,7 +601,7 @@
     - Au clic sur l’action d’enregistrement, la thématique est sauvegardée avec le reste des informations de l’activité
     - La thématique sélectionnée est affichée sous forme de tag dans les listes d’activités et dans la page de présentation de l’activité
     - La thématique conditionne l’affichage de l’activité dans les filtres et menus latéraux correspondants
-- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - La section "Déroulé de l'activité" est affichée dans le formulaire de création ou de modification
     - Le déroulé est présenté sous forme d’une liste d’éléments ordonnés
@@ -619,7 +619,7 @@
     - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
     - Les éléments sont affichés côté apprenant dans l’ordre défini
     - Les sous-activités générées sont visibles dans le détail de l’activité
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait de l'activité" est affiché dans le formulaire de création ou d’édition d’une activité nationale
     - Le champ accepte un texte libre
@@ -631,7 +631,7 @@
     - Sur la page de présentation de l’activité, l’extrait est affiché dans son intégralité dans la limite des 400 caractères
     - Au clic sur l’action d’enregistrement de l’activité, l’extrait est sauvegardé
     - Après enregistrement, l’extrait saisi est affiché dans les vues concernées
-- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Un bouton "Ajouter un document" permet d’ouvrir un sélecteur de fichiers
@@ -646,7 +646,7 @@
     - Les documents et liens sont accessibles aux apprenants depuis la page de détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les documents et liens utiles sont sauvegardés
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
-- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à la demande de feedback est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable
@@ -654,7 +654,7 @@
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
     - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
-- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ texte intitulé "À réaliser" est affiché dans le formulaire de création ou d’édition
     - Le champ est éditable
@@ -666,7 +666,7 @@
     - Si aucune mention n’est renseignée, aucun affichage n’est présenté côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, la mention "À réaliser" est sauvegardée
     - Après enregistrement, la mention est affichée dans l’activité conformément aux règles d’affichage
-- [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Contact référent" est affiché dans le formulaire de création ou d’édition d’une activité nationale
     - Le champ est un champ texte libre
@@ -676,7 +676,7 @@
     - Si aucun contact référent n’est renseigné, aucun affichage n’est présenté
     - Au clic sur l’action d’enregistrement de l’activité, le contact référent est sauvegardé
     - Après enregistrement, l’information est conservée lors des consultations ultérieures de l’activité
-- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de création ou d’édition de l’activité
     - Cette zone permet de sélectionner un fichier depuis l’appareil de l’utilisateur
@@ -689,7 +689,7 @@
     - Si aucune image n’est renseignée, un visuel par défaut est affiché (image par défaut ou image grisée)
     - Au clic sur l’action d’enregistrement de l’activité, l’image est sauvegardée
     - Après enregistrement, l’image reste associée à l’activité lors des consultations ultérieures
-- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable est intitulé "Consigne" et est affiché dans le formulaire de création ou d’édition de l’activité
     - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
@@ -699,7 +699,7 @@
     - La mise en forme saisie par l’administrateur est conservée à l’affichage
     - Au clic sur l’action d’enregistrement de l’activité, la consigne est sauvegardée
     - Après enregistrement, la consigne reste associée à l’activité lors des consultations ultérieures
-- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section éditable intitulée "Période de réalisation" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Le champ est un champ texte multilignes
@@ -709,7 +709,7 @@
     - Si aucun contenu n’est renseigné, la section "Période de réalisation" n’est pas affichée
     - Au clic sur l’action d’enregistrement de l’activité, le contenu du champ est sauvegardé
     - Après enregistrement, la période de réalisation est conservée lors des consultations ultérieures de l’activité
-- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ dédié au nombre de traces autorisées est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce champ est visible uniquement si le dépôt de traces est activé pour l’activité
@@ -719,7 +719,7 @@
     - Un message informatif peut indiquer que le nombre maximum de traces autorisées est atteint
     - Au clic sur l’action d’enregistrement de l’activité, le nombre de traces autorisées est sauvegardé
     - Après enregistrement, la valeur définie est conservée lors des consultations ultérieures de l’activité
-- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié au dépôt de traces est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable
@@ -727,7 +727,7 @@
     - Lorsque l’option est désactivée, aucune action liée au dépôt de traces n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage du dépôt de traces est sauvegardé
     - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
-- [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ "Date de début" est affiché dans le formulaire de création ou d’édition d’une activité nationale
     - Un champ "Date de fin" est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -737,7 +737,7 @@
     - Si une date de fin est renseignée, elle ne peut pas être antérieure à la date de début
     - Au clic sur l’action d’enregistrement de l’activité, les dates de début et de fin sont sauvegardées
     - Après enregistrement, les dates saisies sont visibles lors des consultations ultérieures de l’activité
-- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à la prise de recul est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable
@@ -745,7 +745,7 @@
     - Lorsque l’option est désactivée, aucune section liée à la prise de recul n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
     - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
-- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition d’une activité nationale
     - Ce paramètre est présenté sous forme d’option activable ou désactivable
@@ -755,7 +755,7 @@
     - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
     - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
     - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
@@ -763,7 +763,7 @@
     - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
     - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre permet de sélectionner les utilisateurs STAFF autorisés à modifier l’activité
     - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
