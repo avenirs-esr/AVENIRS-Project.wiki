@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 10/03/2026 à 09:53:59*
+*Généré automatiquement le 11/03/2026 à 03:26:41*
 
 ## 📈 Statistiques
 
@@ -85,7 +85,7 @@
 - [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#1092](https://github.com/avenirs-esr/AVENIRS-Project/issues/1092): Joindre un document à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une trace à une compétence déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une compétence déclarée à une trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace - *À Refiner (à corriger)* (OPEN)
@@ -234,24 +234,24 @@
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer son activité dans "Construire mon projet de vie" à une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *À Refiner (à corriger)* (OPEN)
+- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
