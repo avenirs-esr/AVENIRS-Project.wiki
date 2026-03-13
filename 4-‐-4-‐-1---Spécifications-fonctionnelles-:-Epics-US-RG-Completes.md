@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 12/03/2026 à 03:32:40*
+*Généré automatiquement le 13/03/2026 à 03:29:26*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 395
-- **linkedUserStories:** 309
+- **totalUserStories:** 402
+- **linkedUserStories:** 316
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -17,7 +17,7 @@
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
 
-**État:** OPEN | **User Stories:** 16 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 17 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -28,7 +28,10 @@
 - [#123](https://github.com/avenirs-esr/AVENIRS-Project/issues/123): Modifier ma photo de couverture - *Done* (CLOSED)
 - [#122](https://github.com/avenirs-esr/AVENIRS-Project/issues/122): Modifier ma photo de profil - *Done* (CLOSED)
 - [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (CLOSED)
-- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consulter mon profil enseignant - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les éléments affichés correspondent à ceux définis dans l’US #69
+    - Les règles de gestion, contraintes fonctionnelles, contraintes légales et contraintes de sécurité sont identiques à celles définies dans l’US de consultation du profil apprenant
 - [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le drawer s’ouvre sur les sections sous forme d’accordéons et la section "Identité" permet l’accès aux champs d’identité
@@ -57,12 +60,20 @@
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
     - Après acceptation, l’utilisateur accède normalement à la plateforme
     - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
-- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur dans la bio - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur dans la bio - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
+- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Modifier mon profil STAFF - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le fonctionnement du drawer de modification du profil est identique à celui défini dans l’US #96
+    - Les éléments modifiables et les règles associées (mini bio, photo de profil, photo de couverture, contrôles de format et de taille des fichiers, messages d’erreur, actions enregistrer / quitter) sont identiques à ceux définis dans l’US #96
+    - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
+    - Les champs "Nom" et "Prénom" ne sont pas éditables
+    - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
+    - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur (voir US #1188 )
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
@@ -468,7 +479,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 83 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 87 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -900,6 +911,40 @@
     - Les utilisateurs sélectionnés obtiennent les droits de modification de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les droits de modification sont sauvegardés
     - Les tiers autorisés peuvent accéder au formulaire d’édition de l’activité
+- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Depuis la bibliothèque des activités nationales, une action "Ajouter une activité nationale" est disponible
+    - Au clic sur cette action, le formulaire de création d’une activité nationale s’ouvre
+    - Les champs disponibles correspondent aux paramètres définis dans les US de gestion des activités (nationales)
+    - Les champs obligatoires doivent être renseignés avant l’enregistrement de l’activité
+    - Au clic sur l’action d’enregistrement, l’activité nationale est créée
+    - L’activité apparaît dans la bibliothèque des activités nationales
+    - Si l’utilisateur quitte sans enregistrer, l’activité n’est pas créée
+- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Depuis la liste des activités nationales, une action permet d’accéder à la modification d’une activité
+    - Au clic sur l’action de modification, le formulaire d’édition de l’activité s’ouvre
+    - Les champs éditables correspondent aux éléments définis dans les différentes US de gestion des activités nationales
+    - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
+    - Au clic sur l’action d’enregistrement, les modifications sont sauvegardées
+    - Après enregistrement, l’activité est mise à jour avec les nouvelles informations
+    - Si l’administrateur quitte sans enregistrer, les modifications ne sont pas prises en compte
+- [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Depuis la bibliothèque des activités nationales, l’administrateur peut sélectionner une activité
+    - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
+    - Les informations affichées correspondent aux paramètres configurés lors de la création ou de la modification de l’activité
+    - Les informations peuvent inclure :
+    - Depuis la page de détail, l’administrateur peut accéder à l’action de modification de l’activité
+- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Depuis la bibliothèque des activités nationales ou depuis la page de détail d’une activité, une action "Supprimer l’activité" est disponible
+    - Au clic sur "Supprimer l’activité", une fenêtre de confirmation s’affiche
+    - Le message affiché est : "Êtes-vous certain de vouloir supprimer cette activité nationale ?"
+    - Au clic sur "Annuler", aucune action n’est effectuée
+    - Au clic sur "Confirmer", l’activité nationale est supprimée
+    - L’activité n’est plus visible dans la bibliothèque des activités nationales
+    - Un message s’affiche indiquant que l’activité nationale a été supprimée avec succès
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
@@ -1429,7 +1474,7 @@
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 10 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1452,6 +1497,28 @@
 - [#220](https://github.com/avenirs-esr/AVENIRS-Project/issues/220): Me connecter à mon Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#221](https://github.com/avenirs-esr/AVENIRS-Project/issues/221): Créer mon compte Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs lien - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le logo Ccofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
+    - Un Call To Action (CTA) "Accueil" permet de revenir à la page d’accueil
+    - L’univers dans lequel l’utilisateur se trouve est affiché sous la forme « Cofolio enseignant » (information sans interaction)
+    - cette entrée ne comporte pas de sous-menu)
+    - Au clic sur l’icône de notification, un aperçu des dernières notifications est affiché
+    - Deux notifications peuvent être affichées dans l’aperçu
+    - Un lien "voir tout" permet d’accéder à la page complète des notifications
+    - Au clic sur l’icône de messagerie, un aperçu des derniers messages est affiché
+    - Deux extraits de messages sont affichés dans l’aperçu
+    - Les extraits sont limités à 120 caractères
+    - Les messages sont affichés du plus récent au plus ancien
+    - Un lien "voir tout" permet d’accéder à la page complète de messagerie
+    - Au clic sur l’identifiant utilisateur dans le header, un menu de gestion du profil s’ouvre
+    - L’identifiant affiché est construit sous la forme "première lettre du prénom.nom"
+    - Le menu permet d’accéder à l’ENT
+    - Le menu permet de se déconnecter
+    - Une barre de recherche est affichée dans le header
+    - Lors de la saisie des premières lettres, une liste de résultats dynamiques apparaît
+    - Les résultats s’affinent au fur et à mesure de la saisie
+- [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): Gestion des formations
 
