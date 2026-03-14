@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 13/03/2026 à 03:29:26*
+*Généré automatiquement le 14/03/2026 à 03:27:31*
 
 ## 📈 Statistiques
 
@@ -235,7 +235,20 @@
     - Au clic sur "Confirmer", le document est définitivement supprimé
     - Le document disparaît immédiatement de la section "Documents joints"
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
-- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Depuis la liste exhaustive de mes traces (#224), un bouton "Ajouter une trace dans ma bibliothèque" est disponible
+    - Au clic sur ce bouton, le drawer d’ajout d’une trace s’ouvre
+    - L’apprenant peut choisir le type de trace "Lien"
+    - L’apprenant peut saisir un nom libre pour la trace
+    - Le nom de la trace est limité à 70 caractères espaces inclus
+    - Si la limite est dépassée, le message suivant apparaît : "Veuillez limiter votre saisie à 70 caractères"
+    - L’apprenant peut renseigner l’URL du lien
+    - L’URL doit être au format valide (http ou https)
+    - Si le lien n’est pas valide, un message d’erreur est affiché : "L'URL indiquée n'est pas valide"
+    - Au clic sur "Enregistrer", la trace est ajoutée à la bibliothèque de traces
+    - La trace apparaît dans la liste exhaustive des traces (#224)
+    - Au clic sur "Annuler", la fenêtre d’ajout se ferme sans enregistrer la trace
 - [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
