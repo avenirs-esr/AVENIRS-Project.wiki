@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 13/03/2026 à 03:29:51*
+*Généré automatiquement le 14/03/2026 à 03:27:52*
 
 ## 📈 Statistiques
 
@@ -81,7 +81,7 @@
 - [#1017](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017): Accéder à un document joint transformé en trace depuis une trace - *À Refiner (à corriger)* (OPEN)
 - [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): Transformer un document joint en trace - *À Refiner (à corriger)* (OPEN)
 - [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Supprimer un document joint - *À Refiner (à corriger)* (OPEN)
-- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *À Refiner (à corriger)* (OPEN)
 - [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
