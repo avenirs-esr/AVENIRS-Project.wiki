@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 16/03/2026 à 03:54:54*
+*Généré automatiquement le 16/03/2026 à 13:46:47*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 402
-- **linkedUserStories:** 316
+- **totalUserStories:** 405
+- **linkedUserStories:** 319
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -17,7 +17,7 @@
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
 
-**État:** OPEN | **User Stories:** 17 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -38,6 +38,9 @@
 - [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur dans la bio - *À Refiner (à corriger)* (OPEN)
 - [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Modifier mon profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
