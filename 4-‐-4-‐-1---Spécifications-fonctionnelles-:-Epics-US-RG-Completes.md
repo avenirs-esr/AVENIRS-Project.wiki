@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 16/03/2026 à 03:54:34*
+*Généré automatiquement le 16/03/2026 à 13:46:24*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 402
-- **linkedUserStories:** 316
+- **totalUserStories:** 405
+- **linkedUserStories:** 319
 - **orphanUserStories:** 86
 
 ## 🚀 Epics et User Stories
@@ -17,7 +17,7 @@
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
 
-**État:** OPEN | **User Stories:** 17 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -74,6 +74,35 @@
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur (voir US #1188 )
+- [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L’adresse mail personnelle est facultative
+    - L’adresse mail doit respecter un format valide
+    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué
+    - Au clic sur "Enregistrer", la modification est sauvegardée
+    - L’adresse mail personnelle mise à jour est affichée dans le profil
+- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut une icône de profil générique est affichée
+    - Le STAFF peut cliquer sur "Ajouter une photo" pour charger une image depuis son appareil
+    - Les formats acceptés sont JPG, JPEG et PNG
+    - La taille maximale du fichier est de 10 Mo
+    - Si la taille dépasse 10 Mo, le message suivant apparaît : "La taille de l'image dépasse la limite autorisée de 10 Mo"
+    - Si le format n’est pas accepté, le message suivant apparaît : "Format de fichier non pris en charge. Veuillez charger une photo au format JPG, JPEG ou PNG"
+    - Au clic sur "Supprimer la photo", un message d’alerte apparaît : "Confirmer la suppression ?"
+    - Au clic sur "Confirmer", la photo personnalisée est supprimée et remplacée par l’icône générique
+    - Au clic sur "Annuler", la photo est conservée
+- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une image de couverture par défaut est affichée
+    - Le STAFF peut cliquer sur "Ajouter une couverture" pour charger une image depuis son appareil
+    - Les formats acceptés sont JPG, JPEG et PNG
+    - La taille maximale du fichier est de 10 Mo
+    - Si la taille dépasse 10 Mo, le message suivant apparaît : "La taille de l'image dépasse la limite autorisée de 10 Mo"
+    - Si le format n’est pas accepté, le message suivant apparaît : "Format de fichier non pris en charge. Veuillez charger une photo au format JPG, JPEG ou PNG"
+    - Au clic sur "Supprimer la photo", un message d’alerte apparaît : "Confirmer la suppression ?"
+    - Au clic sur "Confirmer", la photo personnalisée est supprimée et remplacée par la photo de couverture par défaut
+    - Au clic sur "Annuler", la photo est conservée
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
