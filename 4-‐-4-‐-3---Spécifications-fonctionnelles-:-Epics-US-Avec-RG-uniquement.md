@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 17/03/2026 à 03:34:46*
+*Généré automatiquement le 18/03/2026 à 03:41:38*
 
 ## 📈 Statistiques
 
