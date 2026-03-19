@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 18/03/2026 à 03:41:11*
+*Généré automatiquement le 19/03/2026 à 03:40:45*
 
 ## 📈 Statistiques
 
@@ -151,7 +151,7 @@
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
 - [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#9](https://github.com/avenirs-esr/AVENIRS-Project/issues/9): Edition et partage de synthèses
@@ -339,7 +339,7 @@
 - [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
 - [#725](https://github.com/avenirs-esr/AVENIRS-Project/issues/725): Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis" - *N/A* (OPEN)
 - [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
