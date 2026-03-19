@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 18/03/2026 à 03:40:48*
+*Généré automatiquement le 19/03/2026 à 03:40:22*
 
 ## 📈 Statistiques
 
@@ -483,7 +483,7 @@
     - lorsqu'une expérience est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'expériences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les expériences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? [liste des expériences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] expériences. Retrouvez-les dans la catégorie “Mes expériences associées”." s'affiche.
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une compétence déclarée à une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
     - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
@@ -1506,7 +1506,7 @@
     - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
@@ -1541,25 +1541,15 @@
 - [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs lien - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le logo Ccofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
+    - Le logo Cofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
     - Un Call To Action (CTA) "Accueil" permet de revenir à la page d’accueil
     - L’univers dans lequel l’utilisateur se trouve est affiché sous la forme « Cofolio enseignant » (information sans interaction)
-    - cette entrée ne comporte pas de sous-menu)
-    - Au clic sur l’icône de notification, un aperçu des dernières notifications est affiché
-    - Deux notifications peuvent être affichées dans l’aperçu
-    - Un lien "voir tout" permet d’accéder à la page complète des notifications
-    - Au clic sur l’icône de messagerie, un aperçu des derniers messages est affiché
-    - Deux extraits de messages sont affichés dans l’aperçu
-    - Les extraits sont limités à 120 caractères
-    - Les messages sont affichés du plus récent au plus ancien
-    - Un lien "voir tout" permet d’accéder à la page complète de messagerie
+    - cette entrée ne comporte pas de sous-menu
+    - cette entrée permet l'accès à la bibliothèque des activités
     - Au clic sur l’identifiant utilisateur dans le header, un menu de gestion du profil s’ouvre
     - L’identifiant affiché est construit sous la forme "première lettre du prénom.nom"
     - Le menu permet d’accéder à l’ENT
     - Le menu permet de se déconnecter
-    - Une barre de recherche est affichée dans le header
-    - Lors de la saisie des premières lettres, une liste de résultats dynamiques apparaît
-    - Les résultats s’affinent au fur et à mesure de la saisie
 - [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): Gestion des formations
