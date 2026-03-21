@@ -222,7 +222,7 @@ _A rédiger_
 | Apprenant | [Consulter la page de présentation d'une activité](https://github.com/avenirs-esr/AVENIRS-Project/issues/1027) | Sprint 9 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une activité ](https://github.com/avenirs-esr/AVENIRS-Project/issues/960) | Sprint 9 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/961) | — | 📝 |  |
-| Apprenant | [Consulter les éléments associés à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/975) | Sprint 10 | ⏳ |  |
+| Apprenant | [Consulter les éléments associés à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/975) | Sprint 10 | 🏁 |  |
 | Apprenant | [Consulter toutes les activités disponibles dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/964) | — | 📝 |  |
 | Apprenant | [Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/962) | — | 📝 |  |
 | Apprenant | [Gérer une sous activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/974) | — | 📝 |  |
