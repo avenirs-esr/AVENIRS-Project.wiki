@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 24/03/2026 à 03:36:26*
+*Généré automatiquement le 25/03/2026 à 03:38:55*
 
 ## 📈 Statistiques
 
@@ -243,7 +243,8 @@
     - Si la limite est dépassée, le message suivant apparaît : "Veuillez limiter votre saisie à 70 caractères"
     - L’apprenant peut renseigner l’URL du lien
     - L’URL doit être au format valide (http ou https)
-    - Si le lien n’est pas valide, un message d’erreur est affiché : "L'URL indiquée n'est pas valide"
+    - Si le lien n’est pas valide, un message d’erreur est affiché.
+    - Une URL non valide empêche l'enregistrement de la trace.
     - Au clic sur "Enregistrer", la trace est ajoutée à la bibliothèque de traces
     - La trace apparaît dans la liste exhaustive des traces (#224)
     - Au clic sur "Annuler", la fenêtre d’ajout se ferme sans enregistrer la trace
@@ -1353,7 +1354,7 @@
     - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
@@ -1550,9 +1551,9 @@
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
-- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs description lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
+- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Champ texte libre de 400 caractères espace compris
+    - Champ texte libre de 2000 caractères espace compris
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
