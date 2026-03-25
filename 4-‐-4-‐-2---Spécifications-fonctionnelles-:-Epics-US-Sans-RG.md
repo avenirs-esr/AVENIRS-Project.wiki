@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 24/03/2026 à 03:36:02*
+*Généré automatiquement le 25/03/2026 à 03:38:34*
 
 ## 📈 Statistiques
 
@@ -339,7 +339,7 @@
 - [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
 - [#725](https://github.com/avenirs-esr/AVENIRS-Project/issues/725): Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis" - *N/A* (OPEN)
 - [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Ajouter une description à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
@@ -437,7 +437,7 @@
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (OPEN)
 - [#65](https://github.com/avenirs-esr/AVENIRS-Project/issues/65): Associer une compétence complémentaire à une expérience professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
-- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs description lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
+- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ## ❓ User Stories sans Epic
