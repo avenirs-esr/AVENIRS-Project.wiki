@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 25/03/2026 à 08:24:51*
+*Généré automatiquement le 26/03/2026 à 03:49:00*
 
 ## 📈 Statistiques
 
@@ -17,7 +17,7 @@
 
 #### ⚡️ User Stories
 
-- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments affichés correspondent à ceux définis dans l’US #69
     - Les règles de gestion, contraintes fonctionnelles, contraintes légales et contraintes de sécurité sont identiques à celles définies dans l’US de consultation du profil apprenant
@@ -233,7 +233,7 @@
     - Au clic sur "Confirmer", le document est définitivement supprimé
     - Le document disparaît immédiatement de la section "Documents joints"
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
-- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *À Refiner (à corriger)* (OPEN)
+- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la liste exhaustive de mes traces (#224), un bouton "Ajouter une trace dans ma bibliothèque" est disponible
     - Au clic sur ce bouton, le drawer d’ajout d’une trace s’ouvre
@@ -242,7 +242,7 @@
     - Le nom de la trace est limité à 70 caractères espaces inclus
     - Si la limite est dépassée, le message suivant apparaît : "Veuillez limiter votre saisie à 70 caractères"
     - L’apprenant peut renseigner l’URL du lien
-    - L’URL doit être au format valide (http ou https)
+    - L’URL doit être au format valide
     - Si le lien n’est pas valide, un message d’erreur est affiché.
     - Une URL non valide empêche l'enregistrement de la trace.
     - Au clic sur "Enregistrer", la trace est ajoutée à la bibliothèque de traces
@@ -391,12 +391,12 @@
   - **🔍️ Règles de gestion:**
     - la période est composée d'une date de début et d'une date de fin
     - le format des dates est le suivant : "JJ/MM/AAAA"
-- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Ma compétence déclarée"
     - Une catégorie est affichée si au moins un élément a été associé
     - Par défaut, les catégories sont repliées
-    - Les catégories s'affiche dans un ordre prédéfini : les traces, les expériences puis les activités.
+    - Les catégories s'affiche dans un ordre prédéfini : les traces puis les activités.
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
@@ -410,15 +410,15 @@
     - lorsqu'une expérience est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'expériences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les expériences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? [liste des expériences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] expériences. Retrouvez-les dans la catégorie “Mes expériences associées”." s'affiche.
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
     - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
     - l'apprenant peut sélectionner autant d'activités qu'il le souhaite.
+    - toutes les activités déjà associées à la compétence déclarée ne s'affichent pas dans la modale d'association.
     - lorsqu'une activité est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
-    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'activités ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -1354,13 +1354,11 @@
     - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
-    - Le champ "Bilan réflexif" est un champ texte éditable
-    - La limite maximale de saisie passe de 400 à 2000 caractères (espaces compris)
-    - Le compteur de caractères est affiché avec cette nouvelle limite
+    - Le nombre de caractères est limité à 2000, espaces inclus"
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
@@ -1381,14 +1379,6 @@
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le logo Cofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
-    - Un Call To Action (CTA) "Accueil" permet de revenir à la page d’accueil
-    - L’univers dans lequel l’utilisateur se trouve est affiché sous la forme « Cofolio enseignant » (information sans interaction)
-    - cette entrée ne comporte pas de sous-menu
-    - cette entrée permet l'accès à la bibliothèque des activités
-    - Au clic sur l’identifiant utilisateur dans le header, un menu de gestion du profil s’ouvre
-    - L’identifiant affiché est construit sous la forme "première lettre du prénom.nom"
-    - Le menu permet d’accéder à l’ENT
-    - Le menu permet de se déconnecter
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): Gestion des expériences
 
@@ -1551,9 +1541,9 @@
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
-- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
+- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Champ texte libre de 2000 caractères espace compris
+    - Champ texte libre de 2000 caractères espaces compris
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
