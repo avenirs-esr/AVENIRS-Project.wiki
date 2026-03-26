@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 25/03/2026 à 08:24:26*
+*Généré automatiquement le 26/03/2026 à 03:48:35*
 
 ## 📈 Statistiques
 
@@ -28,7 +28,7 @@
 - [#123](https://github.com/avenirs-esr/AVENIRS-Project/issues/123): Modifier ma photo de couverture - *Done* (CLOSED)
 - [#122](https://github.com/avenirs-esr/AVENIRS-Project/issues/122): Modifier ma photo de profil - *Done* (CLOSED)
 - [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (CLOSED)
-- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *À Refiner (à corriger)* (OPEN)
 - [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1072](https://github.com/avenirs-esr/AVENIRS-Project/issues/1072): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -84,7 +84,7 @@
 - [#1017](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017): Accéder à un document joint transformé en trace depuis une trace - *À Refiner (à corriger)* (OPEN)
 - [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): Transformer un document joint en trace - *À Refiner (à corriger)* (OPEN)
 - [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Supprimer un document joint - *À Refiner (à corriger)* (OPEN)
-- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *À Refiner (à corriger)* (OPEN)
+- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1082](https://github.com/avenirs-esr/AVENIRS-Project/issues/1082): Associer une trace à une expérience déclarée depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1085](https://github.com/avenirs-esr/AVENIRS-Project/issues/1085): Joindre un document dans d’autres sections de Cofolio - *À Refiner (à corriger)* (OPEN)
@@ -149,9 +149,9 @@
 - [#530](https://github.com/avenirs-esr/AVENIRS-Project/issues/530): Consulter les commentaires laissés par les membres du jury hors Cofolio depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#531](https://github.com/avenirs-esr/AVENIRS-Project/issues/531): Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
-- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#9](https://github.com/avenirs-esr/AVENIRS-Project/issues/9): Edition et partage de synthèses
@@ -339,7 +339,7 @@
 - [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
 - [#725](https://github.com/avenirs-esr/AVENIRS-Project/issues/725): Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis" - *N/A* (OPEN)
 - [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
@@ -356,9 +356,9 @@
 - [#37](https://github.com/avenirs-esr/AVENIRS-Project/issues/37): Traduire mon portfolio dans une autre langue - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#220](https://github.com/avenirs-esr/AVENIRS-Project/issues/220): Me connecter à mon Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#221](https://github.com/avenirs-esr/AVENIRS-Project/issues/221): Créer mon compte Cofolio - *À Refiner (à corriger)* (OPEN)
-- [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs lien - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
-- [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): Gestion des formations
 
@@ -437,7 +437,7 @@
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (OPEN)
 - [#65](https://github.com/avenirs-esr/AVENIRS-Project/issues/65): Associer une compétence complémentaire à une expérience professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
-- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champs bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Backlog (à relire)* (OPEN)
+- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ## ❓ User Stories sans Epic
