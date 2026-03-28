@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 27/03/2026 à 03:50:49*
+*Généré automatiquement le 28/03/2026 à 03:37:52*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 405
-- **linkedUserStories:** 319
-- **orphanUserStories:** 86
+- **totalUserStories:** 420
+- **linkedUserStories:** 325
+- **orphanUserStories:** 95
 
 ## 🚀 Epics et User Stories
 
@@ -91,7 +91,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 47 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 48 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -346,7 +346,7 @@
     - Lors du passage en mode modification, l'onglet "Mes éléments associés (n)" est temporairement désactivé.
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentée en début de process de modification (critère 1)
-- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 ou + back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section "Historique des traces" est accessible dans le back-office
     - Cette section est accessible uniquement aux profils administrateurs autorisés
@@ -370,7 +370,7 @@
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
-**État:** OPEN | **User Stories:** 51 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 56 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -435,7 +435,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 87 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 89 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -863,7 +863,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 64 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 62 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
