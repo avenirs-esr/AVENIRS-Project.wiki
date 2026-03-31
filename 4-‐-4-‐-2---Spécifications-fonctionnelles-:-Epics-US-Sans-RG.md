@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 30/03/2026 à 04:09:14*
+*Généré automatiquement le 31/03/2026 à 03:50:38*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 420
-- **linkedUserStories:** 325
-- **orphanUserStories:** 95
+- **totalUserStories:** 432
+- **linkedUserStories:** 326
+- **orphanUserStories:** 106
 
 ## 🚀 Epics et User Stories
 
@@ -435,7 +435,7 @@
 
 ### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 7 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -445,6 +445,7 @@
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): [EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ## ❓ User Stories sans Epic
 
@@ -543,6 +544,17 @@
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Exporter le contenu éditable du kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1321](https://github.com/avenirs-esr/AVENIRS-Project/issues/1321): Visualiser sous forme de carte mentale les éléments PDV - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1322](https://github.com/avenirs-esr/AVENIRS-Project/issues/1322): Créer la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1326](https://github.com/avenirs-esr/AVENIRS-Project/issues/1326): Consulter la rubrique aide "comment construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1327](https://github.com/avenirs-esr/AVENIRS-Project/issues/1327): Joindre un document à un élément d'une catégorie - *À Refiner (à corriger)* (OPEN)
+- [#1328](https://github.com/avenirs-esr/AVENIRS-Project/issues/1328): Ajouter une activité à mon agenda COFOLIO - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1330](https://github.com/avenirs-esr/AVENIRS-Project/issues/1330): Être notifié en cas d'inactivité - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1331](https://github.com/avenirs-esr/AVENIRS-Project/issues/1331): Recherche globale/transverse (contenu COFOLIO (titres/écrit réflexif) - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
