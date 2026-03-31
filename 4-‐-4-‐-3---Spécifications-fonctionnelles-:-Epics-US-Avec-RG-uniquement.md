@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 30/03/2026 à 04:09:34*
+*Généré automatiquement le 31/03/2026 à 03:51:03*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 17
-- **totalUserStories:** 420
-- **linkedUserStories:** 325
-- **orphanUserStories:** 95
+- **totalUserStories:** 432
+- **linkedUserStories:** 326
+- **orphanUserStories:** 106
 
 ## 🚀 Epics et User Stories
 
@@ -1522,7 +1522,7 @@
 
 ### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 7 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1557,6 +1557,10 @@
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
+- [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): [EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les règles de gestion explicitées dans le critère 2 de la #975 sont à appliquer sur cet objet également.
+    - L'affichage des catégories se présente comme suite : les compétences associées puis les traces associées
 
 ## ❓ User Stories sans Epic
 
