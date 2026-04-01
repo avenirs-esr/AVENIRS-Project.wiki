@@ -324,7 +324,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | 🏁 |  |
 | Apprenant | [Supprimer une trace non associée sur action utilisateur](https://github.com/avenirs-esr/AVENIRS-Project/issues/19) | Sprint 3 | 🏁 |  |
 | Apprenant | [Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178) | Sprint 10 | ⏳ |  |
-| Apprenant | [Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083) | Sprint 10 | ⏳ |  |
+| Apprenant | [Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083) | Sprint 10 | 🏁 |  |
 | Apprenant | [Télécharger une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/865) | Sprint 13 | 📝 |  |
 | Apprenant | [Widget "Consulter mes dernières traces"](https://github.com/avenirs-esr/AVENIRS-Project/issues/125) | Sprint 1 | 🏁 |  |
 <!-- US_TABLE_END_5 -->
@@ -682,6 +682,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [[EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341) | Sprint 11 | 📝 |  |
 | Apprenant | [Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées"](https://github.com/avenirs-esr/AVENIRS-Project/issues/586) | Sprint 5 | 🏁 |  |
 | Apprenant | [Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/887) | Sprint 11 | 📝 |  |
 | Apprenant | [Associer une compétence complémentaire à une expérience professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/65) | — | 📝 |  |
@@ -697,3 +698,20 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [[PROJET COFOLIO]: Créer des tableaux automatisés dans les spécifications fonctionnelles Profil Apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/522) | Sprint 3 | ✅ |  |
 <!-- US_TABLE_END_1 -->
+
+<!-- US_TABLE_START_1350 -->
+#### Tableau de fonctionnalités de l'épic : **[Gestion des kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350)**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Ajouter un élément dans un kit depuis la page de détail d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | — | 📝 |  |
+| Apprenant | [Consulter la liste de mes kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | — | 📝 |  |
+| Apprenant | [Consulter un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | — | 📝 |  |
+| Apprenant | [Exporter le contenu éditable d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | — | 📝 |  |
+| Apprenant | [Supprimer la valorisation d’une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302) | — | 📝 |  |
+| Apprenant | [Supprimer la valorisation d’une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | — | 📝 |  |
+| Apprenant | [Valoriser un élément dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306) | — | 📝 |  |
+| Apprenant | [Valoriser une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | — | 📝 |  |
+<!-- US_TABLE_END_1350 -->
