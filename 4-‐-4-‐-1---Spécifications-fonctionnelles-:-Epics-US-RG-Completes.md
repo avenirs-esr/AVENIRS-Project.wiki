@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 31/03/2026 à 03:50:11*
+*Généré automatiquement le 01/04/2026 à 04:12:16*
 
 ## 📈 Statistiques
 
-- **totalEpics:** 17
+- **totalEpics:** 18
 - **totalUserStories:** 432
-- **linkedUserStories:** 326
-- **orphanUserStories:** 106
+- **linkedUserStories:** 335
+- **orphanUserStories:** 97
 
 ## 🚀 Epics et User Stories
 
@@ -66,10 +66,8 @@
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
-- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Modifier mon profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le fonctionnement du drawer de modification du profil est identique à celui défini dans l’US #96
-    - Les éléments modifiables et les règles associées (mini bio, photo de profil, photo de couverture, contrôles de format et de taille des fichiers, messages d’erreur, actions enregistrer / quitter) sont identiques à ceux définis dans l’US #96
     - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
@@ -78,9 +76,10 @@
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
     - L’adresse mail doit respecter un format valide
-    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué
-    - Au clic sur "Enregistrer", la modification est sauvegardée
+    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué et un message s'affiche "Veuillez renseigner une adresse mail valide."
+    - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
     - L’adresse mail personnelle mise à jour est affichée dans le profil
+    - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
 - [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut une icône de profil générique est affichée
@@ -92,6 +91,8 @@
     - Au clic sur "Supprimer la photo", un message d’alerte apparaît : "Confirmer la suppression ?"
     - Au clic sur "Confirmer", la photo personnalisée est supprimée et remplacée par l’icône générique
     - Au clic sur "Annuler", la photo est conservée
+    - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
+    - Au clic sur "Quitter", un message s'affiche ""Souhaitez-vous abandonner la modification de votre profil ?"". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
 - [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une image de couverture par défaut est affichée
@@ -103,6 +104,8 @@
     - Au clic sur "Supprimer la photo", un message d’alerte apparaît : "Confirmer la suppression ?"
     - Au clic sur "Confirmer", la photo personnalisée est supprimée et remplacée par la photo de couverture par défaut
     - Au clic sur "Annuler", la photo est conservée
+    - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
+    - Au clic sur "Quitter", un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
@@ -1768,7 +1771,23 @@
 - [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): [EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les règles de gestion explicitées dans le critère 2 de la #975 sont à appliquer sur cet objet également.
-    - L'affichage des catégories se présente comme suite : les compétences associées puis les traces associées
+    - Les catégories s'affichent comme suit : les compétences associées puis les traces associées
+
+### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
+
+**État:** OPEN | **User Stories:** 9 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Valoriser la compétence déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation la compétence déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Supprimer une trace dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Valoriser la formation déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Supprimer la formation déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser l’expérience déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Supprimer la valorisation de l’expérience déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Exporter le contenu éditable du kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ## ❓ User Stories sans Epic
 
@@ -1924,20 +1943,11 @@
     - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
-- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Valoriser la compétence déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation la compétence déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Supprimer une trace dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Valoriser la formation déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Supprimer la formation déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser l’expérience déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Supprimer la valorisation de l’expérience déclarée dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Valoriser un élément de mon projet de vie dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Supprimer la valorisation dun élément de mon projet de vie dans le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Exporter le contenu éditable du kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1321](https://github.com/avenirs-esr/AVENIRS-Project/issues/1321): Visualiser sous forme de carte mentale les éléments PDV - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1322](https://github.com/avenirs-esr/AVENIRS-Project/issues/1322): Créer la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
