@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 01/04/2026 à 04:13:11*
+*Généré automatiquement le 01/04/2026 à 12:41:59*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
 - **totalUserStories:** 432
-- **linkedUserStories:** 335
-- **orphanUserStories:** 97
+- **linkedUserStories:** 334
+- **orphanUserStories:** 98
 
 ## 🚀 Epics et User Stories
 
@@ -45,18 +45,18 @@
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
     - Après acceptation, l’utilisateur accède normalement à la plateforme
     - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
-- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur dans la bio - *À Refiner (à corriger)* (OPEN)
+- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur dans la bio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
-- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
-    - Les champs "Nom" et "Prénom" ne sont pas éditables
+    - Les champs "Nom", "Prénom" et "adresse mail professionnelle" sont affichés dans la section "Identité"
+    - Les champs "Nom", "Prénom" et "adresse mail professionnelle" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
-    - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur (voir US #1188 )
+    - Toute modification du nom, prénom ou adresse mail professionnelle doit passer par les services de gestion de l'établissement des données utilisateur (voir US #1188 )
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
@@ -65,7 +65,7 @@
     - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
     - L’adresse mail personnelle mise à jour est affichée dans le profil
     - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
-- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut une icône de profil générique est affichée
     - Le STAFF peut cliquer sur "Ajouter une photo" pour charger une image depuis son appareil
@@ -78,7 +78,7 @@
     - Au clic sur "Annuler", la photo est conservée
     - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
     - Au clic sur "Quitter", un message s'affiche ""Souhaitez-vous abandonner la modification de votre profil ?"". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
-- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une image de couverture par défaut est affichée
     - Le STAFF peut cliquer sur "Ajouter une couverture" pour charger une image depuis son appareil
@@ -1560,10 +1560,23 @@
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
-- [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): [EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): [EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les règles de gestion explicitées dans le critère 2 de la #975 sont à appliquer sur cet objet également.
     - Les catégories s'affichent comme suit : les compétences associées puis les traces associées
+
+### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
+
+**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L’accès se fait depuis "Mes outils" puis "Mon kit prêt à l’emploi"
+    - La page affiche la liste des kits disponibles pour l’apprenant
+    - Chaque kit est identifiable et sélectionnable
+    - Au clic sur un kit le détail de celui-ci apparaît
 
 ## ❓ User Stories sans Epic
 
