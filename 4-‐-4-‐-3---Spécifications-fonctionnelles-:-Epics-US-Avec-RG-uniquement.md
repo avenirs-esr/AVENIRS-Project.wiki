@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 31/03/2026 à 03:51:03*
+*Généré automatiquement le 01/04/2026 à 04:13:11*
 
 ## 📈 Statistiques
 
-- **totalEpics:** 17
+- **totalEpics:** 18
 - **totalUserStories:** 432
-- **linkedUserStories:** 326
-- **orphanUserStories:** 106
+- **linkedUserStories:** 335
+- **orphanUserStories:** 97
 
 ## 🚀 Epics et User Stories
 
@@ -51,10 +51,8 @@
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
-- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Modifier mon profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le fonctionnement du drawer de modification du profil est identique à celui défini dans l’US #96
-    - Les éléments modifiables et les règles associées (mini bio, photo de profil, photo de couverture, contrôles de format et de taille des fichiers, messages d’erreur, actions enregistrer / quitter) sont identiques à ceux définis dans l’US #96
     - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
@@ -63,9 +61,10 @@
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
     - L’adresse mail doit respecter un format valide
-    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué
-    - Au clic sur "Enregistrer", la modification est sauvegardée
+    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué et un message s'affiche "Veuillez renseigner une adresse mail valide."
+    - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
     - L’adresse mail personnelle mise à jour est affichée dans le profil
+    - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
 - [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut une icône de profil générique est affichée
@@ -77,6 +76,8 @@
     - Au clic sur "Supprimer la photo", un message d’alerte apparaît : "Confirmer la suppression ?"
     - Au clic sur "Confirmer", la photo personnalisée est supprimée et remplacée par l’icône générique
     - Au clic sur "Annuler", la photo est conservée
+    - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
+    - Au clic sur "Quitter", un message s'affiche ""Souhaitez-vous abandonner la modification de votre profil ?"". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
 - [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une image de couverture par défaut est affichée
@@ -88,6 +89,8 @@
     - Au clic sur "Supprimer la photo", un message d’alerte apparaît : "Confirmer la suppression ?"
     - Au clic sur "Confirmer", la photo personnalisée est supprimée et remplacée par la photo de couverture par défaut
     - Au clic sur "Annuler", la photo est conservée
+    - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
+    - Au clic sur "Quitter", un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
@@ -1560,7 +1563,7 @@
 - [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): [EVOL #975] Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les règles de gestion explicitées dans le critère 2 de la #975 sont à appliquer sur cet objet également.
-    - L'affichage des catégories se présente comme suite : les compétences associées puis les traces associées
+    - Les catégories s'affichent comme suit : les compétences associées puis les traces associées
 
 ## ❓ User Stories sans Epic
 
