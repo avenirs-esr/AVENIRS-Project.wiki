@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 02/04/2026 à 07:38:52*
+*Généré automatiquement le 03/04/2026 à 03:46:20*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 432
-- **linkedUserStories:** 334
-- **orphanUserStories:** 98
+- **totalUserStories:** 428
+- **linkedUserStories:** 336
+- **orphanUserStories:** 92
 
 ## 🚀 Epics et User Stories
 
@@ -1775,23 +1775,72 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
 
-**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 10 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter le contenu éditable d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Ajouter un élément dans un kit depuis la page de détail d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - L’accès se fait depuis "Mes outils" puis "Mon kit prêt à l’emploi"
-    - La page affiche la liste des kits disponibles pour l’apprenant
-    - Chaque kit est identifiable et sélectionnable
-    - Au clic sur un kit le détail de celui-ci apparaît
+    - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
+    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
+    - Au clic sur un élément déjà sélectionné, celui-ci est retiré du kit
+    - L’état visuel de l’élément change pour indiquer qu’il n’est plus sélectionné (case décochée)
+    - Les éléments désélectionnés n’apparaissent plus dans la section correspondante du kit
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter les consignes de la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un bloc de consignes est affiché sur la page "Mon kit prêt à l'emploi"
+    - Les consignes expliquent le fonctionnement des kits
+    - Les consignes mentionnent les actions suivantes : piocher, trier, ajouter, supprimer, exporter
+    - Les consignes précisent les usages possibles des kits (CV, portfolio, profil LinkedIn, lettre de motivation)
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Naviguer sur la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L’accès se fait depuis "Mes outils" puis "Mon kit prêt à l'emploi"
+    - La page "Mon kit prêt à l'emploi" s’affiche
+    - La page affiche un titre "Mon kit prêt à l'emploi"
+    - La page affiche les consignes/description de l’espace
+    - La page affiche les kits disponibles
+- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
+    - Les éléments affichés correspondent aux données disponibles dans le Cofolio
+    - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
+    - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
+    - Les éléments sélectionnés apparaissent dans la section correspondante du kit
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les expériences valorisées sont affichées comme sélectionnées (case cochée)
+    - Au clic sur une expérience déjà sélectionnée, celle-ci est retirée du kit
+    - L’état visuel de l’expérience change pour indiquer qu’elle n’est plus sélectionnée (case décochée)
+    - L’expérience n’apparaît plus dans le kit
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Ajouter un élément dans un kit depuis la page de détail d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Ajouter" est disponible dans le kit
+    - Au clic sur cette action, une interface de sélection des éléments s’ouvre
+    - Les éléments proposés correspondent aux données disponibles dans son Cofolio
+    - Les éléments sont organisés par type (mon profil, mes formations, mes expériences, mes compétences, me connaître)
+    - Chaque élément dispose d’une action permettant de le valoriser dans le kit
+- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter un kit depuis la liste exhaustive des kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Au clic sur un kit, la page de détail du kit s’affiche
+    - Le kit affiche les éléments valorisés
+    - Les éléments sont organisés par type (tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître)
+    - Le kit permet d’ajouter un/des éléments
+    - Le kit permet de supprimer un/des éléments valorisés
+    - Le kit permet d’exporter le contenu
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste exhaustive de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La liste des kits est affichée sur la page "Mon kit prêt à l'emploi"
+    - Tous les kits disponibles pour l’apprenant sont affichés
+    - Chaque kit est identifiable par un libellé
+    - Chaque kit est sélectionnable
+    - Au clic sur un kit, l’apprenant accède à la page de détail du kit
 - [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les expériences affichées correspondent aux expériences déclarées de l’apprenant
+    - Au clic sur une expérience non sélectionnée, celle-ci est ajoutée au kit
+    - L’état visuel de l’expérience change pour indiquer qu’elle est sélectionnée (case cochée)
+    - L’expérience apparaît dans la section correspondante du kit
 
 ## ❓ User Stories sans Epic
 
@@ -1804,10 +1853,6 @@
     - si l'étudiant travaille en APC, sa formation vérifiée en APC ne pourra pas être supprimée.
 - [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): Filtrer mes traces non associées - *Backlog (à relire)* (OPEN)
 - [#35](https://github.com/avenirs-esr/AVENIRS-Project/issues/35): Exporter la liste de mes compétences visées par ma formation - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#117](https://github.com/avenirs-esr/AVENIRS-Project/issues/117): Configure CI workflow to lint project and run tests - *Done* (CLOSED)
-- [#118](https://github.com/avenirs-esr/AVENIRS-Project/issues/118): [Front] Complete Code Coverage to Achieve 85% Threshold - *Done* (CLOSED)
-- [#119](https://github.com/avenirs-esr/AVENIRS-Project/issues/119): 🚀 Feature: Configure lint-staged to automatically lint staged files - *Done* (CLOSED)
-- [#124](https://github.com/avenirs-esr/AVENIRS-Project/issues/124): Configure Playwright and axe-core for accessibility testing in Cofolio - *Done* (CLOSED)
 - [#36](https://github.com/avenirs-esr/AVENIRS-Project/issues/36): Exporter la liste (à vérifier) de mes traces - *À Refiner (à corriger)* (OPEN)
 - [#23](https://github.com/avenirs-esr/AVENIRS-Project/issues/23): Démontrer ma compétence via écrit réflexif dans mon niveau de compétence - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#28](https://github.com/avenirs-esr/AVENIRS-Project/issues/28): Demander un feedback sur la démonstration de ma compétence via les critères d'apprentissage [A faire] - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -1948,8 +1993,6 @@
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
 - [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): xx - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
