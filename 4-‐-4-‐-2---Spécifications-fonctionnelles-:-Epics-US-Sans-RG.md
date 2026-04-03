@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 02/04/2026 à 07:39:15*
+*Généré automatiquement le 03/04/2026 à 03:46:44*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 432
-- **linkedUserStories:** 334
-- **orphanUserStories:** 98
+- **totalUserStories:** 428
+- **linkedUserStories:** 336
+- **orphanUserStories:** 92
 
 ## 🚀 Epics et User Stories
 
@@ -449,17 +449,19 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
 
-**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 10 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter le contenu éditable d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter les consignes de la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Naviguer sur la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Ajouter un élément dans un kit depuis la page de détail d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter un kit depuis la liste exhaustive des kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste exhaustive de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ## ❓ User Stories sans Epic
@@ -469,10 +471,6 @@
 - [#629](https://github.com/avenirs-esr/AVENIRS-Project/issues/629): Gérer ma formation vérifiée - *À Refiner (à corriger)* (OPEN)
 - [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): Filtrer mes traces non associées - *Backlog (à relire)* (OPEN)
 - [#35](https://github.com/avenirs-esr/AVENIRS-Project/issues/35): Exporter la liste de mes compétences visées par ma formation - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#117](https://github.com/avenirs-esr/AVENIRS-Project/issues/117): Configure CI workflow to lint project and run tests - *Done* (CLOSED)
-- [#118](https://github.com/avenirs-esr/AVENIRS-Project/issues/118): [Front] Complete Code Coverage to Achieve 85% Threshold - *Done* (CLOSED)
-- [#119](https://github.com/avenirs-esr/AVENIRS-Project/issues/119): 🚀 Feature: Configure lint-staged to automatically lint staged files - *Done* (CLOSED)
-- [#124](https://github.com/avenirs-esr/AVENIRS-Project/issues/124): Configure Playwright and axe-core for accessibility testing in Cofolio - *Done* (CLOSED)
 - [#36](https://github.com/avenirs-esr/AVENIRS-Project/issues/36): Exporter la liste (à vérifier) de mes traces - *À Refiner (à corriger)* (OPEN)
 - [#23](https://github.com/avenirs-esr/AVENIRS-Project/issues/23): Démontrer ma compétence via écrit réflexif dans mon niveau de compétence - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#28](https://github.com/avenirs-esr/AVENIRS-Project/issues/28): Demander un feedback sur la démonstration de ma compétence via les critères d'apprentissage [A faire] - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -546,8 +544,6 @@
 - [#901](https://github.com/avenirs-esr/AVENIRS-Project/issues/901): Supprimer une/des rubrique(s) optionnelle(s) d’une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
 - [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): xx - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
