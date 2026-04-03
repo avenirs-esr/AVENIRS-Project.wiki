@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 02/04/2026 à 07:39:41*
+*Généré automatiquement le 03/04/2026 à 03:47:06*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 432
-- **linkedUserStories:** 334
-- **orphanUserStories:** 98
+- **totalUserStories:** 428
+- **linkedUserStories:** 336
+- **orphanUserStories:** 92
 
 ## 🚀 Epics et User Stories
 
@@ -1567,16 +1567,71 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
 
-**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 10 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - L’accès se fait depuis "Mes outils" puis "Mon kit prêt à l’emploi"
-    - La page affiche la liste des kits disponibles pour l’apprenant
-    - Chaque kit est identifiable et sélectionnable
-    - Au clic sur un kit le détail de celui-ci apparaît
+    - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
+    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
+    - Au clic sur un élément déjà sélectionné, celui-ci est retiré du kit
+    - L’état visuel de l’élément change pour indiquer qu’il n’est plus sélectionné (case décochée)
+    - Les éléments désélectionnés n’apparaissent plus dans la section correspondante du kit
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter les consignes de la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un bloc de consignes est affiché sur la page "Mon kit prêt à l'emploi"
+    - Les consignes expliquent le fonctionnement des kits
+    - Les consignes mentionnent les actions suivantes : piocher, trier, ajouter, supprimer, exporter
+    - Les consignes précisent les usages possibles des kits (CV, portfolio, profil LinkedIn, lettre de motivation)
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Naviguer sur la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L’accès se fait depuis "Mes outils" puis "Mon kit prêt à l'emploi"
+    - La page "Mon kit prêt à l'emploi" s’affiche
+    - La page affiche un titre "Mon kit prêt à l'emploi"
+    - La page affiche les consignes/description de l’espace
+    - La page affiche les kits disponibles
+- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
+    - Les éléments affichés correspondent aux données disponibles dans le Cofolio
+    - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
+    - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
+    - Les éléments sélectionnés apparaissent dans la section correspondante du kit
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les expériences valorisées sont affichées comme sélectionnées (case cochée)
+    - Au clic sur une expérience déjà sélectionnée, celle-ci est retirée du kit
+    - L’état visuel de l’expérience change pour indiquer qu’elle n’est plus sélectionnée (case décochée)
+    - L’expérience n’apparaît plus dans le kit
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Ajouter un élément dans un kit depuis la page de détail d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Ajouter" est disponible dans le kit
+    - Au clic sur cette action, une interface de sélection des éléments s’ouvre
+    - Les éléments proposés correspondent aux données disponibles dans son Cofolio
+    - Les éléments sont organisés par type (mon profil, mes formations, mes expériences, mes compétences, me connaître)
+    - Chaque élément dispose d’une action permettant de le valoriser dans le kit
+- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter un kit depuis la liste exhaustive des kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Au clic sur un kit, la page de détail du kit s’affiche
+    - Le kit affiche les éléments valorisés
+    - Les éléments sont organisés par type (tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître)
+    - Le kit permet d’ajouter un/des éléments
+    - Le kit permet de supprimer un/des éléments valorisés
+    - Le kit permet d’exporter le contenu
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste exhaustive de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La liste des kits est affichée sur la page "Mon kit prêt à l'emploi"
+    - Tous les kits disponibles pour l’apprenant sont affichés
+    - Chaque kit est identifiable par un libellé
+    - Chaque kit est sélectionnable
+    - Au clic sur un kit, l’apprenant accède à la page de détail du kit
+- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les expériences affichées correspondent aux expériences déclarées de l’apprenant
+    - Au clic sur une expérience non sélectionnée, celle-ci est ajoutée au kit
+    - L’état visuel de l’expérience change pour indiquer qu’elle est sélectionnée (case cochée)
+    - L’expérience apparaît dans la section correspondante du kit
 
 ## ❓ User Stories sans Epic
 
