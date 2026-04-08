@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 07/04/2026 à 03:49:42*
+*Généré automatiquement le 08/04/2026 à 03:52:15*
 
 ## 📈 Statistiques
 
@@ -66,6 +66,7 @@
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
+    - Par défaut, le champ "adresse mail d'usage" est renseigné par l'adresse mail établissement et reste modifiable par l'apprenant.
 - [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" sont affichés dans la section "Identité"
@@ -273,8 +274,8 @@
     - Au clic sur ce bouton, le drawer d’ajout d’une trace s’ouvre
     - L’apprenant peut choisir le type de trace "Lien"
     - L’apprenant peut saisir un nom libre pour la trace
-    - Le nom de la trace est limité à 70 caractères espaces inclus
-    - Si la limite est dépassée, le message suivant apparaît : "Veuillez limiter votre saisie à 70 caractères"
+    - Le nom de la trace est limité à 80 caractères espaces inclus
+    - Si la limite est dépassée, le message suivant apparaît : "Veuillez limiter votre saisie à 80 caractères"
     - L’apprenant peut renseigner l’URL du lien
     - L’URL doit être au format valide
     - Si le lien n’est pas valide, un message d’erreur est affiché.
@@ -348,6 +349,7 @@
     - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
     - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
     - lorsqu'une compétence est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - toutes les compétences déclarées déjà associées à la trace lors d'un précédent ajout s'affichent grisées dans la liste de recherche.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
 - [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -500,7 +502,7 @@
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique.
     - l'apprenant peut sélectionner autant d'activités qu'il le souhaite.
-    - toutes les activités déjà associées à la compétence déclarée ne s'affichent pas dans la modale d'association.
+    - toutes les activités déjà associées à la compétence déclarée lors d'un précédent ajout s'affichent grisées dans la liste de recherche.
     - lorsqu'une activité est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
     - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
@@ -763,6 +765,7 @@
     - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les compétences dont le libellé contient cette chaîne.
     - dans la liste de recherche, l'intitulé de la compétence s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
     - l'apprenant peut sélectionner autant de compétences qu'il le souhaite.
+    - toutes les compétences déjà associées à l'activité lors d'un précédent ajout s'affichent grisées dans la liste de recherche.
     - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association de compétences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
     - au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie “Mes compétences associées”." s'affiche.
 - [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -1520,7 +1523,7 @@
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
-    - Le nombre de caractères est limité à 2000, espaces inclus"
+    - Le nombre de caractères est limité à 4000, espaces inclus"
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
@@ -1754,7 +1757,7 @@
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Champ texte libre de 2000 caractères espaces compris
+    - Champ texte libre de 4000 caractères espaces compris
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
