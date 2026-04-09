@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 08/04/2026 à 03:52:44*
+*Généré automatiquement le 09/04/2026 à 03:48:41*
 
 ## 📈 Statistiques
 
@@ -29,7 +29,7 @@
 - [#122](https://github.com/avenirs-esr/AVENIRS-Project/issues/122): Modifier ma photo de profil - *Done* (CLOSED)
 - [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (CLOSED)
 - [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *À Refiner (à corriger)* (OPEN)
+- [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
 - [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1072](https://github.com/avenirs-esr/AVENIRS-Project/issues/1072): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
