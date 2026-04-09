@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 08/04/2026 à 03:53:08*
+*Généré automatiquement le 09/04/2026 à 03:49:06*
 
 ## 📈 Statistiques
 
@@ -21,7 +21,7 @@
   - **🔍️ Règles de gestion:**
     - Les éléments affichés correspondent à ceux définis dans l’US #69
     - Les règles de gestion, contraintes fonctionnelles, contraintes légales et contraintes de sécurité sont identiques à celles définies dans l’US de consultation du profil apprenant
-- [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *À Refiner (à corriger)* (OPEN)
+- [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - le drawer s’ouvre sur les sections sous forme d’accordéons et la section "Identité" permet l’accès aux champs d’identité
     - les champs "Nom" et "Prénom" sont affichés en lecture seule (champ désactivé ou non éditable)
@@ -1578,6 +1578,18 @@
 
 #### ⚡️ User Stories
 
+- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter le contenu éditable d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un bouton "Exporter mon kit" est disponible dans ces pages
+    - Au clic sur ce bouton, une modale de paramétrage de l’export s’affiche
+    - Deux options à sélectionner sont proposées : contenu argumentaire, contenu multimédia
+    - Une option est sélectionnée par défaut
+    - Un champ à remplir "Nom du kit" est affiché (limité à 80 caractères maximum)
+    - Le champ est obligatoire
+    - Si le champ est vide, l’export est impossible
+    - Seuls les éléments valorisés dans le kit sont inclus dans l’export
+    - Au clic sur "Exporter", l’export est généré avec les paramètres définis
+    - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès !"
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
