@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 09/04/2026 à 03:49:06*
+*Généré automatiquement le 10/04/2026 à 04:10:23*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 428
-- **linkedUserStories:** 336
-- **orphanUserStories:** 92
+- **totalUserStories:** 430
+- **linkedUserStories:** 339
+- **orphanUserStories:** 91
 
 ## 🚀 Epics et User Stories
 
@@ -28,6 +28,9 @@
     - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
     - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
     - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
+- [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Se déconnecter de cofolio - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - cette action entraine la fermeture de la session utilisateur sur le device utilisé.
 - [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une entrée "Conditions Générales d’Utilisation" est disponible dans le profil
@@ -472,7 +475,7 @@
     - si l’ensemble des activités composant l’AMS sont terminées et que période d'évaluation est ouverte, alors le message suivant apparaît : “Vous avez terminé les activités. L’évaluation finale de l’AMS est initiée.”
     - la date butoir d’évaluation est définie dans les paramétrages enseignant d’une AMS #49.
     - les critères d’évaluation de la compétence sont définis dans les paramétrages enseignant d’une compétence : cette information proviendra d'un autre SI (mais pourra également être renseignée à la main par un administrateur **US à créer ultérieurement**)
-- [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - si l'enseignant sélectionne une information comme étant "à compléter par l'étudiant" alors, du côté étudiant, la section correspondante sera vide et il pourra ajouter les niveaux de compétences qu'il pense être les bons.
 - [#958](https://github.com/avenirs-esr/AVENIRS-Project/issues/958): Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -869,7 +872,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 62 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 64 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1338,7 +1341,7 @@
   - **🔍️ Règles de gestion:**
     - les valeurs sont rangées dans l'ordre de modification (les plus récentes sont en premier)
     - L'utilisateur peut renseigner jusqu'à 15 valeur (à vérifier avec le métier)
-- [#563](https://github.com/avenirs-esr/AVENIRS-Project/issues/563): Renseigner Qui je suis : Mes souhaits géographiques - *À Refiner (à corriger)* (OPEN)
+- [#563](https://github.com/avenirs-esr/AVENIRS-Project/issues/563): Renseigner Qui je suis : Mes souhaits géographiques - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les souhaits géographiques sont rangés dans l'ordre de modification (les plus récentes sont en premier)
     - tous les champs sont optionnels et peuvent être rempli comme le souhaite l'utilisateur
@@ -1365,6 +1368,12 @@
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
     - Le nombre de caractères est limité à 4000, espaces inclus"
+- [#557](https://github.com/avenirs-esr/AVENIRS-Project/issues/557): Renseigner mes points forts - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les points forts sont rangés dans l'ordre de modification (les plus récents sont en premier)
+- [#558](https://github.com/avenirs-esr/AVENIRS-Project/issues/558): Renseigner mes axes d'amélioration - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les axes d'amélioration sont rangés dans l'ordre de modification (les plus récents sont en premier)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
@@ -1574,7 +1583,7 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
 
-**État:** OPEN | **User Stories:** 10 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 11 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1590,13 +1599,22 @@
     - Seuls les éléments valorisés dans le kit sont inclus dans l’export
     - Au clic sur "Exporter", l’export est généré avec les paramètres définis
     - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès !"
-- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
     - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
     - Au clic sur un élément déjà sélectionné, celui-ci est retiré du kit
     - L’état visuel de l’élément change pour indiquer qu’il n’est plus sélectionné (case décochée)
     - Les éléments désélectionnés n’apparaissent plus dans la section correspondante du kit
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans un kit  - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut, l’onglet "Mon contenu argumentaire" est affiché
+    - L’onglet "Mon contenu multimédia" est accessible et sélectionnable
+    - Au clic sur "Mon contenu multimédia", les traces s’affichent
+    - Les traces affichées correspondent aux traces disponibles dans le Cofolio
+    - Au clic sur une trace non sélectionnée, celle-ci est ajoutée au kit
+    - L’état visuel de la trace change pour indiquer qu’elle est sélectionnée (case cochée)
+    - La trace apparaît dans la section correspondante du kit
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter les consignes de la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un bloc de consignes est affiché sur la page "Mon kit prêt à l'emploi"
@@ -1610,7 +1628,7 @@
     - La page affiche un titre "Mon kit prêt à l'emploi"
     - La page affiche les consignes/description de l’espace
     - La page affiche les kits disponibles
-- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
     - Les éléments affichés correspondent aux données disponibles dans le Cofolio
