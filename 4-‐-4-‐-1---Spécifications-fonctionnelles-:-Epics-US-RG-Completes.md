@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 14/04/2026 à 04:10:28*
+*Généré automatiquement le 15/04/2026 à 04:09:14*
 
 ## 📈 Statistiques
 
@@ -44,7 +44,9 @@
 - [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Se déconnecter de cofolio - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - cette action entraine la fermeture de la session utilisateur sur le device utilisé.
+    - Au clic sur "me déconnecter" un message de confirmation s'affiche  "Vous êtes sur le point de vous déconnecter. Cette action entrainera votre redirection vers votre ENT"
+    - Au clic sur "Confirmer" la fermeture de la session utilisateur s'opère sur le device utilisé et il est redirigé sur l'ENT de son  établissement [Problème pour tester cette RG en Qualif]
+    - Au clic sur "Annuler" il garde sa session utilisateur ouverte sur le device utilisé.
 - [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une entrée "Conditions Générales d’Utilisation" est disponible dans le profil
@@ -75,7 +77,7 @@
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom, prénom ou adresse mail professionnelle doit passer par les services de gestion de l'établissement des données utilisateur (voir US #1188 )
-- [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
     - L’adresse mail doit respecter un format valide
@@ -795,12 +797,9 @@
 - [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
+    - Par défaut la thématique présente est la première de la liste des thématiques "Me connaître"
     - Les thématiques disponibles sont : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses
     - Une seule thématique peut être sélectionnée par activité
-    - Si aucune thématique n’est sélectionnée, l’enregistrement de l’activité est bloqué
-    - Au clic sur l’action d’enregistrement, la thématique est sauvegardée avec le reste des informations de l’activité
-    - La thématique sélectionnée est affichée sous forme de tag dans les listes d’activités et dans la page de présentation de l’activité
-    - La thématique conditionne l’affichage de l’activité dans les filtres et menus latéraux correspondants
 - [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - La section "Déroulé de l'activité" est affichée dans le formulaire de création ou de modification
@@ -854,18 +853,15 @@
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
     - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
-- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le champ "À réaliser" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un champ texte intitulé "À réaliser" est affiché dans le formulaire de création ou d’édition
-    - Le champ est éditable
-    - Le champ est un champ texte libre
+    - Une section intitulée "Contexte(s) de réalisation conseillé(s)" est affichée dans le formulaire de création.
+    - Par défaut, dans le sélecteur "Contenu de l'activité", la section accordéon est repliée.
+    - Lorsque la section est dépliée, le champ éditable est affiché dans sa globalité.
+    - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
     - La taille maximale du champ est de 200 caractères (espaces inclus)
     - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
-    - La mention "À réaliser ..." est affichée sur la card de l’activité
-    - Elle est également affichée dans la page de présentation de l’activité
-    - Si aucune mention n’est renseignée, aucun affichage n’est présenté côté apprenant
-    - Au clic sur l’action d’enregistrement de l’activité, la mention "À réaliser" est sauvegardée
-    - Après enregistrement, la mention est affichée dans l’activité conformément aux règles d’affichage
+    - Si l'utilisateur remplit le champ éditable depuis l'un des deux sélecteurs, le second champ est automatiquement renseigné avec le même contenu.
 - [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Contact référent" est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -880,26 +876,20 @@
   - **🔍️ Règles de gestion:**
     - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de création ou d’édition de l’activité
     - Cette zone permet de sélectionner un fichier depuis l’appareil de l’utilisateur
-    - Les formats autorisés sont : JPG, PNG
+    - Une image par défaut est déjà enregistrée
+    - Les formats autorisés sont : JPG, JPEG, PNG
     - La taille maximale autorisée par fichier est de 5 Mo
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du fichier n'est pas accepté"
     - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du fichier dépasse la limite autorisée"
-    - L’image est affichée dans les listes d’activités côté apprenant
-    - L’image est affichée dans la page de présentation de l’activité
-    - Si aucune image n’est renseignée, un visuel par défaut est affiché (image par défaut ou image grisée)
-    - Au clic sur l’action d’enregistrement de l’activité, l’image est sauvegardée
-    - Après enregistrement, l’image reste associée à l’activité lors des consultations ultérieures
 - [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un champ éditable est intitulé "Consigne" et est affiché dans le formulaire de création ou d’édition de l’activité
+    - La section en accordéon est intitulée "Consigne".
+    - Par défaut, la section est repliée.
+    - Lorsque la section est dépliée, le champ éditable est affiché dans sa globalité.
     - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
-    - Le champ est limité à 2000 caractères maximum (espaces inclus)  **(Trop grand ?)**
+    - Le champ est limité à 800 caractères maximum (espaces inclus)
     - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
-    - La consigne est affichée dans la section dédiée du détail de l’activité
-    - La mise en forme saisie par l’administrateur est conservée à l’affichage
-    - Au clic sur l’action d’enregistrement de l’activité, la consigne est sauvegardée
-    - Après enregistrement, la consigne reste associée à l’activité lors des consultations ultérieures
-- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section éditable intitulée "Période de réalisation" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Le champ est un champ texte multilignes
@@ -913,20 +903,17 @@
   - **🔍️ Règles de gestion:**
     - Un champ dédié au nombre de traces autorisées est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce champ est visible uniquement si le dépôt de traces est activé pour l’activité
-    - La valeur minimale autorisée est **10** **A CONFIRMER**
+    - La valeur minimale autorisée est de 1
+    - La valeur maximale autorisée est 10
     - L’apprenant ne peut pas déposer plus de traces que le nombre défini
     - Si la limite est atteinte, l’action permettant d’ajouter une trace n’est plus disponible ou est désactivée
-    - Un message informatif peut indiquer que le nombre maximum de traces autorisées est atteint
-    - Au clic sur l’action d’enregistrement de l’activité, le nombre de traces autorisées est sauvegardé
-    - Après enregistrement, la valeur définie est conservée lors des consultations ultérieures de l’activité
+    - Un message informatif indique que le nombre maximum de traces autorisées est atteint
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié au dépôt de traces est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable
     - Lorsque l’option est activée, l’apprenant peut déposer des traces depuis son activité
     - Lorsque l’option est désactivée, aucune action liée au dépôt de traces n’est visible côté apprenant
-    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage du dépôt de traces est sauvegardé
-    - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ "Date de début" est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -970,20 +957,20 @@
     - Les utilisateurs sélectionnés obtiennent les droits de modification de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les droits de modification sont sauvegardés
     - Les tiers autorisés peuvent accéder au formulaire d’édition de l’activité
-- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Depuis la bibliothèque des activités nationales, une action "Ajouter une activité nationale" est disponible
-    - Au clic sur cette action, le formulaire de création d’une activité nationale s’ouvre
-    - Les champs disponibles correspondent aux paramètres définis dans les US de gestion des activités (nationales)
-    - Les champs obligatoires doivent être renseignés avant l’enregistrement de l’activité
+    - Depuis la bibliothèque des activités, il clique sur "Ajouter une activité"
+    - Au clic sur cette action, le formulaire de création d’une activité  s’ouvre
+    - Un champ éditable intitulé "Titre de l'activité" est proposé
+    - Le champ est limité à 80 caractères maximum (espaces inclus)
+    - S'il n'y a pas de titre l'enregistrement est bloqué et seule l'annulation de la création est possible
+    - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué [A vérifier en refinement]
+    - par défaut le "groupe cible" est bloqué sur "Tous les utilisateurs de COFOLIO"
     - Au clic sur l’action d’enregistrement, l’activité nationale est créée
-    - L’activité apparaît dans la bibliothèque des activités nationales
+    - L’activité apparaît dans "Ma bibliothèque d'activités"
     - Si l’utilisateur quitte sans enregistrer, l’activité n’est pas créée
-- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Depuis la liste des activités nationales, une action permet d’accéder à la modification d’une activité
-    - Au clic sur l’action de modification, le formulaire d’édition de l’activité s’ouvre
-    - Les champs éditables correspondent aux éléments définis dans les différentes US de gestion des activités nationales
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
     - Au clic sur l’action d’enregistrement, les modifications sont sauvegardées
     - Après enregistrement, l’activité est mise à jour avec les nouvelles informations
