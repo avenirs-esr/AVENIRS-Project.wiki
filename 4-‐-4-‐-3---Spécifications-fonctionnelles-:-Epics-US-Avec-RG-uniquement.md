@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 15/04/2026 à 04:10:13*
+*Généré automatiquement le 16/04/2026 à 04:16:18*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 430
-- **linkedUserStories:** 339
-- **orphanUserStories:** 91
+- **totalUserStories:** 432
+- **linkedUserStories:** 340
+- **orphanUserStories:** 92
 
 ## 🚀 Epics et User Stories
 
@@ -28,11 +28,11 @@
     - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
     - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
     - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
-- [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Se déconnecter de cofolio - *À Refiner (à corriger)* (OPEN)
+- [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Préparer la déconnexion de cofolio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Au clic sur "me déconnecter" un message de confirmation s'affiche  "Vous êtes sur le point de vous déconnecter. Cette action entrainera votre redirection vers votre ENT"
-    - Au clic sur "Confirmer" la fermeture de la session utilisateur s'opère sur le device utilisé et il est redirigé sur l'ENT de son  établissement [Problème pour tester cette RG en Qualif]
-    - Au clic sur "Annuler" il garde sa session utilisateur ouverte sur le device utilisé.
+    - Au clic sur "me déconnecter" un message de confirmation s'affiche  "Vous êtes sur le point de vous déconnecter."
+    - Au clic sur "Confirmer" il est redirigé sur la page d'accueil de COFOLIO.
+    - Au clic sur "Annuler" il reste sur son COFOLIO.
 - [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une entrée "Conditions Générales d’Utilisation" est disponible dans le profil
@@ -200,13 +200,13 @@
     - Le téléchargement s’effectue sans rechargement complet de la page
     - Si le téléchargement échoue, un message d’erreur explicite est affiché indiquant :
     - Aucun impact n’est appliqué au document joint en cas d’échec du téléchargement
-- [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *À Refiner (à corriger)* (OPEN)
+- [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - l’action “Télécharger ma trace” n’est affichée (ou activée) que si la trace est enregistrée et comporte une pièce jointe fichier téléchargeable
-    - si la trace ne comporte pas de pièce jointe fichier, l’action “Télécharger ma trace” est absente ou indisponible, et aucun téléchargement n’est déclenché
+    - l’action “Télécharger ma trace” n’est possible que si la trace est enregistrée et comporte une pièce jointe fichier téléchargeable
+    - si la trace ne comporte pas de pièce jointe fichier, l’action “Télécharger ma trace” est absente.
     - le téléchargement porte sur la version courante de la pièce jointe visible sur l’écran de détail
     - le fichier téléchargé conserve le nom d’origine de la pièce jointe
-    - le téléchargement ne génère aucune modification de la trace, pas de nouvelle version, pas de mise à jour des informations de date/heure (pas de modification de "Ajoutée le....")
+    - le téléchargement n'affecte aucune donnée liée à la trace.
     - le message d’erreur affiché est “Erreur Votre requête a échoué. Veuillez réessayez ultérieurement.”
     - l’échec de téléchargement n’entraîne aucune modification de la trace et n’empêche pas l’accès au détail de la trace
 - [#1017](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017): Accéder à un document joint transformé en trace depuis une trace - *À Refiner (à corriger)* (OPEN)
@@ -659,10 +659,10 @@
     - Au clic sur l'action d'enregistrement de l'activité, le titre est sauvegardé avec le reste des informations de l'activité
     - Après enregistrement, le titre saisi est affiché dans l'activité
     - Le titre est utilisé comme libellé principal de l'activité dans les listes et dans la page de présentation de l'activité
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *À Refiner (à corriger)* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
-    - Par défaut la thématique présente est la première de la liste des thématiques "Me connaître"
+    - Par défaut la thématique présente est "Transverse"
     - Les thématiques disponibles sont : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses
     - Une seule thématique peut être sélectionnée par activité
 - [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
@@ -746,13 +746,14 @@
     - La taille maximale autorisée par fichier est de 5 Mo
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du fichier n'est pas accepté"
     - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du fichier dépasse la limite autorisée"
-- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - La section en accordéon est intitulée "Consigne".
+    - Le champ "consigne" correspond à la "description" de l'activité côté apprenant.
     - Par défaut, la section est repliée.
     - Lorsque la section est dépliée, le champ éditable est affiché dans sa globalité.
     - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
-    - Le champ est limité à 800 caractères maximum (espaces inclus)
+    - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -822,16 +823,17 @@
     - Les utilisateurs sélectionnés obtiennent les droits de modification de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les droits de modification sont sauvegardés
     - Les tiers autorisés peuvent accéder au formulaire d’édition de l’activité
-- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Backlog (à relire)* (OPEN)
+- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités, il clique sur "Ajouter une activité"
-    - Au clic sur cette action, le formulaire de création d’une activité  s’ouvre
+    - Au clic sur cette action, le formulaire de création d’une activité s’ouvre
     - Un champ éditable intitulé "Titre de l'activité" est proposé
     - Le champ est limité à 80 caractères maximum (espaces inclus)
     - S'il n'y a pas de titre l'enregistrement est bloqué et seule l'annulation de la création est possible
-    - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué [A vérifier en refinement]
+    - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué
     - par défaut le "groupe cible" est bloqué sur "Tous les utilisateurs de COFOLIO"
     - Au clic sur l’action d’enregistrement, l’activité nationale est créée
+    - En back office l'identifiant du staff qui a créé l'activité est enregistré
     - L’activité apparaît dans "Ma bibliothèque d'activités"
     - Si l’utilisateur quitte sans enregistrer, l’activité n’est pas créée
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
@@ -847,7 +849,7 @@
     - Les informations affichées correspondent aux paramètres configurés lors de la création ou de la modification de l’activité
     - Les informations peuvent inclure :
     - Depuis la page de détail, l’administrateur peut accéder à l’action de modification de l’activité
-- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités nationales ou depuis la page de détail d’une activité, une action "Supprimer l’activité" est disponible
     - Au clic sur "Supprimer l’activité", une fenêtre de confirmation s’affiche
@@ -1364,7 +1366,7 @@
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1443,12 +1445,12 @@
     - un contrôle sur le fait que l'élément renseigné est bien de type "lien" est effectué.
     - si ce n'est pas un lien, le message d'erreur "Lien non valide"
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que l’expérience est en cours d’édition.
-- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Mon expérience déclarée"
     - Une catégorie est affichée si au moins un élément a été associé
     - Par défaut, les catégories sont repliées
-    - Les catégories s'affiche dans un ordre prédéfini : les compétences et les traces.
+    - Les catégories s'affichent dans un ordre prédéfini : les compétences et les traces.
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
