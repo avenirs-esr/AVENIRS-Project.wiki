@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 15/04/2026 à 04:09:41*
+*Généré automatiquement le 16/04/2026 à 04:15:52*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 430
-- **linkedUserStories:** 339
-- **orphanUserStories:** 91
+- **totalUserStories:** 432
+- **linkedUserStories:** 340
+- **orphanUserStories:** 92
 
 ## 🚀 Epics et User Stories
 
@@ -33,7 +33,7 @@
 - [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1072](https://github.com/avenirs-esr/AVENIRS-Project/issues/1072): Accepter les CGU - *Annulée* (OPEN)
 - [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Se déconnecter de cofolio - *À Refiner (à corriger)* (OPEN)
+- [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Préparer la déconnexion de cofolio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -80,7 +80,7 @@
 - [#612](https://github.com/avenirs-esr/AVENIRS-Project/issues/612): [US]: Implémenter les règles de gestion modification de trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#749](https://github.com/avenirs-esr/AVENIRS-Project/issues/749): Télécharger un document joint - *À Refiner (à corriger)* (OPEN)
-- [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *À Refiner (à corriger)* (OPEN)
+- [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1017](https://github.com/avenirs-esr/AVENIRS-Project/issues/1017): Accéder à un document joint transformé en trace depuis une trace - *À Refiner (à corriger)* (OPEN)
 - [#1019](https://github.com/avenirs-esr/AVENIRS-Project/issues/1019): Transformer un document joint en trace - *À Refiner (à corriger)* (OPEN)
 - [#1075](https://github.com/avenirs-esr/AVENIRS-Project/issues/1075): Supprimer un document joint - *À Refiner (à corriger)* (OPEN)
@@ -247,7 +247,7 @@
 - [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *À Refiner (à corriger)* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (OPEN)
@@ -255,7 +255,7 @@
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
 - [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
@@ -264,10 +264,10 @@
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
-- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Backlog (à relire)* (OPEN)
+- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
 - [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
@@ -351,7 +351,7 @@
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -367,6 +367,7 @@
 - [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
 - [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1423](https://github.com/avenirs-esr/AVENIRS-Project/issues/1423): Accessibilité - *N/A* (OPEN)
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): Gestion des formations
 
@@ -402,7 +403,7 @@
 - [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer un élément à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
 - [#814](https://github.com/avenirs-esr/AVENIRS-Project/issues/814): Modifier mon expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
@@ -560,6 +561,7 @@
 - [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1330](https://github.com/avenirs-esr/AVENIRS-Project/issues/1330): Être notifié en cas d'inactivité - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1331](https://github.com/avenirs-esr/AVENIRS-Project/issues/1331): Recherche globale/transverse (contenu COFOLIO (titres/écrit réflexif) - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
