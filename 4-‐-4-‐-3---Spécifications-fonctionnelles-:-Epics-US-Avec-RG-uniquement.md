@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 16/04/2026 à 04:16:18*
+*Généré automatiquement le 17/04/2026 à 04:13:46*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 432
-- **linkedUserStories:** 340
-- **orphanUserStories:** 92
+- **totalUserStories:** 434
+- **linkedUserStories:** 339
+- **orphanUserStories:** 95
 
 ## 🚀 Epics et User Stories
 
@@ -445,7 +445,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 89 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 88 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -683,18 +683,6 @@
     - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
     - Les éléments sont affichés côté apprenant dans l’ordre défini
     - Les sous-activités générées sont visibles dans le détail de l’activité
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Un champ éditable intitulé "Extrait de l'activité" est affiché dans le formulaire de création ou d’édition d’une activité nationale
-    - Le champ accepte un texte libre
-    - Le champ est limité à 400 caractères maximum (espaces inclus)
-    - Un compteur de caractères restants est affiché
-    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
-    - Dans les listes d’activités, l’extrait est affiché sur 3 lignes maximum
-    - Si le texte dépasse l’espace disponible, il est tronqué et se termine par des points de suspension
-    - Sur la page de présentation de l’activité, l’extrait est affiché dans son intégralité dans la limite des 400 caractères
-    - Au clic sur l’action d’enregistrement de l’activité, l’extrait est sauvegardé
-    - Après enregistrement, l’extrait saisi est affiché dans les vues concernées
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
@@ -846,9 +834,10 @@
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités nationales, l’administrateur peut sélectionner une activité
     - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
+    - Par défaut, l'entrée dans l'activité s'effectue sur le "contenu de l'activité"
     - Les informations affichées correspondent aux paramètres configurés lors de la création ou de la modification de l’activité
     - Les informations peuvent inclure :
-    - Depuis la page de détail, l’administrateur peut accéder à l’action de modification de l’activité
+    - Si une des ces informations n'est pas donnée, elle ne sera pas affichée dans le détail de l'activité.
 - [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités nationales ou depuis la page de détail d’une activité, une action "Supprimer l’activité" est disponible
@@ -883,6 +872,7 @@
 - [#84](https://github.com/avenirs-esr/AVENIRS-Project/issues/84): Consulter la liste exhaustive de mes compétences complémentaires - *Done* (OPEN)
   - **🔍️ Règles de gestion:**
     - par défaut l'utilisateur arrive sur la liste des compétences visées par ses formations actuelles et passées
+    - les compétences complémentaires sont rangées dans un ordre alphabétique en fonction de l'intitulé.
 - [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Ces 3 catégories sont fixes et obligatoires, l'apprenant ne peut pas les supprimer
@@ -1740,6 +1730,20 @@
     - Les rubriques correspondant aux informations principales de la fiche ne sont pas supprimables. Elles incluent :
     - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
+    - Un texte par défaut "Rédiger ici un texte court qui permet d’avoir un aperçu de l’activé et donne envie de s’inscrire" s'affiche dans la zone éditable et est à supprimer par le staff.
+    - Le champ accepte un texte libre
+    - Le champ est limité à 400 caractères maximum (espaces inclus)
+    - Un compteur de caractères restants est affiché
+    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+- [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut, le sélecteur affiche le contenu de l'activité.
+- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive des activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut, le sélecteur affiche "Ma bibliothèque d'activités"
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
