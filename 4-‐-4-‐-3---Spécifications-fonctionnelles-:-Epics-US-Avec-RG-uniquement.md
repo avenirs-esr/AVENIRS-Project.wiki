@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 17/04/2026 à 08:34:47*
+*Généré automatiquement le 18/04/2026 à 03:49:48*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 434
+- **totalUserStories:** 436
 - **linkedUserStories:** 339
-- **orphanUserStories:** 95
+- **orphanUserStories:** 97
 
 ## 🚀 Epics et User Stories
 
@@ -1738,12 +1738,29 @@
     - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Un compteur de caractères restants est affiché
     - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
-- [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Par défaut, le sélecteur affiche le contenu de l'activité.
-- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive des activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
+    - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
+    - Le changement de sous-section met à jour l’état actif du menu latéral.
+    - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
+    - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
+    - Le menu latéral est, par défaut, affiché ouvert.
+    - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
+- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive de ma bibliothèque d'activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Par défaut, le sélecteur affiche "Ma bibliothèque d'activités"
+    - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création.
+    - La date de modification s'affiche comme suit : jj/mm/aaaa
+    - Une modification qui a lieu le jour même s'affichera en nombre d'heures : il y a (n) heures
+    - Les statuts possibles sont : publiée [est-ce qu'on affiche les statuts à ce stade ?]
+- [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de création de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut, il entre dans l'onglet "Contenu"
+    - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
+    - Le changement de sous-section met à jour l’état actif du menu latéral.
+    - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
+    - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
+    - Le menu latéral est, par défaut, affiché ouvert.
+    - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
