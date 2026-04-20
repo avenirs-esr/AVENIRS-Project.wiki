@@ -725,7 +725,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | ["Widget" Consulter mes prochains évènements](https://github.com/avenirs-esr/AVENIRS-Project/issues/73) | — | 📝 |  |
-| Apprenant | [[EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien"](https://github.com/avenirs-esr/AVENIRS-Project/issues/866) | Sprint 11 | ⏳ |  |
+| Apprenant | [[EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien"](https://github.com/avenirs-esr/AVENIRS-Project/issues/866) | Sprint 11 | 🏁 |  |
 | Apprenant | [Ajouter un widget](https://github.com/avenirs-esr/AVENIRS-Project/issues/87) | — | 📝 |  |
 | Apprenant | [Consulter le header de mon COFOLIO d'apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/68) | Sprint 1 | 🏁 |  |
 | Apprenant | [Consulter ma messagerie contextualisée](https://github.com/avenirs-esr/AVENIRS-Project/issues/86) | — | 📝 |  |
