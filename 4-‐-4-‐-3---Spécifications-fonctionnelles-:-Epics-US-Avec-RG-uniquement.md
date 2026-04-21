@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 20/04/2026 à 04:21:30*
+*Généré automatiquement le 21/04/2026 à 04:13:50*
 
 ## 📈 Statistiques
 
@@ -840,7 +840,7 @@
     - Si une des ces informations n'est pas donnée, elle ne sera pas affichée dans le détail de l'activité.
 - [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Depuis la bibliothèque des activités nationales ou depuis la page de détail d’une activité, une action "Supprimer l’activité" est disponible
+    - Le bouton "Supprimer" est disponible uniquement sur les activités nationales non publiées
     - Au clic sur "Supprimer l’activité", une fenêtre de confirmation s’affiche
     - Le message affiché est : "Êtes-vous certain de vouloir supprimer cette activité nationale ?"
     - Au clic sur "Annuler", aucune action n’est effectuée
@@ -1749,6 +1749,10 @@
 - [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive de ma bibliothèque d'activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création.
+    - le staff peut consulter jusqu'à 12 activités par page
+    - Au-delà de 12 activités, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune 12 activités.
+    - L'intitulé fait maximum 80 caractères espaces inclus sur 2 lignes
+    - si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
     - La date de modification s'affiche comme suit : jj/mm/aaaa
     - Une modification qui a lieu le jour même s'affichera en nombre d'heures : il y a (n) heures
     - Les statuts possibles sont : publiée [est-ce qu'on affiche les statuts à ce stade ?]
@@ -1761,6 +1765,16 @@
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
+- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités disponibles dans la bibliothèque des activités - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut, il entre dans l'onglet "Ma bibliothèque d'activités"
+    - elles sont rangées par ordre antéchronologique en fonction de la date de dernière publication (publication faite par l'établissement)
+    - le staff peut consulter jusqu'à 12 activités par page
+    - Au-delà de 12 activités, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune 12 activités.
+    - L'intitulé fait maximum 80 caractères espaces inclus sur 2 lignes
+    - si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
+    - La date de modification s'affiche comme suit : jj/mm/aaaa
+    - Une modification qui a lieu le jour même s'affichera en nombre d'heures : il y a (n) heures
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
