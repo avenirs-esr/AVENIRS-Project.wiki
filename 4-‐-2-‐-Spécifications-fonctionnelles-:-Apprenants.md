@@ -392,7 +392,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178) | Sprint 10 | 🏁 |  |
 | Apprenant | [Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083) | Sprint 10 | 🏁 |  |
 | Apprenant | [Télécharger un document joint](https://github.com/avenirs-esr/AVENIRS-Project/issues/749) | — | 📝 |  |
-| Apprenant | [Télécharger une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/865) | Sprint 11 | 📝 |  |
+| Apprenant | [Télécharger une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/865) | Sprint 11 | ⏳ |  |
 | Apprenant | [Trier mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/150) | — | 📝 |  |
 | Apprenant | [Trier mes traces non associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/300) | — | 📝 |  |
 | Apprenant | [Widget "Consulter mes dernières traces"](https://github.com/avenirs-esr/AVENIRS-Project/issues/125) | Sprint 1 | 🏁 |  |
