@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 21/04/2026 à 04:13:50*
+*Généré automatiquement le 22/04/2026 à 04:09:50*
 
 ## 📈 Statistiques
 
@@ -367,7 +367,7 @@
     - Les actions sont affichées par ordre antéchronologique (les plus récentes en premier)
     - Le détail d’une action affiche les métadonnées associées à l’action enregistrée
     - Les informations affichées correspondent aux données enregistrées dans les "journaux techniques" de la plateforme
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
     - Chaque action est enregistrée automatiquement par le système
@@ -700,12 +700,12 @@
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la demande de feedback est affiché dans le formulaire de création ou d’édition de l’activité
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable
-    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant
+    - Un paramètre dédié à la demande de feedback est présentant l'explication ci après "Vous pouvez autoriser la demande de feedback et conditionner le nombre d'itérations possibles"
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut l'option est activée.
+    - Un compteur du nombre d'itération allant de 1 à 10 est disponible.  ("la première itération" représentant la toute première demande envoyée) [NB : AMOA/UX-UI voir s'il ne faudrait pas indiquer le nombre d'itération et le décompte côté apprenant + prévoir de bloquer l'envoi avec un message quand on est arrivé au bout du compte autorisé])
+    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
-    - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Contexte(s) de réalisation conseillé(s)" est affichée dans le formulaire de création.
@@ -780,12 +780,12 @@
     - Après enregistrement, les dates saisies sont visibles lors des consultations ultérieures de l’activité
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la prise de recul est affiché dans le formulaire de création ou d’édition de l’activité
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable
+    - la section "Modalités" est dépliable, par défaut elle est dépliée
+    - Un paramètre dédié à la prise de recul est affiché dans le formulaire de l’activité
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé
     - Lorsque l’option est activée, la section "Ma prise de recul" est accessible côté apprenant
-    - Lorsque l’option est désactivée, aucune section liée à la prise de recul n’est visible côté apprenant
+    - Lorsque l’option est désactivée, la section liée à la prise de recul n’est pas visible côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
-    - Après enregistrement, l’état activé ou désactivé est conservé lors des consultations ultérieures de l’activité
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -824,7 +824,7 @@
     - En back office l'identifiant du staff qui a créé l'activité est enregistré
     - L’activité apparaît dans "Ma bibliothèque d'activités"
     - Si l’utilisateur quitte sans enregistrer, l’activité n’est pas créée
-- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
+- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
     - Au clic sur l’action d’enregistrement, les modifications sont sauvegardées
