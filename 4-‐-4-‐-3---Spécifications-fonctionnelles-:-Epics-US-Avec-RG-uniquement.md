@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 22/04/2026 à 04:09:50*
+*Généré automatiquement le 23/04/2026 à 04:14:52*
 
 ## 📈 Statistiques
 
@@ -708,12 +708,12 @@
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Une section intitulée "Contexte(s) de réalisation conseillé(s)" est affichée dans le formulaire de création.
-    - Par défaut, dans le sélecteur "Contenu de l'activité", la section accordéon est repliée.
+    - Une section intitulée "Contexte(s) de réalisation conseillé(s)" est affichée dans le formulaire de création dans les deux onglets.
+    - Par défaut, dans l'onglet "Contenu", la section accordéon est repliée.
     - Lorsque la section est dépliée, le champ éditable est affiché dans sa globalité.
     - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
     - La taille maximale du champ est de 200 caractères (espaces inclus)
-    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - Si la limite est dépassée, un message d’erreur est affiché, "Veuillez limiter votre saisie à 200 caractères" et l’enregistrement est bloqué
     - Si l'utilisateur remplit le champ éditable depuis l'un des deux sélecteurs, le second champ est automatiquement renseigné avec le même contenu.
 - [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -727,7 +727,7 @@
     - Après enregistrement, l’information est conservée lors des consultations ultérieures de l’activité
 - [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de création ou d’édition de l’activité
+    - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de création de l’activité
     - Cette zone permet de sélectionner un fichier depuis l’appareil de l’utilisateur
     - Une image par défaut est déjà enregistrée
     - Les formats autorisés sont : JPG, JPEG, PNG
@@ -762,12 +762,14 @@
     - L’apprenant ne peut pas déposer plus de traces que le nombre défini
     - Si la limite est atteinte, l’action permettant d’ajouter une trace n’est plus disponible ou est désactivée
     - Un message informatif indique que le nombre maximum de traces autorisées est atteint
-- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation de dépôt de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un paramètre dédié au dépôt de traces est affiché dans le formulaire de création ou d’édition de l’activité
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable
-    - Lorsque l’option est activée, l’apprenant peut déposer des traces depuis son activité
-    - Lorsque l’option est désactivée, aucune action liée au dépôt de traces n’est visible côté apprenant
+    - Un paramètre dédié à l'association de traces est affiché dans le formulaire de création de l’activité
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé.
+    - Lorsque l’option est activée, l’apprenant peut associer des traces depuis son activité
+    - L'utilisateur peut alors choisir le nombre d'associations de traces maximum entre 1 et 10 #1159
+    - La mention "L’apprenant peut associer jusqu’à 10 traces maximum dans l’activité" s'affiche
+    - Lorsque l’option est désactivée, aucune action liée à l'association de traces n’est visible côté apprenant dans ses éléments associés #975
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ "Date de début" est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -1745,7 +1747,7 @@
     - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
-    - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
+    - Le menu latéral peut être replié et l'utilisateur ne verra plus que les icônes du menu latéral.
 - [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive de ma bibliothèque d'activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création.
