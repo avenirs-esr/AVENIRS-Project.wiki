@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 23/04/2026 à 04:14:52*
+*Généré automatiquement le 24/04/2026 à 04:19:15*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
 - **totalUserStories:** 436
-- **linkedUserStories:** 339
-- **orphanUserStories:** 97
+- **linkedUserStories:** 340
+- **orphanUserStories:** 96
 
 ## 🚀 Epics et User Stories
 
@@ -100,7 +100,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 48 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 49 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
