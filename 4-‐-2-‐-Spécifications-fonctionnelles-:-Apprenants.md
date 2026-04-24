@@ -381,6 +381,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Consulter le détail de la trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/40) | Sprint 5 | 🏁 |  |
 | Apprenant | [Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/595) | — | 📝 |  |
 | Apprenant | [Consulter le tag "projet de vie" dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/231) | — | 📝 |  |
+| Apprenant | [Consulter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429) | Sprint 11 | ⏳ |  |
 | Apprenant | [Déclarer l'authenticité de ma trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/405) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer l'usage de l'IA](https://github.com/avenirs-esr/AVENIRS-Project/issues/407) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | 🏁 |  |
@@ -392,7 +393,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178) | Sprint 10 | 🏁 |  |
 | Apprenant | [Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083) | Sprint 10 | 🏁 |  |
 | Apprenant | [Télécharger un document joint](https://github.com/avenirs-esr/AVENIRS-Project/issues/749) | — | 📝 |  |
-| Apprenant | [Télécharger une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/865) | Sprint 11 | ⏳ |  |
+| Apprenant | [Télécharger une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/865) | Sprint 11 | 🏁 |  |
 | Apprenant | [Trier mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/150) | — | 📝 |  |
 | Apprenant | [Trier mes traces non associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/300) | — | 📝 |  |
 | Apprenant | [Widget "Consulter mes dernières traces"](https://github.com/avenirs-esr/AVENIRS-Project/issues/125) | Sprint 1 | 🏁 |  |
