@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 23/04/2026 à 04:14:21*
+*Généré automatiquement le 24/04/2026 à 04:18:49*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
 - **totalUserStories:** 436
-- **linkedUserStories:** 339
-- **orphanUserStories:** 97
+- **linkedUserStories:** 340
+- **orphanUserStories:** 96
 
 ## 🚀 Epics et User Stories
 
@@ -44,7 +44,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 48 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 49 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -96,6 +96,7 @@
 - [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
 - [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
 
@@ -561,7 +562,6 @@
 - [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1330](https://github.com/avenirs-esr/AVENIRS-Project/issues/1330): Être notifié en cas d'inactivité - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1331](https://github.com/avenirs-esr/AVENIRS-Project/issues/1331): Recherche globale/transverse (contenu COFOLIO (titres/écrit réflexif) - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive de ma bibliothèque d'activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de création de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
