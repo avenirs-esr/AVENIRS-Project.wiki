@@ -362,7 +362,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [[EVOL#212] Consulter les éléments associés dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155) | Sprint 10 | 🏁 |  |
-| Apprenant | [Ajouter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080) | Sprint 11 | ⏳ |  |
+| Apprenant | [Ajouter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080) | Sprint 11 | 🏁 |  |
 | Apprenant | [Ajouter une trace depuis la page activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/196) | — | 📝 |  |
 | Apprenant | [Ajouter une trace depuis une page niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/195) | — | 📝 |  |
 | Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | 🏁 |  |
@@ -381,7 +381,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Consulter le détail de la trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/40) | Sprint 5 | 🏁 |  |
 | Apprenant | [Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/595) | — | 📝 |  |
 | Apprenant | [Consulter le tag "projet de vie" dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/231) | — | 📝 |  |
-| Apprenant | [Consulter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429) | Sprint 11 | ⏳ |  |
+| Apprenant | [Consulter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429) | Sprint 11 | 🏁 |  |
 | Apprenant | [Déclarer l'authenticité de ma trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/405) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer l'usage de l'IA](https://github.com/avenirs-esr/AVENIRS-Project/issues/407) | Sprint 3 | 🏁 |  |
 | Apprenant | [Déclarer une production de groupe](https://github.com/avenirs-esr/AVENIRS-Project/issues/406) | Sprint 3 | 🏁 |  |
