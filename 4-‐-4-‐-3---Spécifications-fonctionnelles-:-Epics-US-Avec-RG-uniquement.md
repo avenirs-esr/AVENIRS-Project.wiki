@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 28/04/2026 à 04:35:55*
+*Généré automatiquement le 29/04/2026 à 04:31:54*
 
 ## 📈 Statistiques
 
@@ -700,11 +700,10 @@
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la demande de feedback est présentant l'explication ci après "Vous pouvez autoriser la demande de feedback et conditionner le nombre d'itérations possibles"
+    - Un paramètre dédié à la demande de feedback présentant l'explication ci après "Vous pouvez autoriser la demande de feedback et conditionner le nombre d'itérations possibles"
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut l'option est activée.
-    - Un compteur du nombre d'itération allant de 1 à 10 est disponible.  ("la première itération" représentant la toute première demande envoyée) [NB : AMOA/UX-UI voir s'il ne faudrait pas indiquer le nombre d'itération et le décompte côté apprenant + prévoir de bloquer l'envoi avec un message quand on est arrivé au bout du compte autorisé])
     - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
-    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant
+    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -767,8 +766,6 @@
     - Un paramètre dédié à l'association de traces est affiché dans le formulaire de création de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé.
     - Lorsque l’option est activée, l’apprenant peut associer des traces depuis son activité
-    - L'utilisateur peut alors choisir le nombre d'associations de traces maximum entre 1 et 10 #1159
-    - La mention "L’apprenant peut associer jusqu’à 10 traces maximum dans l’activité" s'affiche
     - Lorsque l’option est désactivée, aucune action liée à l'association de traces n’est visible côté apprenant dans ses éléments associés #975
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -821,7 +818,6 @@
     - Le champ est limité à 80 caractères maximum (espaces inclus)
     - S'il n'y a pas de titre l'enregistrement est bloqué et seule l'annulation de la création est possible
     - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué
-    - par défaut le "groupe cible" est bloqué sur "Tous les utilisateurs de COFOLIO"
     - Au clic sur l’action d’enregistrement, l’activité nationale est créée
     - En back office l'identifiant du staff qui a créé l'activité est enregistré
     - L’activité apparaît dans "Ma bibliothèque d'activités"
@@ -834,7 +830,7 @@
     - Si l’administrateur quitte sans enregistrer, les modifications ne sont pas prises en compte
 - [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Depuis la bibliothèque des activités nationales, l’administrateur peut sélectionner une activité
+    - Depuis la bibliothèque des activités nationales, le staff peut sélectionner une activité
     - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
     - Par défaut, l'entrée dans l'activité s'effectue sur le "contenu de l'activité"
     - Les informations affichées correspondent aux paramètres configurés lors de la création ou de la modification de l’activité
@@ -1739,7 +1735,7 @@
     - Le champ accepte un texte libre
     - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Un compteur de caractères restants est affiché
-    - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
+    - Si la limite est dépassée, un message d’erreur est affiché  "Veuillez limiter votre saisie à 400 caractères" et l’enregistrement est bloqué
 - [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
