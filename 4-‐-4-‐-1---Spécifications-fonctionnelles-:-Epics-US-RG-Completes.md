@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 29/04/2026 à 04:31:04*
+*Généré automatiquement le 30/04/2026 à 04:33:23*
 
 ## 📈 Statistiques
 
@@ -918,8 +918,8 @@
     - la section "Modalités" est dépliable, par défaut elle est dépliée
     - Un paramètre dédié à la prise de recul est affiché dans le formulaire de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé
-    - Lorsque l’option est activée, la section "Ma prise de recul" est accessible côté apprenant
     - Lorsque l’option est désactivée, la section liée à la prise de recul n’est pas visible côté apprenant
+    - Lorsque la prise de recul est désactivée le paramètre d'association de trace l'est également automatiquement
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -2013,7 +2013,7 @@
     - Le champ accepte un texte libre
     - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Un compteur de caractères restants est affiché
-    - Si la limite est dépassée, un message d’erreur est affiché  "Veuillez limiter votre saisie à 400 caractères" et l’enregistrement est bloqué
+    - Si la limite est dépassée, un message d’erreur s'affiche  "Veuillez limiter votre saisie à 400 caractères" et l’enregistrement est bloqué
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -2036,35 +2036,39 @@
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que les icônes du menu latéral.
-- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive de ma bibliothèque d'activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création.
-    - le staff peut consulter jusqu'à 12 activités par page
-    - Au-delà de 12 activités, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune 12 activités.
+    - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création et/ou modification
+    - Il dispose de trois choix possibles : 4, 8 ou 12
+    - Par défaut, "12" cards activité sont affichées
+    - Au-delà de du nombre d'activités choisi, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune (n) activités.
     - L'intitulé fait maximum 80 caractères espaces inclus sur 2 lignes
-    - si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
-    - La date de modification s'affiche comme suit : jj/mm/aaaa
-    - Une modification qui a lieu le jour même s'affichera en nombre d'heures : il y a (n) heures
-    - Les statuts possibles sont : publiée [est-ce qu'on affiche les statuts à ce stade ?]
+    - Si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
+    - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
+    - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
+    - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
 - [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de création de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Par défaut, il entre dans l'onglet "Contenu"
+    - Par défaut, il entre dans l'onglet "Renseigner le contenu"
     - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
     - Le changement de sous-section met à jour l’état actif du menu latéral.
     - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
-- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités disponibles dans la bibliothèque des activités - *À Refiner (à corriger)* (OPEN)
+- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Par défaut, il entre dans l'onglet "Ma bibliothèque d'activités"
+    - Par défaut, il entre dans l'onglet "Mon espace de travail"
     - elles sont rangées par ordre antéchronologique en fonction de la date de dernière publication (publication faite par l'établissement)
-    - le staff peut consulter jusqu'à 12 activités par page
-    - Au-delà de 12 activités, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune 12 activités.
+    - Il dispose de trois choix possibles : 4, 8 ou 12
+    - Par défaut, "12" cards activité sont affichées
+    - Au-delà de du nombre d'activités choisi, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune (n) activités.
     - L'intitulé fait maximum 80 caractères espaces inclus sur 2 lignes
     - si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
-    - La date de modification s'affiche comme suit : jj/mm/aaaa
-    - Une modification qui a lieu le jour même s'affichera en nombre d'heures : il y a (n) heures
+    - L'information de mise à jour d'une activité tout juste publiée s'affiche comme suit : Publiée le jj/mm/aaaa
+    - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
+    - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
+    - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
