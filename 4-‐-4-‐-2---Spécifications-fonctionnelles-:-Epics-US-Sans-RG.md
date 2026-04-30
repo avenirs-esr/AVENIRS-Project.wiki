@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 29/04/2026 à 04:31:29*
+*Généré automatiquement le 30/04/2026 à 04:33:49*
 
 ## 📈 Statistiques
 
@@ -563,9 +563,9 @@
 - [#1330](https://github.com/avenirs-esr/AVENIRS-Project/issues/1330): Être notifié en cas d'inactivité - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1331](https://github.com/avenirs-esr/AVENIRS-Project/issues/1331): Recherche globale/transverse (contenu COFOLIO (titres/écrit réflexif) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter la liste exhaustive de ma bibliothèque d'activités dans la bibliothèque des activités - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de création de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités disponibles dans la bibliothèque des activités - *À Refiner (à corriger)* (OPEN)
+- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *À Refiner (à corriger)* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
