@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 30/04/2026 à 04:34:17*
+*Généré automatiquement le 01/05/2026 à 04:52:19*
 
 ## 📈 Statistiques
 
@@ -486,7 +486,7 @@
     - l'accès rapide "voir toutes les activités" emmène l'utilisateur sur le filtre "Toutes les activités"
     - cette section est filtrée par thème. Les thèmes sont dans l'ordre : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses et "Toutes les activités"
     - les filtres sont exclusifs. (on ne peut en sélectionner qu'un seul à la fois)
-- [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Mes activités" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - une activité est considérée "nouveauté" durant une période de 3 mois à compter de sa date de publication sur COFOLIO
     - si aucune activité n'est présente dans la section, celle-ci n'est pas affichée
@@ -700,10 +700,10 @@
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la demande de feedback présentant l'explication ci après "Vous pouvez autoriser la demande de feedback et conditionner le nombre d'itérations possibles"
+    - Un paramètre dédié à la demande de feedback présentant l'explication ci après "Lorsque le paramètre est désactivé, les apprenants ne peuvent pas demander de feedback sur leur activité en passant par COFOLIO"
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut l'option est activée.
     - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
-    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.
+    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -777,12 +777,12 @@
     - Si une date de fin est renseignée, elle ne peut pas être antérieure à la date de début
     - Au clic sur l’action d’enregistrement de l’activité, les dates de début et de fin sont sauvegardées
     - Après enregistrement, les dates saisies sont visibles lors des consultations ultérieures de l’activité
-- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - la section "Modalités" est dépliable, par défaut elle est dépliée
-    - Un paramètre dédié à la prise de recul est affiché dans le formulaire de l’activité
+    - Un paramètre dédié à la prise de recul est affiché dans le formulaire de l’activité avec un message précisant le fonctionnement du paramètre :
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé
-    - Lorsque l’option est désactivée, la section liée à la prise de recul n’est pas visible côté apprenant
+    - Lorsque l’option est désactivée, la section liée à la prise de recul et les éléments associés ne sont pas visibles côté apprenant
     - Lorsque la prise de recul est désactivée le paramètre d'association de trace l'est également automatiquement
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
@@ -1728,7 +1728,7 @@
     - Les rubriques correspondant aux informations principales de la fiche ne sont pas supprimables. Elles incluent :
     - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
     - Un texte par défaut "Rédiger ici un texte court qui permet d’avoir un aperçu de l’activé et donne envie de s’inscrire" s'affiche dans la zone éditable et est à supprimer par le staff.
@@ -1744,7 +1744,7 @@
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que les icônes du menu latéral.
-- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création et/ou modification
     - Il dispose de trois choix possibles : 4, 8 ou 12
@@ -1764,7 +1764,7 @@
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
-- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *À Refiner (à corriger)* (OPEN)
+- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut, il entre dans l'onglet "Mon espace de travail"
     - elles sont rangées par ordre antéchronologique en fonction de la date de dernière publication (publication faite par l'établissement)
