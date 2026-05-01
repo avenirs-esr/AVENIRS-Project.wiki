@@ -265,7 +265,7 @@ _A rédiger_
 | Apprenant | [Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099) | Sprint 10 | 🏁 |  |
 | Apprenant | [Consulter l’aide à la rédaction](https://github.com/avenirs-esr/AVENIRS-Project/issues/210) | — | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive de "Ma bibliothèque d'activité"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1066) | Sprint 9 | 🏁 |  |
-| Apprenant | [Consulter la liste exhaustive de "Mes activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/959) | Sprint 9 | 🏁 |  |
+| Apprenant | [Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/959) | Sprint 9 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive des AMS archivées](https://github.com/avenirs-esr/AVENIRS-Project/issues/201) | — | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive des AMS liées à ma ou mes formation(s) actuelle(s)](https://github.com/avenirs-esr/AVENIRS-Project/issues/200) | Sprint 2 | 🏁 |  |
 | Apprenant | [Consulter la page de présentation d'une activité](https://github.com/avenirs-esr/AVENIRS-Project/issues/1027) | Sprint 9 | 🏁 |  |
@@ -646,7 +646,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188) | Sprint 11 | 🏁 |  |
 | Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | 🏁 |  |
 | Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | 🏁 |  |
-| Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/96) | Sprint 3 | 🏁 |  |
+| Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/96) | Sprint 3 | ✅ |  |
 | Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/121) | Sprint 1 | 🏁 |  |
 | Apprenant | [Préparer la déconnexion de cofolio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074) | Sprint 12 | 📝 |  |
 | Apprenant | [Supprimer ma photo de profil ](https://github.com/avenirs-esr/AVENIRS-Project/issues/516) | Sprint 3 | 🏁 |  |
