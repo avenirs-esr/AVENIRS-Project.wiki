@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 04/05/2026 à 04:41:12*
+*Généré automatiquement le 05/05/2026 à 04:17:19*
 
 ## 📈 Statistiques
 
@@ -999,7 +999,6 @@
 
 - [#559](https://github.com/avenirs-esr/AVENIRS-Project/issues/559): Ajouter un élément dans la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Poids maximum accepté : 10 MO
     - Par défaut lors de l'ajout d'un élément l'option "non évalué" est sélectionnée.
     - l'option "non évaluée" agit pour les besoins de classement des éléments comme un niveau 0 **
     - L'ajout d'un intitulé est obligatoire pour chaque élément, l'enregistrement ne peut se faire si le champ est vide, un message d'erreur apparait demandant de renseigner l'élément
