@@ -277,6 +277,7 @@ _A rédiger_
 | Apprenant | [Consulter le détail du suivi d’activité par compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/204) | — | 📝 |  |
 | Apprenant | [Consulter le niveau de compétence associé à une AMS ](https://github.com/avenirs-esr/AVENIRS-Project/issues/22) | — | 📝 |  |
 | Apprenant | [Consulter le planning de mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/75) | — | 📝 |  |
+| Apprenant | [Consulter le(s) commentaire(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | 📝 |  |
 | Apprenant | [Consulter les compétences visées dans le cadre d'une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/357) | — | 📝 |  |
 | Apprenant | [Consulter les éléments associés à l’activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/203) | — | 📝 |  |
 | Apprenant | [Consulter les éléments associés à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/975) | Sprint 10 | 🏁 |  |
@@ -284,6 +285,7 @@ _A rédiger_
 | Apprenant | [Consulter mes résultats depuis la page évaluation d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/206) | — | 📝 |  |
 | Apprenant | [Consulter toutes les activités disponibles dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/964) | — | 📝 |  |
 | Apprenant | [Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/27) | — | 📝 |  |
+| Apprenant | [Envoyer son activité dans "Construire son projet de vie" pour recevoir un feedback de la part d'un conseiller référent](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098) | Sprint 13 | 📝 |  |
 | Apprenant | [Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/962) | — | 📝 |  |
 | Apprenant | [Filtrer mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/158) | — | 📝 |  |
 | Apprenant | [Gérer une sous activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/974) | — | 📝 |  |
