@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 05/05/2026 à 04:17:53*
+*Généré automatiquement le 06/05/2026 à 04:35:45*
 
 ## 📈 Statistiques
 
@@ -92,7 +92,7 @@
 - [#1154](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154): Associer une compétence déclarée à une trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace - *À Refiner (à corriger)* (OPEN)
+- [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace (de type fichier ou lien) - *À Refiner (à corriger)* (OPEN)
 - [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
 - [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
