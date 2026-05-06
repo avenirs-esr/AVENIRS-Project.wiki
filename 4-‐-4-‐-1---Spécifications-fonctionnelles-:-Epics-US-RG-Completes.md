@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 05/05/2026 à 04:17:19*
+*Généré automatiquement le 06/05/2026 à 04:35:10*
 
 ## 📈 Statistiques
 
@@ -378,12 +378,15 @@
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
-- [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace - *À Refiner (à corriger)* (OPEN)
+- [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace (de type fichier ou lien) - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - au clic sur annuler, l'apprenant reste sur la page du détail de la trace
     - au clic sur valider, l'apprenant accède à la modification de la trace
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que la trace est en cours d’édition.
     - Lors du passage en mode modification, l'onglet "Mes éléments associés (n)" est temporairement désactivé.
+    - l'apprenant peut ajouter une association
+    - l'apprenant peut supprimer une association
+    - en passant d'un côté à l'autre du sélecteur les éléments modifiés sont conservés
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentée en début de process de modification (critère 1)
 - [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
