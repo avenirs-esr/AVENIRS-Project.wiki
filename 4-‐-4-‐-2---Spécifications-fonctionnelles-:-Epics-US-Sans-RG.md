@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 07/05/2026 à 04:35:48*
+*Généré automatiquement le 07/05/2026 à 14:56:47*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 436
+- **totalUserStories:** 438
 - **linkedUserStories:** 340
-- **orphanUserStories:** 96
+- **orphanUserStories:** 98
 
 ## 🚀 Epics et User Stories
 
@@ -53,11 +53,11 @@
 - [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Blocked [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#223](https://github.com/avenirs-esr/AVENIRS-Project/issues/223): Consulter la liste exhaustive de mes traces associées - *Done* (OPEN)
 - [#212](https://github.com/avenirs-esr/AVENIRS-Project/issues/212): Associer une trace à un niveau de compétence depuis la bibliothèque de traces - *Done* (OPEN)
-- [#151](https://github.com/avenirs-esr/AVENIRS-Project/issues/151): Rechercher une trace - *Done* (OPEN)
-- [#406](https://github.com/avenirs-esr/AVENIRS-Project/issues/406): Déclarer une production de groupe - *Done* (OPEN)
-- [#405](https://github.com/avenirs-esr/AVENIRS-Project/issues/405): Déclarer l'authenticité de ma trace - *Done* (OPEN)
+- [#151](https://github.com/avenirs-esr/AVENIRS-Project/issues/151): Rechercher une trace - *Done* (CLOSED)
+- [#406](https://github.com/avenirs-esr/AVENIRS-Project/issues/406): Déclarer une production de groupe - *Done* (CLOSED)
+- [#405](https://github.com/avenirs-esr/AVENIRS-Project/issues/405): Déclarer l'authenticité de ma trace - *Done* (CLOSED)
 - [#13](https://github.com/avenirs-esr/AVENIRS-Project/issues/13): Ajouter une trace - *Done* (OPEN)
-- [#19](https://github.com/avenirs-esr/AVENIRS-Project/issues/19): Supprimer une trace non associée sur action utilisateur - *Done* (OPEN)
+- [#19](https://github.com/avenirs-esr/AVENIRS-Project/issues/19): Supprimer une trace non associée sur action utilisateur - *Done* (CLOSED)
 - [#407](https://github.com/avenirs-esr/AVENIRS-Project/issues/407): Déclarer l'usage de l'IA - *Done* (OPEN)
 - [#404](https://github.com/avenirs-esr/AVENIRS-Project/issues/404): Rédiger un commentaire de trace dans une zone de texte dédiée - *Done* (OPEN)
 - [#150](https://github.com/avenirs-esr/AVENIRS-Project/issues/150): Trier mes traces associées - *Backlog (à relire)* (OPEN)
@@ -66,7 +66,7 @@
 - [#125](https://github.com/avenirs-esr/AVENIRS-Project/issues/125): Widget "Consulter mes dernières traces" - *Done* (CLOSED)
 - [#222](https://github.com/avenirs-esr/AVENIRS-Project/issues/222): Choisir le nombre de traces non associées affichées par page - *Done* (CLOSED)
 - [#198](https://github.com/avenirs-esr/AVENIRS-Project/issues/198): Choisir le nombre d’AMS affichées par page - *Done* (CLOSED)
-- [#224](https://github.com/avenirs-esr/AVENIRS-Project/issues/224): Consulter la liste exhaustive de mes traces non associées - *Done* (CLOSED)
+- [#224](https://github.com/avenirs-esr/AVENIRS-Project/issues/224): Consulter la liste exhaustive de mes traces non associées - *Done* (OPEN)
 - [#233](https://github.com/avenirs-esr/AVENIRS-Project/issues/233): Consulter le(s) statut(s) d'association à un niveau de compétence dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
 - [#1155](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155): [EVOL#212] Consulter les éléments associés dans le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#231](https://github.com/avenirs-esr/AVENIRS-Project/issues/231): Consulter le tag "projet de vie" dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
@@ -242,8 +242,8 @@
 - [#1062](https://github.com/avenirs-esr/AVENIRS-Project/issues/1062): Terminer une activité dans "Construire mon projet de vie' - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1066](https://github.com/avenirs-esr/AVENIRS-Project/issues/1066): Consulter la liste exhaustive de "Ma bibliothèque d'activité" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) commentaire(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Envoyer son activité dans "Construire son projet de vie" pour recevoir un feedback de la part d'un conseiller référent - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -566,6 +566,8 @@
 - [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de préparation de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
