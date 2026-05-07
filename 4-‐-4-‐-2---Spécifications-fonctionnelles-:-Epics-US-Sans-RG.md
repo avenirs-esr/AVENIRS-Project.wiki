@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 06/05/2026 à 04:35:45*
+*Généré automatiquement le 07/05/2026 à 04:35:48*
 
 ## 📈 Statistiques
 
@@ -27,7 +27,7 @@
 - [#69](https://github.com/avenirs-esr/AVENIRS-Project/issues/69): Consultation du profil - *Done* (CLOSED)
 - [#123](https://github.com/avenirs-esr/AVENIRS-Project/issues/123): Modifier ma photo de couverture - *Done* (CLOSED)
 - [#122](https://github.com/avenirs-esr/AVENIRS-Project/issues/122): Modifier ma photo de profil - *Done* (CLOSED)
-- [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (CLOSED)
+- [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (OPEN)
 - [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
 - [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -564,7 +564,7 @@
 - [#1331](https://github.com/avenirs-esr/AVENIRS-Project/issues/1331): Recherche globale/transverse (contenu COFOLIO (titres/écrit réflexif) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de création de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de préparation de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 
 ---
