@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 06/05/2026 à 04:35:10*
+*Généré automatiquement le 07/05/2026 à 04:35:14*
 
 ## 📈 Statistiques
 
@@ -27,7 +27,7 @@
 - [#69](https://github.com/avenirs-esr/AVENIRS-Project/issues/69): Consultation du profil - *Done* (CLOSED)
 - [#123](https://github.com/avenirs-esr/AVENIRS-Project/issues/123): Modifier ma photo de couverture - *Done* (CLOSED)
 - [#122](https://github.com/avenirs-esr/AVENIRS-Project/issues/122): Modifier ma photo de profil - *Done* (CLOSED)
-- [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (CLOSED)
+- [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (OPEN)
 - [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments affichés correspondent à ceux définis dans l’US #69
@@ -865,9 +865,9 @@
     - Après enregistrement, l’information est conservée lors des consultations ultérieures de l’activité
 - [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de création de l’activité
+    - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de l’activité
     - Cette zone permet de sélectionner un fichier depuis l’appareil de l’utilisateur
-    - Une image par défaut est déjà enregistrée
+    - Une image par défaut est déjà enregistrée (même image place holder que pour la photo de couverture sur la bio)
     - Les formats autorisés sont : JPG, JPEG, PNG
     - La taille maximale autorisée par fichier est de 5 Mo
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du fichier n'est pas accepté"
@@ -905,7 +905,7 @@
     - Un paramètre dédié à l'association de traces est affiché dans le formulaire de création de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé.
     - Lorsque l’option est activée, l’apprenant peut associer des traces depuis son activité
-    - Lorsque l’option est désactivée, aucune action liée à l'association de traces n’est visible côté apprenant dans ses éléments associés #975
+    - Lorsque l’option est désactivée, les actions liée à l'association de trace ne sont pas activées côté apprenant dans ses éléments associés #975
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ "Date de début" est affiché dans le formulaire de création ou d’édition d’une activité nationale
@@ -922,7 +922,7 @@
     - Un paramètre dédié à la prise de recul est affiché dans le formulaire de l’activité avec un message précisant le fonctionnement du paramètre :
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé
     - Lorsque l’option est désactivée, la section liée à la prise de recul et les éléments associés ne sont pas visibles côté apprenant
-    - Lorsque la prise de recul est désactivée le paramètre d'association de trace l'est également automatiquement
+    - Lorsque la prise de recul est désactivée le paramètre d'association de trace l'est également automatiquement.
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -952,20 +952,18 @@
 - [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités, il clique sur "Ajouter une activité"
-    - Au clic sur cette action, le formulaire de création d’une activité s’ouvre
+    - Au clic sur cette action, une modale s'ouvre, permettant à l'utilisateur de renseigner le titre de l'activité
     - Un champ éditable intitulé "Titre de l'activité" est proposé
     - Le champ est limité à 80 caractères maximum (espaces inclus)
     - S'il n'y a pas de titre l'enregistrement est bloqué et seule l'annulation de la création est possible
     - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué
-    - Au clic sur l’action d’enregistrement, l’activité nationale est créée
+    - Au clic sur l’action d’enregistrement, l’activité nationale est créée et l'utilisateur est redirigé vers le formulaire de création #1446
     - En back office l'identifiant du staff qui a créé l'activité est enregistré
-    - L’activité apparaît dans "Ma bibliothèque d'activités"
+    - L’activité apparaît dans "Mon espace de travail" #1447
     - Si l’utilisateur quitte sans enregistrer, l’activité n’est pas créée
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
-    - Au clic sur l’action d’enregistrement, les modifications sont sauvegardées
-    - Après enregistrement, l’activité est mise à jour avec les nouvelles informations
     - Si l’administrateur quitte sans enregistrer, les modifications ne sont pas prises en compte
 - [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -2049,7 +2047,7 @@
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
-- [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de création de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de préparation de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut, il entre dans l'onglet "Renseigner le contenu"
     - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
