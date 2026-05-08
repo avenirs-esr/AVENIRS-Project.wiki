@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 07/05/2026 à 04:36:16*
+*Généré automatiquement le 08/05/2026 à 04:17:49*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 436
+- **totalUserStories:** 438
 - **linkedUserStories:** 340
-- **orphanUserStories:** 96
+- **orphanUserStories:** 98
 
 ## 🚀 Epics et User Stories
 
@@ -125,11 +125,11 @@
     - Si l'apprenant n'a aucune compétence correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs compétences à associer
     - Les compétences sont classées par section (mes compétences vérifiées et mes compétences déclarées) et par ordre alphabétique
-- [#151](https://github.com/avenirs-esr/AVENIRS-Project/issues/151): Rechercher une trace - *Done* (OPEN)
+- [#151](https://github.com/avenirs-esr/AVENIRS-Project/issues/151): Rechercher une trace - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - si aucune trace ne correspond à la saisie, le message suivant est affiché : “Aucune trace trouvée”.
     - la recherche fonctionne sur les données (titre, textes de justification de l'IA et note personnelle, niveaux de compétence et titre d'AMS associées) et méta-données (nom de la pièce joint)
-- [#406](https://github.com/avenirs-esr/AVENIRS-Project/issues/406): Déclarer une production de groupe - *Done* (OPEN)
+- [#406](https://github.com/avenirs-esr/AVENIRS-Project/issues/406): Déclarer une production de groupe - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - par défaut, la case "je soumets une production de groupe" est désélectionnée.
 - [#407](https://github.com/avenirs-esr/AVENIRS-Project/issues/407): Déclarer l'usage de l'IA - *Done* (OPEN)
@@ -152,7 +152,7 @@
     - au clic sur “Trier par tag”, les traces de la liste se regroupent par tag et ces tags se classent par ordre alphabétique en fonction de leur intitulé.
     - au clic sur “Trier par statut”, les traces de la liste se regroupent en fonction de leur statut et ces groupements se classent dans l’ordre suivant : les traces avec le statut “Associée à une AMS ou compétence non évaluée”, ensuite les traces avec le statut “Associée à une AMS ou compétence en cours d’évaluation” et, pour finir, les traces ayant le statut “Associée à une AMS ou compétence évaluée”.
     - L’étudiant ne peut sélectionner qu’un seul critère de tri à la fois. La sélection d’un nouveau critère désactive le précédent.
-- [#224](https://github.com/avenirs-esr/AVENIRS-Project/issues/224): Consulter la liste exhaustive de mes traces non associées - *Done* (CLOSED)
+- [#224](https://github.com/avenirs-esr/AVENIRS-Project/issues/224): Consulter la liste exhaustive de mes traces non associées - *Done* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le titre de l'onglet est dynamique "Mes traces non associées (nombre de traces)"
     - Avec X comme étant le nombre de traces dont la date de suppression est au moins inférieure ou égale à 5 jours à compter de la date du jour réel.
@@ -620,6 +620,11 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
+- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
+    - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
+    - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : trace
@@ -1777,6 +1782,19 @@
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
+- [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] traces"
+    - Le nombre d'association va de 1 à 10
+    - Si le staff n'a pas autorisé l'association de traces alors la zone "Limite d'association" n'apparait pas
+    - L'information s'affiche comme suit : "Mes traces associées [(nombre de traces associées par l'apprenant/nombre de traces associées possible)]
+- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations"
+    - Le nombre d'itération va de 1 à 10
+    - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
+    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre activité le temps de rédiger son commentaire."
+    - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)]
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
