@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 11/05/2026 à 05:00:04*
+*Généré automatiquement le 12/05/2026 à 04:37:37*
 
 ## 📈 Statistiques
 
@@ -872,11 +872,11 @@
     - l'évaluation liée à la formation : champ texte alimenté avec une information reçue par le SI SCO ou le SI propriétaire ?
     - le nombre d'expérience associée (expériences renseignées dans expériences vérifiées et associées à la formation manuellement par l'utilisateur)
     - le nombre de compétence APC associée (compétences de l'onglet "les compétences de mes formations terminées et en cours)
-- [#84](https://github.com/avenirs-esr/AVENIRS-Project/issues/84): Consulter la liste exhaustive de mes compétences complémentaires - *Done* (OPEN)
+- [#84](https://github.com/avenirs-esr/AVENIRS-Project/issues/84): Consulter la liste exhaustive de mes compétences complémentaires - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - par défaut l'utilisateur arrive sur la liste des compétences visées par ses formations actuelles et passées
     - les compétences complémentaires sont rangées dans un ordre alphabétique en fonction de l'intitulé.
-- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Ces 3 catégories sont fixes et obligatoires, l'apprenant ne peut pas les supprimer
 - [#731](https://github.com/avenirs-esr/AVENIRS-Project/issues/731): Supprimer une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -903,7 +903,7 @@
     - Au clic sur "Confirmer", l’élément est supprimé et l’apprenant est redirigé vers la page Qui je suis
     - Au clic sur "Annuler", aucune action n’est effectuée et l’apprenant reste sur la page de détail
     - Un message de confirmation s’affiche : "Votre élément a été supprimé avec succès"
-- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le clic rend toutes les données de la page modifiables.
     - L'onglet "Gérer mon/ma [nom de l'élément]" change en "modification en cours"
@@ -914,7 +914,7 @@
     - Au clic sur “Annuler”, une modale s’affiche : “Êtes-vous sûr de vouloir annuler la modification de votre [nom de l'élément] ?”
     - Au clic sur “Confirmer”, la fenêtre se ferme sans enregistrer les changements
     - Si l'apprenant clique sur "Annuler", il reste l'interface de modification de l'élément
-- [#728](https://github.com/avenirs-esr/AVENIRS-Project/issues/728): Ajouter une catégorie optionnelle dans la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#728](https://github.com/avenirs-esr/AVENIRS-Project/issues/728): Ajouter une catégorie optionnelle dans la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Il est possible d'ajouter plusieurs catégories en même temps (Liste à choix multiples)
     - Les catégories déjà utilisée n'est plus affichée dans les choix
@@ -924,10 +924,10 @@
   - **🔍️ Règles de gestion:**
     - Tous les champs sont en lecture seule dans cette US (voir US 729).
     - Les étoiles de degré d’importance sont affichées selon la valeur enregistrée mais non interactives.
-- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le nombre total d'associations référencées dans la compétence déclarée est affiché dans le libellé du titre comme suit : Mes associations (x)
-- [#556](https://github.com/avenirs-esr/AVENIRS-Project/issues/556): Consulter ma bio récapitulative dans "Me connaitre" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#556](https://github.com/avenirs-esr/AVENIRS-Project/issues/556): Consulter ma bio récapitulative dans "Me connaitre" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - La bio est la première catégorie de la section "me connaître"
     - Cette catégorie est fixe, l'apprenant ne peut pas la supprimer
@@ -1523,7 +1523,7 @@
 
 #### ⚡️ User Stories
 
-- [#702](https://github.com/avenirs-esr/AVENIRS-Project/issues/702): Modifier une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#702](https://github.com/avenirs-esr/AVENIRS-Project/issues/702): Modifier une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les critères d'auto-positionnement ne sont pas cumulables.
     - L'intitulé de la compétence, le référentiel ainsi que le chemin d'accès à la compétence ne sont pas modifiables.
