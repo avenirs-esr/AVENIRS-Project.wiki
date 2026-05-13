@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 12/05/2026 à 04:36:39*
+*Généré automatiquement le 13/05/2026 à 04:45:35*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
 - **totalUserStories:** 438
-- **linkedUserStories:** 340
-- **orphanUserStories:** 98
+- **linkedUserStories:** 341
+- **orphanUserStories:** 97
 
 ## 🚀 Epics et User Stories
 
@@ -541,7 +541,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 88 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 89 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -986,6 +986,12 @@
     - Au clic sur "Confirmer", l’activité nationale est supprimée
     - L’activité n’est plus visible dans la bibliothèque des activités nationales
     - Un message s’affiche indiquant que l’activité nationale a été supprimée avec succès
+- [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] traces"
+    - Le nombre d'association va de 1 à 10
+    - Si le staff n'a pas autorisé l'association de traces alors la zone "Limite d'association" n'apparait pas
+    - L'information s'affiche comme suit : "Mes traces associées [(nombre de traces associées par l'apprenant/nombre de traces associées possible)]
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): Gestion des pages libres
 
@@ -2073,12 +2079,6 @@
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
-- [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] traces"
-    - Le nombre d'association va de 1 à 10
-    - Si le staff n'a pas autorisé l'association de traces alors la zone "Limite d'association" n'apparait pas
-    - L'information s'affiche comme suit : "Mes traces associées [(nombre de traces associées par l'apprenant/nombre de traces associées possible)]
 - [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations"
