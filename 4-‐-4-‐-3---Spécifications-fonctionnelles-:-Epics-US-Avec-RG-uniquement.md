@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 13/05/2026 à 04:46:36*
+*Généré automatiquement le 14/05/2026 à 04:45:11*
 
 ## 📈 Statistiques
 
@@ -168,6 +168,9 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
+- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - l'étudiant ne peut supprimer une trace qui est associée à une activité ayant le statut "Soumise" ou "Terminée"
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
@@ -353,12 +356,11 @@
     - au clic sur annuler, l'apprenant reste sur la page du détail de la trace
     - au clic sur valider, l'apprenant accède à la modification de la trace
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que la trace est en cours d’édition.
-    - Lors du passage en mode modification, l'onglet "Mes éléments associés (n)" est temporairement désactivé.
     - l'apprenant peut ajouter une association
     - l'apprenant peut supprimer une association
     - en passant d'un côté à l'autre du sélecteur les éléments modifiés sont conservés
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
-    - La trace est mise à jour partout sauf dans les emplacements non éligibles présentée en début de process de modification (critère 1)
+    - La trace est mise à jour partout sauf dans les emplacements non éligibles présentés en début de process de modification (critère 1)
 - [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section "Historique des traces" est accessible dans le back-office
@@ -622,6 +624,8 @@
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
+    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
+    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
     - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
     - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
     - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
