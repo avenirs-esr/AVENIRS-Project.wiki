@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 15/05/2026 à 04:52:30*
+*Généré automatiquement le 16/05/2026 à 04:30:25*
 
 ## 📈 Statistiques
 
@@ -74,7 +74,7 @@
 - [#195](https://github.com/avenirs-esr/AVENIRS-Project/issues/195): Ajouter une trace depuis une page niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#196](https://github.com/avenirs-esr/AVENIRS-Project/issues/196): Ajouter une trace depuis la page activité d’une AMS - *À Refiner (à corriger)* (OPEN)
 - [#211](https://github.com/avenirs-esr/AVENIRS-Project/issues/211): Associer une trace à une AMS depuis la bibliothèque de traces associées - *À Refiner (à corriger)* (OPEN)
-- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée - *À Refiner (à corriger)* (OPEN)
+- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *À Refiner (à corriger)* (OPEN)
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
 - [#612](https://github.com/avenirs-esr/AVENIRS-Project/issues/612): [US]: Implémenter les règles de gestion modification de trace - *Backlog à réaliser  (à rédiger)* (OPEN)
