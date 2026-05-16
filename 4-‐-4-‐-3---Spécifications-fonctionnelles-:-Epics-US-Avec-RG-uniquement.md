@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 15/05/2026 à 04:53:00*
+*Généré automatiquement le 16/05/2026 à 04:30:57*
 
 ## 📈 Statistiques
 
@@ -168,9 +168,10 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée - *À Refiner (à corriger)* (OPEN)
+- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - l'étudiant ne peut supprimer une trace qui est associée à une activité ayant le statut "Soumise" ou "Terminée"
+    - les traces associées à une activité ayant le statut "soumise" ou "terminée" ne sont pas sélectionnables
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
@@ -629,6 +630,12 @@
     - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
     - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
     - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
+- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la demande de feedback constitue un partage des éléments en l'état
+    - si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback il peut "mettre à jour sa demande de feedback"
+    - si l'apprenant souhaite mettre à jour un élément alors que le staff a déjà ouvert la demande de feedback le bouton "demander un feedback" est désactivé, il doit attendre que le staff "termine le feedback" pour soumettre une "nouvelle demande de feedback"
+    - l'apprenant ne peut plus faire de "demande de feedback" s'il a atteint la limite maximale autorisée #1096 ; le bouton de demande de feedback est désactivé et un message s'affiche alors "vous avez atteint le nombre maximal de demande autorisé".
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : trace
@@ -704,10 +711,6 @@
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du document n'est pas accepté"
     - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée de 10 Mo"
     - Un champ permet de renseigner une URL
-    - Chaque document affiche :
-    - Pour un document, une indication du nombre de fichiers associés est affichée (ex : "1 fichier")
-    - Les éléments sont listés dans l’ordre d’ajout
-    - Les documents et liens sont accessibles aux apprenants depuis la page de détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les documents et liens utiles sont sauvegardés
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
