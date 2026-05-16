@@ -285,7 +285,6 @@ _A rédiger_
 | Apprenant | [Consulter mes résultats depuis la page évaluation d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/206) | — | 📝 |  |
 | Apprenant | [Consulter toutes les activités disponibles dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/964) | — | 📝 |  |
 | Apprenant | [Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/27) | — | 📝 |  |
-| Apprenant | [Faire une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098) | Sprint 13 | 📝 |  |
 | Apprenant | [Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/962) | — | 📝 |  |
 | Apprenant | [Filtrer mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/158) | — | 📝 |  |
 | Apprenant | [Gérer une sous activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/974) | — | 📝 |  |
