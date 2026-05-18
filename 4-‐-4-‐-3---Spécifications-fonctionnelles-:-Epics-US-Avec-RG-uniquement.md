@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 18/05/2026 à 05:08:17*
+*Généré automatiquement le 18/05/2026 à 08:41:24*
 
 ## 📈 Statistiques
 
@@ -625,7 +625,7 @@
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
+    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "faire une demande de feedback" #1098
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
     - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
     - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
@@ -634,6 +634,7 @@
   - **🔍️ Règles de gestion:**
     - la demande de feedback constitue un partage des éléments en l'état
     - si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback il peut "mettre à jour sa demande de feedback"
+    - une mise à jour ne constitue une nouvelle itération, elle n'a pas d'effet sur le compteur
     - si l'apprenant souhaite mettre à jour un élément alors que le staff a déjà ouvert la demande de feedback le bouton "demander un feedback" est désactivé, il doit attendre que le staff "termine le feedback" pour soumettre une "nouvelle demande de feedback"
     - l'apprenant ne peut plus faire de "demande de feedback" s'il a atteint la limite maximale autorisée #1096 ; le bouton de demande de feedback est désactivé et un message s'affiche alors "vous avez atteint le nombre maximal de demande autorisé".
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
