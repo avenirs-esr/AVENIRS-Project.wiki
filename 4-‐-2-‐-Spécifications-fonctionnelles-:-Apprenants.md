@@ -362,6 +362,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [[EVOL#15] : Modifier une trace (de type fichier ou lien)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181) | Sprint 13 | 📝 |  |
 | Apprenant | [[EVOL#212] Consulter les éléments associés dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155) | Sprint 10 | 🏁 |  |
 | Apprenant | [Ajouter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080) | Sprint 11 | 🏁 |  |
 | Apprenant | [Ajouter une trace depuis la page activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/196) | — | 📝 |  |
