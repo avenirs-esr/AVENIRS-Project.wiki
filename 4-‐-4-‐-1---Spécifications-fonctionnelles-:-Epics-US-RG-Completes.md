@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 18/05/2026 à 09:55:57*
+*Généré automatiquement le 19/05/2026 à 05:03:26*
 
 ## 📈 Statistiques
 
@@ -845,6 +845,7 @@
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du document n'est pas accepté"
     - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée de 10 Mo"
     - Un champ permet de renseigner une URL
+    - Si aucun lien ou document n'est ajouté la section n'apparait pas côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, les documents et liens utiles sont sauvegardés
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
