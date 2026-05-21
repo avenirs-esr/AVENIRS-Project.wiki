@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 20/05/2026 à 09:11:49*
+*Généré automatiquement le 21/05/2026 à 05:11:39*
 
 ## 📈 Statistiques
 
@@ -1774,7 +1774,7 @@
     - Si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
-    - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
+    - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : à l'instant"
 - [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de préparation de la publication d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut, il entre dans l'onglet "Renseigner le contenu"
