@@ -769,7 +769,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 8 | ⏳ |  |
+| Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 8 | 🏁 |  |
 | Apprenant | [Consulter la liste exhaustive de mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/659) | Sprint 8 | 🏁 |  |
 | Apprenant | [Consulter le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | Sprint 8 | 🏁 |  |
 | Apprenant | [Consulter les éléments associés d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088) | Sprint 11 | 🏁 |  |
