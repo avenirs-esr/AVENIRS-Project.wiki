@@ -820,17 +820,17 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter un élément dans un kit depuis la page de détail d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | — | 📝 |  |
-| Apprenant | [Consulter la liste exhaustive de mes kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | — | 📝 |  |
-| Apprenant | [Consulter les consignes de la page Mon kit prêt à l'emploi](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | — | 📝 |  |
-| Apprenant | [Consulter un kit depuis la liste exhaustive des kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | — | 📝 |  |
-| Apprenant | [Exporter le contenu éditable d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | — | 📝 |  |
-| Apprenant | [Naviguer sur la page Mon kit prêt à l'emploi](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | — | 📝 |  |
-| Apprenant | [Supprimer la valorisation d’un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302) | — | 📝 |  |
-| Apprenant | [Supprimer la valorisation d’une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | — | 📝 |  |
-| Apprenant | [Valoriser un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306) | — | 📝 |  |
-| Apprenant | [Valoriser une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | — | 📝 |  |
-| Apprenant | [Valoriser une trace dans un kit ](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | — | 📝 |  |
+| Apprenant | [Ajouter un élément dans un kit depuis la page de détail d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 📝 |  |
+| Apprenant | [Consulter la liste exhaustive de mes kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 📝 |  |
+| Apprenant | [Consulter les consignes de la page Mon kit prêt à l'emploi](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 15 | 📝 |  |
+| Apprenant | [Consulter un kit depuis la liste exhaustive des kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | Sprint 15 | 📝 |  |
+| Apprenant | [Exporter le contenu éditable d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 📝 |  |
+| Apprenant | [Naviguer sur la page Mon kit prêt à l'emploi](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | Sprint 15 | 📝 |  |
+| Apprenant | [Supprimer la valorisation d’un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302) | Sprint 15 | 📝 |  |
+| Apprenant | [Supprimer la valorisation d’une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser une trace dans un kit ](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 15 | 📝 |  |
 <!-- US_TABLE_END_1350 -->
 
 <!-- US_TABLE_START_7 -->
