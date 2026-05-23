@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 22/05/2026 à 05:03:25*
+*Généré automatiquement le 23/05/2026 à 04:44:26*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
 - **totalUserStories:** 438
-- **linkedUserStories:** 341
-- **orphanUserStories:** 97
+- **linkedUserStories:** 339
+- **orphanUserStories:** 99
 
 ## 🚀 Epics et User Stories
 
@@ -100,7 +100,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 49 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 48 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -168,10 +168,6 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - l'étudiant ne peut supprimer une trace qui est associée à une activité ayant le statut "Soumise" ou "Terminée"
-    - les traces associées à une activité ayant le statut "soumise" ou "terminée" ne sont pas sélectionnables
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
@@ -451,7 +447,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
 
-**État:** OPEN | **User Stories:** 89 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 88 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -630,13 +626,6 @@
     - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
     - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
     - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
-- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - la demande de feedback constitue un partage des éléments en l'état
-    - si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback il peut "mettre à jour sa demande de feedback"
-    - une mise à jour ne constitue une nouvelle itération, elle n'a pas d'effet sur le compteur
-    - si l'apprenant souhaite mettre à jour un élément alors que le staff a déjà ouvert la demande de feedback le bouton "demander un feedback" est désactivé, il doit attendre que le staff "termine le feedback" pour soumettre une "nouvelle demande de feedback"
-    - l'apprenant ne peut plus faire de "demande de feedback" s'il a atteint la limite maximale autorisée #1096 ; le bouton de demande de feedback est désactivé et un message s'affiche alors "vous avez atteint le nombre maximal de demande autorisé".
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : trace
@@ -1804,6 +1793,11 @@
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
     - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre activité le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)]
+- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
+    - une fois le nombre maximal fixé l'apprenant ne pourra plus émettre de nouvelle demande.
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
