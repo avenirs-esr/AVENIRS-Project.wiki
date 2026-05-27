@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 26/05/2026 à 05:06:11*
+*Généré automatiquement le 27/05/2026 à 05:18:20*
 
 ## 📈 Statistiques
 
@@ -855,6 +855,19 @@
     - Le nombre d'association va de 1 à 10
     - Si le staff n'a pas autorisé l'association de traces alors la zone "Limite d'association" n'apparait pas
     - L'information s'affiche comme suit : "Mes traces associées [(nombre de traces associées par l'apprenant/nombre de traces associées possible)]
+- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback, il peut cliquer sur "Mettre à jour ma demande de feedback"
+    - Le message affiché est : "Demande de feedback envoyée le xx/xx/xxxx. Vous pouvez mettre à jour votre demande, ceci ne constitue pas une nouvelle itération."
+    - La mise à jour transmet les éléments dans leur nouvel état
+    - Une mise à jour ne constitue pas une nouvelle itération
+    - Une mise à jour n'a pas d'effet sur le compteur
+    - Si la demande a déjà été ouverte par le staff, le bouton "Mettre à jour ma demande de feedback" est désactivé
+    - Le message affiché est : "Votre demande est en cours de traitement"
+    - L'apprenant doit attendre que le staff termine le feedback pour soumettre une nouvelle demande de feedback
+    - Si la demande est ouverte par le staff pendant la modification des éléments par l'apprenant, un message d'erreur s'affiche au moment de l'envoi : "Mise à jour impossible, votre demande est désormais en cours de traitement"
+    - Les éléments modifiés sont conservés
+    - L'utilisateur peut cliquer sur "Annuler" pour quitter le mode modification
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
 
