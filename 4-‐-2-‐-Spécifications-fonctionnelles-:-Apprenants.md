@@ -292,6 +292,7 @@ _A rédiger_
 | Apprenant | [M'auto-évaluer dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/207) | — | 📝 |  |
 | Apprenant | [M'inscrire à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/979) | Sprint 9 | 🏁 |  |
 | Apprenant | [Marquer une sous-activité comme terminée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022) | — | 📝 |  |
+| Apprenant | [Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676) | Sprint 13 | 📝 |  |
 | Apprenant | [Modifier les dates de début et fin d'une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/978) | Sprint 10 | 🏁 |  |
 | Apprenant | [Modifier une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/16) | — | 📝 |  |
 | Apprenant | [Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/977) | — | 📝 |  |
@@ -644,7 +645,9 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Accepter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184) | Sprint 14 | 📝 |  |
 | Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ✅ |  |
+| Apprenant | [Consulter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183) | Sprint 14 | 📝 |  |
 | Apprenant | [Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188) | Sprint 11 | 🏁 |  |
 | Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | 📝 |  |
 | Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | 📝 |  |
@@ -732,6 +735,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Ajouter un widget](https://github.com/avenirs-esr/AVENIRS-Project/issues/87) | — | 📝 |  |
 | Apprenant | [Consulter le header de mon COFOLIO d'apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/68) | Sprint 1 | 🏁 |  |
 | Apprenant | [Consulter ma messagerie contextualisée](https://github.com/avenirs-esr/AVENIRS-Project/issues/86) | — | 📝 |  |
+| Apprenant | [Me connecter à mon Cofolio](https://github.com/avenirs-esr/AVENIRS-Project/issues/220) | — | 📝 |  |
 | Apprenant | [Personnaliser ma page d'accueil](https://github.com/avenirs-esr/AVENIRS-Project/issues/88) | — | 📝 |  |
 | Apprenant | [Traduire mon portfolio dans une autre langue](https://github.com/avenirs-esr/AVENIRS-Project/issues/37) | — | 📝 |  |
 <!-- US_TABLE_END_67 -->
