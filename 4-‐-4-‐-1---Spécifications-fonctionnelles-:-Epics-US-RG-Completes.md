@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 27/05/2026 à 05:17:17*
+*Généré automatiquement le 28/05/2026 à 05:10:01*
 
 ## 📈 Statistiques
 
@@ -750,7 +750,7 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
-- [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Annulée* (OPEN)
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "faire une demande de feedback" #1098
@@ -2093,7 +2093,7 @@
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations"
     - Le nombre d'itération va de 1 à 10
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
-    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre activité le temps de rédiger son commentaire."
+    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)]
 - [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
