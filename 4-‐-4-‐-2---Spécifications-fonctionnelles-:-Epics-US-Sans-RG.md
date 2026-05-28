@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 27/05/2026 à 05:17:50*
+*Généré automatiquement le 28/05/2026 à 05:10:37*
 
 ## 📈 Statistiques
 
@@ -239,7 +239,7 @@
 - [#1039](https://github.com/avenirs-esr/AVENIRS-Project/issues/1039): Naviguer d'une activité à une autre depuis la page de présentation d'une activité dans "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1062](https://github.com/avenirs-esr/AVENIRS-Project/issues/1062): Terminer une activité dans "Construire mon projet de vie' - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1066](https://github.com/avenirs-esr/AVENIRS-Project/issues/1066): Consulter la liste exhaustive de "Ma bibliothèque d'activité" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1095](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095): Déposer une trace dans une activité de "Construire mon projet de vie" - *Annulée* (OPEN)
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
