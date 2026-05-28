@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 27/05/2026 à 05:18:20*
+*Généré automatiquement le 28/05/2026 à 05:11:14*
 
 ## 📈 Statistiques
 
@@ -1804,7 +1804,7 @@
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations"
     - Le nombre d'itération va de 1 à 10
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
-    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre activité le temps de rédiger son commentaire."
+    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)]
 - [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
