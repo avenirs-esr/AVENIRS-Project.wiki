@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 28/05/2026 à 05:11:14*
+*Généré automatiquement le 29/05/2026 à 05:15:53*
 
 ## 📈 Statistiques
 
@@ -893,10 +893,10 @@
   - **🔍️ Règles de gestion:**
     - par défaut l'utilisateur arrive sur la liste des compétences visées par ses formations actuelles et passées
     - les compétences complémentaires sont rangées dans un ordre alphabétique en fonction de l'intitulé.
-- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *Done* (OPEN)
   - **🔍️ Règles de gestion:**
     - Ces 3 catégories sont fixes et obligatoires, l'apprenant ne peut pas les supprimer
-- [#731](https://github.com/avenirs-esr/AVENIRS-Project/issues/731): Supprimer une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#731](https://github.com/avenirs-esr/AVENIRS-Project/issues/731): Supprimer une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton “Supprimer la catégorie”  est présent uniquement pour les catégories :
     - Une fenêtre modale s’affiche “Etes-vous certain(e) de vouloir supprimer la catégorie [intitulé de la catégorie] ? (n) éléments renseignés dans cette catégorie seront définitivement supprimés.”
@@ -905,7 +905,7 @@
     - Un message de confirmation s’affiche “La catégorie a bien été supprimée”
     - La catégorie disparaît immédiatement de la page
     - Les autres catégories conservent leur ordre et leur contenu
-- [#730](https://github.com/avenirs-esr/AVENIRS-Project/issues/730): Supprimer un élément depuis la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#730](https://github.com/avenirs-esr/AVENIRS-Project/issues/730): Supprimer un élément depuis la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le menu “Plus d’actions” contient l’option “Supprimer un/une [nom de l'élément]” (ex : "Supprimer un point fort")
     - Au clic sur “Supprimer un/une [nom de l'élément]”, une fenêtre de sélection s’affiche listant tous les éléments de la catégorie avec une case à cocher par élément
@@ -920,7 +920,7 @@
     - Au clic sur "Confirmer", l’élément est supprimé et l’apprenant est redirigé vers la page Qui je suis
     - Au clic sur "Annuler", aucune action n’est effectuée et l’apprenant reste sur la page de détail
     - Un message de confirmation s’affiche : "Votre élément a été supprimé avec succès"
-- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le clic rend toutes les données de la page modifiables.
     - L'onglet "Gérer mon/ma [nom de l'élément]" change en "modification en cours"
@@ -941,7 +941,7 @@
   - **🔍️ Règles de gestion:**
     - Tous les champs sont en lecture seule dans cette US (voir US 729).
     - Les étoiles de degré d’importance sont affichées selon la valeur enregistrée mais non interactives.
-- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le nombre total d'associations référencées dans la compétence déclarée est affiché dans le libellé du titre comme suit : Mes associations (x)
 - [#556](https://github.com/avenirs-esr/AVENIRS-Project/issues/556): Consulter ma bio récapitulative dans "Me connaitre" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -1406,7 +1406,7 @@
     - le format des dates est le suivant "MM/AAAA".
     - si la formation est en cours, l'étudiant peut activer le libellé "en cours"
     - l’étudiant doit avoir complété l’ensemble des éléments obligatoire (l'intitulé, l'entreprise, la date de début et la date de fin OU la coche "en cours"). Dans le cas où l’étudiant tenterait d’enregistrer sans avoir renseigné toutes les informations obligatoires, les éléments obligatoires sont mis en surbrillance rouge avec un message d'alerte “Cette information est obligatoire.”
-- [#18](https://github.com/avenirs-esr/AVENIRS-Project/issues/18): Supprimer une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#18](https://github.com/avenirs-esr/AVENIRS-Project/issues/18): Supprimer une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - La suppression agit en cascade et entraîne la suppression des associations liées à l’expérience.
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et l’expérience est conservée.
@@ -1417,7 +1417,7 @@
     - Si aucune expérience n’est sélectionnée, le bouton de confirmation est désactivé.
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme sans suppression.
     - Au clic sur "Confirmer", les expériences sélectionnées sont supprimées définitivement ainsi que l’ensemble de leurs associations.
-- [#239](https://github.com/avenirs-esr/AVENIRS-Project/issues/239): Consulter le détail d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#239](https://github.com/avenirs-esr/AVENIRS-Project/issues/239): Consulter le détail d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - les expériences sont rangées dans un ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste. (comme sur la liste exhaustive)
     - seul l'intitulé de l'élément s'affiche
@@ -1544,6 +1544,7 @@
   - **🔍️ Règles de gestion:**
     - Les critères d'auto-positionnement ne sont pas cumulables.
     - L'intitulé de la compétence, le référentiel ainsi que le chemin d'accès à la compétence ne sont pas modifiables.
+    - A la suite de l'enregistrement des modifications un pop-up apparaît avec le message : "Compétence déclarée mise à jour"
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - dans le drawer, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la listes sélectionnée est la liste exhaustive des traces non associées. les listes s'affichent dans l'ordre d'affichage par défaut : ordre antéchronologique, en fonction de leur date de dernière modification ou création.
