@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 29/05/2026 à 07:33:27*
+*Généré automatiquement le 30/05/2026 à 04:54:08*
 
 ## 📈 Statistiques
 
@@ -1811,29 +1811,16 @@
     - Au clic sur un élément déjà sélectionné, celui-ci est retiré du kit
     - L’état visuel de l’élément change pour indiquer qu’il n’est plus sélectionné (case décochée)
     - Les éléments désélectionnés n’apparaissent plus dans la section correspondante du kit
-- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans un kit  - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Par défaut, l’onglet "Mon contenu argumentaire" est affiché
-    - L’onglet "Mon contenu multimédia" est accessible et sélectionnable
-    - Au clic sur "Mon contenu multimédia", les traces s’affichent
-    - Les traces affichées correspondent aux traces disponibles dans le Cofolio
-    - Au clic sur une trace non sélectionnée, celle-ci est ajoutée au kit
-    - L’état visuel de la trace change pour indiquer qu’elle est sélectionnée (case cochée)
-    - La trace apparaît dans la section correspondante du kit
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter les consignes de la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
+    - Par défaut, l'option est désactivé
+    - La trace rejoint la liste des contenus mutlimédia composant le Kit #1309
+    - L'information que la trace est valorisée dans un kit est visible depuis la liste exhaustive des traces associées ou non #223 #224
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un bloc de consignes est affiché sur la page "Mon kit prêt à l'emploi"
-    - Les consignes expliquent le fonctionnement des kits
-    - Les consignes mentionnent les actions suivantes : piocher, trier, ajouter, supprimer, exporter
-    - Les consignes précisent les usages possibles des kits (CV, portfolio, profil LinkedIn, lettre de motivation)
-- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Naviguer sur la page Mon kit prêt à l'emploi - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’accès se fait depuis "Mes outils" puis "Mon kit prêt à l'emploi"
-    - La page "Mon kit prêt à l'emploi" s’affiche
-    - La page affiche un titre "Mon kit prêt à l'emploi"
-    - La page affiche les consignes/description de l’espace
-    - La page affiche les kits disponibles
-- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+    - si la section est vide un message placeholder est présent "vous n'avez pas encore valorisé ce type de contenu, ajoutez et valorisez [une compétence/expérience - avec le lien hypertexte] afin de constituer votre kit"
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
     - Les éléments affichés correspondent aux données disponibles dans le Cofolio
@@ -1853,14 +1840,11 @@
     - Les éléments proposés correspondent aux données disponibles dans son Cofolio
     - Les éléments sont organisés par type (mon profil, mes formations, mes expériences, mes compétences, me connaître)
     - Chaque élément dispose d’une action permettant de le valoriser dans le kit
-- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter un kit depuis la liste exhaustive des kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Au clic sur un kit, la page de détail du kit s’affiche
-    - Le kit affiche les éléments valorisés
-    - Les éléments sont organisés par type (tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître)
-    - Le kit permet d’ajouter un/des éléments
-    - Le kit permet de supprimer un/des éléments valorisés
-    - Le kit permet d’exporter le contenu
+    - Les traces sont rangées dans deux sections distinctes "associées" / "non associées"
+    - A l'intérieur des sections les traces sont rangées par ordre antéchronologique de valorisation. Les valorisations les plus récentes sont en premier.
+    - Le titre, la date de création ou modification de la trace **[NB dans les maquettes on dirait que c'est la date d'ajout dans le kit, je ne sais pas si c'est ce qui est le plus pertinent]**, le type de trace (fichier ou lien), les XX premiers caractères de la note personnelle.
 - [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste exhaustive de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - La liste des kits est affichée sur la page "Mon kit prêt à l'emploi"
