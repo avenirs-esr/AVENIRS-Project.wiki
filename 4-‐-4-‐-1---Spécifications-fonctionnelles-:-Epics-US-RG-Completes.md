@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 01/06/2026 à 10:08:06*
+*Généré automatiquement le 02/06/2026 à 05:50:43*
 
 ## 📈 Statistiques
 
@@ -878,7 +878,7 @@
     - Par défaut, la section est repliée.
     - Lorsque la section est dépliée, le champ éditable est affiché dans sa globalité.
     - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
-    - Le champ est limité à 400 caractères maximum (espaces inclus)
+    - Le champ est limité à 2000 caractères maximum (espaces inclus)
     - Si la limite est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
