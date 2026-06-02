@@ -653,7 +653,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | 📝 |  |
 | Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/96) | Sprint 3 | ✅ |  |
 | Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/121) | Sprint 1 | 🏁 |  |
-| Apprenant | [Préparer la déconnexion de cofolio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074) | Sprint 12 | 📝 |  |
+| Apprenant | [Préparer la déconnexion de cofolio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074) | Sprint 13 | 📝 |  |
 | Apprenant | [Supprimer ma photo de profil ](https://github.com/avenirs-esr/AVENIRS-Project/issues/516) | Sprint 3 | ✅ |  |
 <!-- US_TABLE_END_3 -->
 
