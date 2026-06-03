@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 02/06/2026 à 05:50:43*
+*Généré automatiquement le 03/06/2026 à 06:05:32*
 
 ## 📈 Statistiques
 
@@ -1038,7 +1038,7 @@
   - **🔍️ Règles de gestion:**
     - par défaut l'utilisateur arrive sur la liste des compétences visées par ses formations actuelles et passées
     - les compétences complémentaires sont rangées dans un ordre alphabétique en fonction de l'intitulé.
-- [#389](https://github.com/avenirs-esr/AVENIRS-Project/issues/389): Naviguer sur la page "Bâtir mon projet" - *Done* (OPEN)
+- [#389](https://github.com/avenirs-esr/AVENIRS-Project/issues/389): Naviguer sur la page "Bâtir mon projet" - *Done* (CLOSED)
 - [#427](https://github.com/avenirs-esr/AVENIRS-Project/issues/427): Choisir le nombre de compétences complémentaires affichées par page - *Done* (CLOSED)
 - [#388](https://github.com/avenirs-esr/AVENIRS-Project/issues/388): Naviguer sur la page "Mon parcours" - *Done* (OPEN)
 - [#61](https://github.com/avenirs-esr/AVENIRS-Project/issues/61): Ajouter une compétence complémentaire - *Done* (OPEN)
@@ -2075,11 +2075,12 @@
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
 - [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations"
-    - Le nombre d'itération va de 1 à 10
+    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations maximum"
+    - Si le nombre d'itérations possible est "infini", l'information s'affiche comme suit : "Aucune limite"
+    - Le nombre d'itération va de 1 à infini
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
     - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
-    - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)]
+    - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
 - [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
