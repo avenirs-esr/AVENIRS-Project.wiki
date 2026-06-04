@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 03/06/2026 à 06:05:32*
+*Généré automatiquement le 04/06/2026 à 05:57:48*
 
 ## 📈 Statistiques
 
@@ -28,7 +28,7 @@
 - [#123](https://github.com/avenirs-esr/AVENIRS-Project/issues/123): Modifier ma photo de couverture - *Done* (CLOSED)
 - [#122](https://github.com/avenirs-esr/AVENIRS-Project/issues/122): Modifier ma photo de profil - *Done* (CLOSED)
 - [#121](https://github.com/avenirs-esr/AVENIRS-Project/issues/121): Modifier mon profil - *Done* (OPEN)
-- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les éléments affichés correspondent à ceux définis dans l’US #69
     - Les règles de gestion, contraintes fonctionnelles, contraintes légales et contraintes de sécurité sont identiques à celles définies dans l’US de consultation du profil apprenant
@@ -71,7 +71,7 @@
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
     - Par défaut, le champ "adresse mail d'usage" est renseigné par l'adresse mail établissement et reste modifiable par l'apprenant.
-- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" sont affichés dans la section "Identité"
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" ne sont pas éditables
@@ -382,9 +382,9 @@
     - au clic sur annuler, l'apprenant reste sur la page du détail de la trace
     - au clic sur valider, l'apprenant accède à la modification de la trace
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que la trace est en cours d’édition.
-    - l'apprenant peut ajouter une association
-    - l'apprenant peut supprimer une association
-    - en passant d'un côté à l'autre du sélecteur les éléments modifiés sont conservés
+    - l'apprenant peut consulter toutes ses associations
+    - l'apprenant ne peut pas ajouter ou supprimer d'associations
+    - l'apprenant ne peut pas cliquer sur le détail de ses associations
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentés en début de process de modification (critère 1)
 - [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -800,7 +800,7 @@
     - Au clic sur l'action d'enregistrement de l'activité, le titre est sauvegardé avec le reste des informations de l'activité
     - Après enregistrement, le titre saisi est affiché dans l'activité
     - Le titre est utilisé comme libellé principal de l'activité dans les listes et dans la page de présentation de l'activité
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
     - Par défaut la thématique présente est "Transverse"
@@ -843,12 +843,12 @@
     - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
-- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Contexte(s) de réalisation conseillé(s)" est affichée dans le formulaire de création dans les deux onglets.
     - Par défaut, dans l'onglet "Contenu", la section accordéon est repliée.
     - Lorsque la section est dépliée, le champ éditable est affiché dans sa globalité.
-    - Le champ utilise un éditeur de texte enrichi (WYSIWYG)
+    - Le champ utilise un éditeur de texte simple
     - La taille maximale du champ est de 200 caractères (espaces inclus)
     - Si la limite est dépassée, un message d’erreur est affiché, "Veuillez limiter votre saisie à 200 caractères" et l’enregistrement est bloqué
     - Si l'utilisateur remplit le champ éditable depuis l'un des deux sélecteurs, le second champ est automatiquement renseigné avec le même contenu.
@@ -950,16 +950,12 @@
     - Les tiers autorisés peuvent accéder au formulaire d’édition de l’activité
 - [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Depuis la bibliothèque des activités, il clique sur "Ajouter une activité"
+    - Depuis la bibliothèque des activités, il clique sur "Créer une activité"
     - Au clic sur cette action, une modale s'ouvre, permettant à l'utilisateur de renseigner le titre de l'activité
     - Un champ éditable intitulé "Titre de l'activité" est proposé
     - Le champ est limité à 80 caractères maximum (espaces inclus)
     - S'il n'y a pas de titre l'enregistrement est bloqué et seule l'annulation de la création est possible
     - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué
-    - Au clic sur l’action d’enregistrement, l’activité nationale est créée et l'utilisateur est redirigé vers le formulaire de création #1446
-    - En back office l'identifiant du staff qui a créé l'activité est enregistré
-    - L’activité apparaît dans "Mon espace de travail" #1447
-    - Si l’utilisateur quitte sans enregistrer, l’activité n’est pas créée
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
@@ -1554,7 +1550,7 @@
 - [#220](https://github.com/avenirs-esr/AVENIRS-Project/issues/220): Me connecter à mon Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#221](https://github.com/avenirs-esr/AVENIRS-Project/issues/221): Créer mon compte Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le logo Cofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
 - [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -2010,7 +2006,7 @@
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
 - [#1020](https://github.com/avenirs-esr/AVENIRS-Project/issues/1020): Consulter les traces et livrables d’une activité dans "Construire mon projet de vie" - *Annulée* (OPEN)
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
     - Un texte par défaut "Rédiger ici un texte court qui permet d’avoir un aperçu de l’activé et donne envie de s’inscrire" s'affiche dans la zone éditable et est à supprimer par le staff.
@@ -2060,7 +2056,7 @@
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
-- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Par défaut, il entre dans l'onglet "Mon espace de travail"
     - elles sont rangées par ordre antéchronologique en fonction de la date de dernière publication (publication faite par l'établissement)
@@ -2068,11 +2064,10 @@
     - Par défaut, "12" cards activité sont affichées
     - Au-delà de du nombre d'activités choisi, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune (n) activités.
     - L'intitulé fait maximum 80 caractères espaces inclus sur 2 lignes
-    - si l'intitulé dépasse les deux lignes, il est terminé par des points de suspension
     - L'information de mise à jour d'une activité tout juste publiée s'affiche comme suit : Publiée le jj/mm/aaaa
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
-    - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : maintenant"
+    - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : A l'instant"
 - [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations maximum"
