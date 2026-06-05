@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 04/06/2026 à 05:59:01*
+*Généré automatiquement le 05/06/2026 à 05:20:12*
 
 ## 📈 Statistiques
 
@@ -50,13 +50,13 @@
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
     - Après acceptation, l’utilisateur accède normalement à la plateforme
     - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
-- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les champs "Nom" et "Prénom" sont affichés dans la section "Identité"
     - Les champs "Nom" et "Prénom" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom ou du prénom doit passer par la gestion des données d’identité du compte utilisateur
-    - Par défaut, le champ "adresse mail d'usage" est renseigné par l'adresse mail établissement et reste modifiable par l'apprenant.
+    - Par défaut, le champ "adresse mail personnelle" est renseigné par l'adresse mail établissement et reste modifiable par l'apprenant.
 - [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" sont affichés dans la section "Identité"
@@ -488,7 +488,7 @@
     - l'accès rapide "voir toutes les activités" emmène l'utilisateur sur le filtre "Toutes les activités"
     - cette section est filtrée par thème. Les thèmes sont dans l'ordre : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses et "Toutes les activités"
     - les filtres sont exclusifs. (on ne peut en sélectionner qu'un seul à la fois)
-- [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - une activité est considérée "nouveauté" durant une période de 3 mois à compter de sa date de publication sur COFOLIO
     - si aucune activité n'est présente dans la section, celle-ci n'est pas affichée
@@ -668,7 +668,7 @@
     - Au clic sur l'action d'enregistrement de l'activité, le titre est sauvegardé avec le reste des informations de l'activité
     - Après enregistrement, le titre saisi est affiché dans l'activité
     - Le titre est utilisé comme libellé principal de l'activité dans les listes et dans la page de présentation de l'activité
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
     - Par défaut la thématique présente est "Transverse"
@@ -1358,7 +1358,7 @@
     - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
-- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
@@ -1730,7 +1730,7 @@
     - Les rubriques correspondant aux informations principales de la fiche ne sont pas supprimables. Elles incluent :
     - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
     - Un texte par défaut "Rédiger ici un texte court qui permet d’avoir un aperçu de l’activé et donne envie de s’inscrire" s'affiche dans la zone éditable et est à supprimer par le staff.
