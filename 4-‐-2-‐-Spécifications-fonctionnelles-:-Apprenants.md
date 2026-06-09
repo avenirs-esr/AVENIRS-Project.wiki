@@ -363,7 +363,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [[EVOL#15] : Modifier une trace (de type fichier ou lien)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181) | Sprint 13 | 📝 |  |
+| Apprenant | [[EVOL#15] : Modifier une trace (de type fichier ou lien)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181) | Sprint 13 | ⏳ |  |
 | Apprenant | [[EVOL#212] Consulter les éléments associés dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155) | Sprint 10 | ✅ |  |
 | Apprenant | [Ajouter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080) | Sprint 11 | 🏁 |  |
 | Apprenant | [Ajouter une trace depuis la page activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/196) | — | 📝 |  |
@@ -653,7 +653,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | 📝 |  |
 | Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/96) | Sprint 3 | ✅ |  |
 | Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/121) | Sprint 1 | 🏁 |  |
-| Apprenant | [Préparer la déconnexion de cofolio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074) | Sprint 13 | 📝 |  |
+| Apprenant | [Préparer la déconnexion de cofolio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074) | Sprint 13 | ⏳ |  |
 | Apprenant | [Supprimer ma photo de profil ](https://github.com/avenirs-esr/AVENIRS-Project/issues/516) | Sprint 3 | ✅ |  |
 <!-- US_TABLE_END_3 -->
 
@@ -823,14 +823,14 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter un élément dans un kit depuis la page de détail d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 📝 |  |
-| Apprenant | [Consulter la liste exhaustive de mes kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 📝 |  |
 | Apprenant | [Consulter le contenu textuel composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 14 | 📝 |  |
-| Apprenant | [Exporter le contenu éditable d’un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 📝 |  |
+| Apprenant | [Exporter mon kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 📝 |  |
 | Apprenant | [Supprimer la valorisation d’un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302) | Sprint 15 | 📝 |  |
-| Apprenant | [Supprimer la valorisation d’une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | 📝 |  |
 | Apprenant | [Valoriser un élément textuel (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306) | Sprint 15 | 📝 |  |
 | Apprenant | [Valoriser une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | Sprint 15 | 📝 |  |
+| Apprenant | [xx kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 📝 |  |
+| Apprenant | [xx kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 📝 |  |
+| Apprenant | [xxx kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | 📝 |  |
 <!-- US_TABLE_END_1350 -->
 
 <!-- US_TABLE_START_7 -->
