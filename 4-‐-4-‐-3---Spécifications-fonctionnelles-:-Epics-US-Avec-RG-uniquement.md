@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 09/06/2026 à 05:09:36*
+*Généré automatiquement le 09/06/2026 à 10:28:20*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 438
-- **linkedUserStories:** 339
+- **totalUserStories:** 439
+- **linkedUserStories:** 340
 - **orphanUserStories:** 99
 
 ## 🚀 Epics et User Stories
@@ -1579,11 +1579,14 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
 
-**État:** OPEN | **User Stories:** 11 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter le contenu éditable d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La trace est retirée de la liste des contenus multimédia composant le Kit #1309
+- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un bouton "Exporter mon kit" est disponible dans ces pages
     - Au clic sur ce bouton, une modale de paramétrage de l’export s’affiche
@@ -1617,13 +1620,13 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): xxx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les expériences valorisées sont affichées comme sélectionnées (case cochée)
     - Au clic sur une expérience déjà sélectionnée, celle-ci est retirée du kit
     - L’état visuel de l’expérience change pour indiquer qu’elle n’est plus sélectionnée (case décochée)
     - L’expérience n’apparaît plus dans le kit
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Ajouter un élément dans un kit depuis la page de détail d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une action "Ajouter" est disponible dans le kit
     - Au clic sur cette action, une interface de sélection des éléments s’ouvre
@@ -1635,7 +1638,7 @@
     - Les traces sont rangées dans deux sections distinctes "associées" / "non associées"
     - A l'intérieur des sections les traces sont rangées par ordre antéchronologique de valorisation. Les valorisations les plus récentes sont en premier.
     - Le titre, la date de création ou modification de la trace **[NB dans les maquettes on dirait que c'est la date d'ajout dans le kit, je ne sais pas si c'est ce qui est le plus pertinent]**, le type de trace (fichier ou lien), les XX premiers caractères de la note personnelle.
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste exhaustive de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - La liste des kits est affichée sur la page "Mon kit prêt à l'emploi"
     - Tous les kits disponibles pour l’apprenant sont affichés
