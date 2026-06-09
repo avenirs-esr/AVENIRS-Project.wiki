@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 09/06/2026 à 05:09:03*
+*Généré automatiquement le 09/06/2026 à 10:27:47*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 18
-- **totalUserStories:** 438
-- **linkedUserStories:** 339
+- **totalUserStories:** 439
+- **linkedUserStories:** 340
 - **orphanUserStories:** 99
 
 ## 🚀 Epics et User Stories
@@ -451,20 +451,21 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
 
-**État:** OPEN | **User Stories:** 11 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter le contenu éditable d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Supprimer la valorisation d’une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Ajouter un élément dans un kit depuis la page de détail d’un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): xxx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Consulter la liste exhaustive de mes kits - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ## ❓ User Stories sans Epic
