@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 09/06/2026 à 11:21:22*
+*Généré automatiquement le 09/06/2026 à 14:57:35*
 
 ## 📈 Statistiques
 
@@ -200,7 +200,7 @@
     - Le téléchargement s’effectue sans rechargement complet de la page
     - Si le téléchargement échoue, un message d’erreur explicite est affiché indiquant :
     - Aucun impact n’est appliqué au document joint en cas d’échec du téléchargement
-- [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#865](https://github.com/avenirs-esr/AVENIRS-Project/issues/865): Télécharger une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - l’action “Télécharger ma trace” n’est possible que si la trace est enregistrée et comporte une pièce jointe fichier téléchargeable
     - si la trace ne comporte pas de pièce jointe fichier, l’action “Télécharger ma trace” est absente.
@@ -403,7 +403,7 @@
   - **🔍️ Règles de gestion:**
     - la période est composée d'une date de début et d'une date de fin
     - le format des dates est le suivant : "JJ/MM/AAAA"
-- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Ma compétence déclarée"
     - Une catégorie est affichée si au moins un élément a été associé
@@ -1451,7 +1451,7 @@
     - un contrôle sur le fait que l'élément renseigné est bien de type "lien" est effectué.
     - si ce n'est pas un lien, le message d'erreur "Lien non valide"
     - Lors du passage en mode modification, un statut visuel "modification en cours" est affiché afin d’indiquer à l’apprenant que l’expérience est en cours d’édition.
-- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1088](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088): Consulter les éléments associés d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le sélecteur est, par défaut, sur "Mon expérience déclarée"
     - Une catégorie est affichée si au moins un élément a été associé
@@ -1552,7 +1552,7 @@
     - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne.
     - lorsqu'un élément est sélectionné dans chaque liste, ce dernier se range dans la zone de sélection. L'apprenant peut désélectionner un élément à tout moment depuis cette zone.
     - l'apprenant peut sélectionner autant d'éléments, toute catégorie confondue, qu'il le souhaite.
-- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Champ texte libre de 4000 caractères espaces compris
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
