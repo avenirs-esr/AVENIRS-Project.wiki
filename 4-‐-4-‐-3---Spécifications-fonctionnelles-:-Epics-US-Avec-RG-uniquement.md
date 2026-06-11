@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 10/06/2026 à 05:21:53*
+*Généré automatiquement le 11/06/2026 à 05:51:24*
 
 ## 📈 Statistiques
 
@@ -697,9 +697,10 @@
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Un bouton "Ajouter un document" permet d’ouvrir un sélecteur de fichiers
     - Les formats autorisés sont : PDF, DOC, DOCX, ODT, JPG, PNG
-    - La taille maximale autorisée par fichier est de 10 Mo
+    - La taille maximale autorisée par fichier Texte est de 10 Mo et par fichier Image, 5 Mo
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du document n'est pas accepté"
-    - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée de 10 Mo"
+    - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée"
+    - Seul l'auteur de l'activité peut effectuer cette action
     - Un champ permet de renseigner une URL
     - Si aucun lien ou document n'est ajouté la section n'apparait pas côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, les documents et liens utiles sont sauvegardés
@@ -1585,6 +1586,7 @@
 
 - [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
+    - plus aucun tag n'est visible
     - La trace est retirée de la liste des contenus multimédia composant le Kit #1309
 - [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -1637,7 +1639,7 @@
   - **🔍️ Règles de gestion:**
     - Les traces sont rangées dans deux sections distinctes "associées" / "non associées"
     - A l'intérieur des sections les traces sont rangées par ordre antéchronologique de valorisation. Les valorisations les plus récentes sont en premier.
-    - Le titre, la date de création ou modification de la trace **[NB dans les maquettes on dirait que c'est la date d'ajout dans le kit, je ne sais pas si c'est ce qui est le plus pertinent]**, le type de trace (fichier ou lien), les XX premiers caractères de la note personnelle.
+    - Le titre, la date de création ou modification de la trace, le type de trace (fichier ou lien), les XX premiers caractères de la note personnelle.
 - [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - La liste des kits est affichée sur la page "Mon kit prêt à l'emploi"
