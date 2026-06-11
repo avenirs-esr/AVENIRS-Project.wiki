@@ -823,10 +823,15 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Consulter la page Mon "kit prêt à l'emploi"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | Sprint 14 | 📝 |  |
+| Apprenant | [Consulter le contenu multimédia composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | Sprint 14 | 📝 |  |
+| Apprenant | [Consulter le contenu textuel composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 14 | 📝 |  |
 | Apprenant | [Exporter mon kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 📝 |  |
 | Apprenant | [Supprimer la valorisation d’un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302) | Sprint 15 | 📝 |  |
+| Apprenant | [Supprimer une trace d'un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258) | Sprint 14 | 📝 |  |
 | Apprenant | [Valoriser un élément textuel (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306) | Sprint 15 | 📝 |  |
 | Apprenant | [Valoriser une expérience déclarée dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | 📝 |  |
 | Apprenant | [xx kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 📝 |  |
 | Apprenant | [xx kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 📝 |  |
 | Apprenant | [xxx kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | 📝 |  |
