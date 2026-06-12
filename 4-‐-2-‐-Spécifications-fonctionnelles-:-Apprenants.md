@@ -258,7 +258,7 @@ _A rédiger_
 | Apprenant | [Ajouter un écrit réflexif à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/217) | — | 📝 |  |
 | Apprenant | [Ajouter une activité à ma bibliothèque d’activités dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1018) | — | 📝 |  |
 | Apprenant | [Ajouter une description à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/214) | — | 📝 |  |
-| Apprenant | [Ajouter une période de réalisation personnelle lors de l'inscription à une activité dans Construire mon projet de vie](https://github.com/avenirs-esr/AVENIRS-Project/issues/1036) | Sprint 10 | 🏁 |  |
+| Apprenant | [Ajouter une période de réalisation personnelle lors de l'inscription à une activité dans Construire mon projet de vie](https://github.com/avenirs-esr/AVENIRS-Project/issues/1036) | Sprint 10 | 📝 |  |
 | Apprenant | [Associer des apprentissages principaux à une SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/219) | — | 📝 |  |
 | Apprenant | [Associer des compétences à une SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/218) | — | 📝 |  |
 | Apprenant | [Associer une compétence déclarée depuis le détail de son activité](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100) | Sprint 11 | 🏁 |  |
