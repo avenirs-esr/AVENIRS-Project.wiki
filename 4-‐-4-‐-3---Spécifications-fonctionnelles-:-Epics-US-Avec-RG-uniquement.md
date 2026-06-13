@@ -1,19 +1,19 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 12/06/2026 à 05:51:48*
+*Généré automatiquement le 13/06/2026 à 05:23:37*
 
 ## 📈 Statistiques
 
-- **totalEpics:** 18
-- **totalUserStories:** 439
-- **linkedUserStories:** 340
-- **orphanUserStories:** 99
+- **totalEpics:** 21
+- **totalUserStories:** 489
+- **linkedUserStories:** 364
+- **orphanUserStories:** 125
 
 ## 🚀 Epics et User Stories
 
-### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): Gestion du profil
+### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): [EPIC][MVP] Gestion du profil
 
-**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 21 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -97,10 +97,17 @@
     - Au clic sur "Annuler", la photo est conservée
     - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
     - Au clic sur "Quitter", un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
+- [#1719](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719): [EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître" - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le bouton "Modifier" est renommé "Modifier mon profil"
+    - Le bouton conserve le même comportement fonctionnel que précédemment
+    - Au clic sur "Modifier ma bio", le drawer de modification du profil (#121) s’ouvre
+    - Le changement concerne uniquement le libellé du bouton
+    - Les autres fonctionnalités de modification du profil restent inchangées
 
-### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): Gestion des traces et des documents
+### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 48 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 51 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -379,8 +386,21 @@
     - La date et l’heure de l’action sont enregistrées
     - Les données d’historique sont consultables par l'administrateur national
     - Les informations sont exploitables à des fins d’analyse technique ou de débug
+- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - l'étudiant ne peut supprimer une trace qui est associée à une activité ayant le statut "Soumise" ou "Terminée"
+    - les traces associées à une activité ayant le statut "soumise" ou "terminée" ne sont pas sélectionnables
+- [#1643](https://github.com/avenirs-esr/AVENIRS-Project/issues/1643): [Evol#405#406]: Déclarer l'auteur de la trace - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L'utilisateur peut accéder à la déclaration avec 3 options : "Cette trace est issue d'une production : personnelle / collective (j'y ai contribué) / d'un tiers (témoignage, recommandation, etc.)"
+    - Les options sont exclusives (une seule des trois peut être choisie à la fois)
+    - Le choix est obligatoire : l'enregistrement de la trace ne peut se faire car le bouton "enregistré" est désactivé
+- [#627](https://github.com/avenirs-esr/AVENIRS-Project/issues/627): Agrandissement des cards "traces" - *N/A* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - les traces associées sont classées par ordre antéchronologique, en fonction de leur date de dernière modification.
+    - les traces non associées sont classées par ordre antéchronologique, en fonction de leur date de dernière modification.
 
-### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): Gestion des compétences
+### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences
 
 **État:** OPEN | **User Stories:** 56 | **Règles de gestion:** 0
 
@@ -445,9 +465,9 @@
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
-### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): Gestion des Activités
+### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 88 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 90 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -619,13 +639,6 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
-- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "faire une demande de feedback" #1098
-    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
-    - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
-    - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
-    - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
 - [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : trace
@@ -705,13 +718,6 @@
     - Si aucun lien ou document n'est ajouté la section n'apparait pas côté apprenant
     - Au clic sur l’action d’enregistrement de l’activité, les documents et liens utiles sont sauvegardés
     - Après enregistrement, ils sont visibles dans la version publiée de l’activité
-- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la demande de feedback présentant l'explication ci après "Lorsque le paramètre est désactivé, les apprenants ne peuvent pas demander de feedback sur leur activité en passant par COFOLIO"
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut l'option est activée.
-    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
-    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
-    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Contexte(s) de réalisation conseillé(s)" est affichée dans le formulaire de création dans les deux onglets.
@@ -802,14 +808,6 @@
     - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
     - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
-    - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
-    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
-    - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
-    - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
-    - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
 - [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre permet de sélectionner les utilisateurs STAFF autorisés à modifier l’activité
@@ -852,23 +850,53 @@
     - Le nombre d'association va de 1 à 10
     - Si le staff n'a pas autorisé l'association de traces alors la zone "Limite d'association" n'apparait pas
     - L'information s'affiche comme suit : "Mes traces associées [(nombre de traces associées par l'apprenant/nombre de traces associées possible)]
-- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
+- [#1512](https://github.com/avenirs-esr/AVENIRS-Project/issues/1512): Publier une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback, il peut cliquer sur "Mettre à jour ma demande de feedback"
-    - Le message affiché est : "Demande de feedback envoyée le xx/xx/xxxx. Vous pouvez mettre à jour votre demande, ceci ne constitue pas une nouvelle itération."
-    - La mise à jour transmet les éléments dans leur nouvel état
-    - Une mise à jour ne constitue pas une nouvelle itération
-    - Une mise à jour n'a pas d'effet sur le compteur
-    - Si la demande a déjà été ouverte par le staff, le bouton "Mettre à jour ma demande de feedback" est désactivé
-    - Le message affiché est : "Votre demande est en cours de traitement"
-    - L'apprenant doit attendre que le staff termine le feedback pour soumettre une nouvelle demande de feedback
-    - Si la demande est ouverte par le staff pendant la modification des éléments par l'apprenant, un message d'erreur s'affiche au moment de l'envoi : "Mise à jour impossible, votre demande est désormais en cours de traitement"
-    - Les éléments modifiés sont conservés
-    - L'utilisateur peut cliquer sur "Annuler" pour quitter le mode modification
+    - le bouton "publier" est  par défaut actif
+    - l'enregistrement lors qu'il est en cours désactive temporairement le bouton de publication
+    - Un contrôle automatique est opéré afin de vérifier que les champs ci-après sont renseignés : Titre, Extrait #1148,
+    - Si au moins l'un des champs est laissé vide un message d'erreur apparait en rouge "Veuillez renseigner un titre et un extrait pour publier l'activité"
+    - un message de confirmation apparaît "Êtes-vous certain(e) de vouloir publier votre activité ? Cette action la rendra accessible à tous les étudiants de COFOLIO et permettra leur inscription immédiate."
+    - au clic sur "confirmer" l'activité est publiée et disponible dans la bibliothèque des activités côté staff et côté apprenant #1450 #959
+    - au clic sur "annuler" il reste sur l'entrée sélecteur "préparer la publication"
+- [#1529](https://github.com/avenirs-esr/AVENIRS-Project/issues/1529): Consulter l'extrait du catalogue - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Depuis la bibliothèque des activités nationales, le staff peut sélectionner une activité
+    - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
+    - Par défaut, l'entrée dans l'activité s'effectue sur le "contenu de l'activité"
+    - si l'une des informations n'a pas été complétée, elle rien est affiché.
+- [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité nationale publiée - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le staff accède à un sélecteur avec d'un côté le "Contenu de l'activité", " L'extrait du catalogue" et "les chiffres clés".
+    - Ces chiffres sont calculés sur une période donnée (il s'agit d'un paramètre), en MVP ces chiffres sont sur l'année universitaire en cours
+    - le chiffre correspond au nombre de chargement de l'activité pour obtenir son détail
+    - le chiffre correspond au nombre d'apprenants actuellement inscrits à l'activité (un apprenant qui s'inscrit puis se désinscrit n'est donc pas comptabilisé) #979
+    - le chiffre correspond au nombre d'apprenant ayant cliqué sur "me désinscrire" #973 dans les 30 jours précédents la date du jour réel.
+- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le staff accède à un sélecteur avec d'un côté le "Contenu de l'activité", " L'extrait du catalogue" et "les chiffres clés".
+    - Ces chiffres sont calculés sur une période donnée (il s'agit d'un paramètre), en MVP ces chiffres sont sur l'année universitaire en cours
+    - le nombre affiché correspond au nombre d'apprenants inscrits à une activité n'ayant pas ouvert l'activité depuis 30 jours ou plus.
+    - au clic sur "voir le détail" le staff peut consulter la liste des nom et prénoms des utilisateurs inactifs avec la date d'inscription
+- [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le staff accède à la section située après la consigne de l'activité.
+    - le titre de la section reprend le nombre total d'éléments présents
+    - Les éléments sont listés dans l’ordre d’ajout
+    - les documents et liens ajoutés #1149 lors de la création ou modification de l'activité sont visibles
+    - Au clic sur un document l'utilisateur lance le téléchargement du document
+    - L'utilisateur peut consulter le titre et le type d'élément joint (type : fichier ou lien)
+- [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un document ou lien d'une activité publiée ou non publiée - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la ressource est conservée.
+    - Au clic sur "Confirmer", la ressource est supprimée définitivement.
+- [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - ce champ correspond à la consigne de l'activité rédigé par le staff. #1157
 
-### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): Construire son projet de vie
+### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 64 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 66 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1370,10 +1398,35 @@
 - [#558](https://github.com/avenirs-esr/AVENIRS-Project/issues/558): Renseigner mes axes d'amélioration - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les axes d'amélioration sont rangés dans l'ordre de modification (les plus récents sont en premier)
+- [#555](https://github.com/avenirs-esr/AVENIRS-Project/issues/555): Valoriser un élément sur le CV - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Toutes les compétences doivent pouvoir être mise en avant dans le CV (celles des formations terminées et en cours et celles déclarées)
+    - Elles sont valorisées dans des catégories distinctes dans le CV "compétences académiques" et "autres compétences"
+    - A l'intérieur de ces catégories elles sont rangées par ordre alphabétique
+    - les expériences sont valorisées dans des catégories distinctes dans le CV "expériences académiques" et "mes expériences personnelles et professionnelles"
+    - par défaut les expériences académiques arrivent après les expériences professionnelles et personnelles
+    - a l'intérieur des catégories les expériences sont rangées par ordre antéchronologique
+    - les formations sont valorisées dans des catégories distinctes dans le CV (à vérifier avec le métier)
+    - a l'intérieur des catégories les formations sont rangées par ordre antéchronologique
+    - Les centres d'intérêt sont valorisés dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "centres d'intérêt"
+    - ils sont classés par ordre alphabétique
+    - Les valeurs sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Mes valeurs"
+    - elles sont classées par ordre alphabétique
+    - Les motivations sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Mes motivations"
+    - elles sont classées par ordre alphabétique
+    - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
+    - elles sont classées par ordre alphabétique
+- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l’expérience déclarée possède une date de début et une date de fin, la période s’affiche au format "MM/AAAA - MM/AAAA"
+    - La période est affichée dans la card de l’expérience déclarée
+    - Si l’expérience déclarée est renseignée comme "en cours", un badge/tag "En cours" est affiché dans la card
+    - Le badge/tag remplace l’affichage de la date de fin
+    - Les expériences déclarées restent rangées dans un ordre antéchronologique puis alphabétique conformément à l’US #659
 
-### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): Eléments communs (plateforme)
+### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1390,8 +1443,19 @@
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le logo Cofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
+- [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - par défaut les notifications sont désactivées avec le message "Pour recevoir des notifications, veuillez activer le paramètre ci-dessous." affiché.
+    - quand les notifications sont activées le message : "Vous recevrez une notification dans le cas suivant :
+- [#1715](https://github.com/avenirs-esr/AVENIRS-Project/issues/1715): [EVOL] Enlever la flèche de retour arrière à côté du fil d'ariane - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La flèche de retour arrière est supprimée des pages concernées
+    - Le fil d’Ariane reste affiché et utilisable pour naviguer
+    - Le fil d’Ariane permet de revenir aux niveaux précédents lorsqu’ils sont accessibles
+    - Les menus de navigation latéraux restent accessibles et cohérents avec la page affichée
+    - Les changements de vue dans une side navigation doivent être correctement reflétés dans le fil d’Ariane
 
-### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): Gestion des expériences
+### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
 **État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
 
@@ -1493,7 +1557,7 @@
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
-### ✨ Epic [#574](https://github.com/avenirs-esr/AVENIRS-Project/issues/574): Gestion des formations
+### ✨ Epic [#574](https://github.com/avenirs-esr/AVENIRS-Project/issues/574): [EPIC][MVP] Gestion des formations
 
 **État:** OPEN | **User Stories:** 9 | **Règles de gestion:** 0
 
@@ -1531,7 +1595,7 @@
     - L'étudiant peut sélectionner plusieurs expériences à associer
     - Les expériences sont classées par section (mes expérience vérifiées et mes expériences déclarées) et par ordre alphabétique
 
-### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): Gestion des compétences déclarées
+### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): [EPIC][MVP] Gestion des compétences déclarées
 
 **État:** OPEN | **User Stories:** 7 | **Règles de gestion:** 0
 
@@ -1578,7 +1642,7 @@
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, l'association la plus récente à la plus ancienne.
 
-### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): Gestion des kits
+### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): [EPIC][V1] Gestion des kits
 
 **État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
 
@@ -1653,6 +1717,73 @@
     - Au clic sur une expérience non sélectionnée, celle-ci est ajoutée au kit
     - L’état visuel de l’expérience change pour indiquer qu’elle est sélectionnée (case cochée)
     - L’expérience apparaît dans la section correspondante du kit
+
+### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
+
+**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "faire une demande de feedback" #1098
+    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
+    - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
+    - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
+    - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
+- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié à la demande de feedback présentant l'explication ci après "Lorsque le paramètre est désactivé, les apprenants ne peuvent pas demander de feedback sur leur activité en passant par COFOLIO"
+    - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut l'option est activée.
+    - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
+    - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
+    - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
+    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
+    - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
+    - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
+    - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
+- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback, il peut cliquer sur "Mettre à jour ma demande de feedback"
+    - Le message affiché est : "Demande de feedback envoyée le xx/xx/xxxx. Vous pouvez mettre à jour votre demande, ceci ne constitue pas une nouvelle itération."
+    - La mise à jour transmet les éléments dans leur nouvel état
+    - Une mise à jour ne constitue pas une nouvelle itération
+    - Une mise à jour n'a pas d'effet sur le compteur
+    - Si la demande a déjà été ouverte par le staff, le bouton "Mettre à jour ma demande de feedback" est désactivé
+    - Le message affiché est : "Votre demande est en cours de traitement"
+    - L'apprenant doit attendre que le staff termine le feedback pour soumettre une nouvelle demande de feedback
+    - Si la demande est ouverte par le staff pendant la modification des éléments par l'apprenant, un message d'erreur s'affiche au moment de l'envoi : "Mise à jour impossible, votre demande est désormais en cours de traitement"
+    - Les éléments modifiés sont conservés
+    - L'utilisateur peut cliquer sur "Annuler" pour quitter le mode modification
+- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la demande de feedback constitue un partage des éléments en l'état
+    - l'envoi d'une demande constitue une itération
+    - Si une demande de feedback est en cours de traitement, le bouton "Faire une demande de feedback" est désactivé
+    - Le message affiché est : "Votre demande est en cours de traitement"
+    - L'apprenant doit attendre que le staff termine le feedback pour soumettre une nouvelle demande de feedback
+    - Si l'apprenant a atteint la limite maximale autorisée #1675, le bouton "Faire une demande de feedback" est désactivé
+    - Le message affiché est : "Vous avez atteint le nombre maximal de demande autorisé"
+- [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Par défaut, les demandes de feedbacks sont classées par ordre chronologique selon la date de demande de feedback. Puis un deuxième tri permet de classer les demandes ayant reçu un retour à la suite de celles en attente d'un retour (nouvelle et non traitée)
+- [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
+- [#1652](https://github.com/avenirs-esr/AVENIRS-Project/issues/1652): Être notifié en cas de demande de feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La nouvelle notification est visible au refresh automatique de la fonctionnalité "notification" (MVP) - refresh automatique toutes les 5 minutes
+    - Le nombre de nouvelle notification entre deux refresh est affiché avant le clic sur la fonctionnalité "notification"
+    - Chaque demande de feedback fait l'objet d'une notification
+    - Les demandes de feedback sont classées par ordre antéchronologique
+    - s'il n'y a aucune notification un message, indique : "Aucune notification - Vous recevrez une notification dans le cas suivant : un apprenant vous enverra une demande de feedback"
+    - depuis la notification il peut accéder au détail de la demande de feedback #1656 ; elle est alors considérée comme "lue".
+    - une notification qui est affichée et non cliquée est considérée comme "consultée" ; elle n'est  plus comptabilisée dans le titre de la section
+    - une notification qui est cliquée est considérée comme "lue" ; elle n'est  plus comptabilisée dans le titre de la section
 
 ## ❓ User Stories sans Epic
 
@@ -1791,11 +1922,122 @@
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
     - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
-- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (OPEN)
+- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
     - une fois le nombre maximal fixé l'apprenant ne pourra plus émettre de nouvelle demande.
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
+- [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Au clic sur "me connecter" l'utilisateur arrive sur la page d'accueil correspondant à son profil
+- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les demandes de feedbacks sont classées par ordre chronologique : les plus anciennes sont en premier.
+    - les demandes sont également triées grâce à des filtres prédéfinis : "Toutes", "Nouvelles", Non traitées", "Envoyées"
+    - les "Nouvelles" demandes constituent des demandes jamais ouvertes par l'utilisateur staff
+    - les "Non traitées" constituent des demandes ouvertes mais non "envoyées"
+    - la liste présente les 20 premières demandes, au delà une pagination est disponible.
+    - Elles sont rangées par ordre antéchronologique selon leur date de publication / mise à jour.
+- [#1654](https://github.com/avenirs-esr/AVENIRS-Project/issues/1654): Envoyer un feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le titre de l'espace est " Rédiger mon feedback - [Titre de l'activité]"
+    - Un compteur de caractères est disponible
+    - S'il atteint la limite de caractères un message lui indique "Veuillez limiter votre saisie à 2000 caractères"
+    - une fois envoyé le feedback rejoint l'historique des feedbacks #1672
+    - la demande de feedback passe de "non traitées" ou "nouvelle" à "envoyée"
+- [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
+    - la section est par défaut repliée
+    - le texte affiché correspond à la consigne renseignée lors de la création ou modification de l'activité #1157
+- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la demande de feedback passe alors de "Nouvelle" à "Non traitée"
+    - le titre de la section contient de façon dynamique le nombre d'éléments total associés à l'activité
+    - le staff à la possibilité de télécharger les traces de type fichier pour les consulter
+    - le staff à la possibilité de cliquer sur les traces de type lien pour les consulter
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La taille maximale autorisée par fichier est de 10 Mo
+- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - ils sont rangés par ordre antéchronologique
+- [#1673](https://github.com/avenirs-esr/AVENIRS-Project/issues/1673): Recevoir une demande de feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la demande de feedback constitue un partage des éléments en l'état
+    - chaque demande ou mise à jour de demande feedback créée un objet "demande de feedback" côté staff [A discuter en refinement : possibilité de reconsulter l'historique de l'écrit / des éléments associés - au moins les titres]
+    - si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback il peut "mettre à jour sa demande de feedback"
+    - une mise à jour ne constitue une nouvelle itération, elle n'a pas d'effet sur le compteur d'itération
+    - la demande de feedback est alors toujours considérée comme "nouvelle" mais au lieu d'indiquer "reçu le XX/XX/XXXX" il est indiqué "mis à jour le XX/XX/XXXX"
+- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): Supprimer un feedback de l'historique des feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le feedback est supprimé uniquement pour le staff
+    - une mention explicitant le fonctionnement est présente "les éléments sélectionnés seront supprimés de votre historique"
+- [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Tant que l'apprenant n'a pas consulté le feedback (#1096), le staff peut cliquer sur "Mettre à jour le feedback"
+    - Les modifications remplacent le contenu précédemment envoyé
+    - La mise à jour ne crée pas un nouveau feedback dans l'historique
+    - Une sauvegarde automatique est effectuée toutes les 5 secondes si une modification a été réalisée
+    - Si l'apprenant a consulté le feedback, l'action "Mettre à jour le feedback" n'est plus disponible
+    - Si l'apprenant a consulté le feedback, la partie "Mon feedback" est désactivée et par défaut le staff est sur la partie "Historique des feedbacks"
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
+    - La section "Groupe(s) cible(s)" est supprimée du menu latéral "Préparer la publication"
+- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les champs obligatoires pour publier une activité sont : Titre, Thématique, Consigne et Extrait
+    - Un contrôle automatique est effectué au clic sur "Publier"
+    - Si au moins un des champs obligatoires est vide, la publication est impossible
+    - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne et un extrait pour publier l’activité"
+    - Si tous les champs obligatoires sont complétés, la publication reste accessible selon le comportement défini dans l’US #1512
+- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Enregistrer pour plus tard" est disponible dans la page de création de l’activité
+    - L’activité enregistrée reste au statut brouillon
+    - Les champs "Titre" et "Thématique" sont obligatoires pour activer l’action "Enregistrer pour plus tard"
+    - Tant que le titre ou la thématique ne sont pas renseignés, le bouton "Enregistrer pour plus tard" est grisé
+    - Les autres sections de l’activité ne sont pas obligatoires pour enregistrer un brouillon
+    - Si le titre et la thématique sont renseignés, toutes les informations déjà saisies dans les autres sections sont sauvegardées
+- [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une activité publiée sans apprenants inscrits peut être modifiée
+    - Au clic sur "Modifier", le staff accède au formulaire de modification de l’activité
+    - Le statut publié de l’activité ne bloque pas la modification si aucun apprenant n’est inscrit
+    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation
+    - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
+    - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
+    - Les modifications sauvegardées sont prises en compte dans l’activité publiée
+    - Si le staff quitte sans attendre la sauvegarde automatique, les dernières modifications non sauvegardées ne sont pas prises en compte
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée avec inscrits - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une activité publiée avec au moins un apprenant inscrit peut être modifiée
+    - Au clic sur "Modifier", le staff accède au formulaire de modification de l’activité
+    - Le statut publié de l’activité ne bloque pas la modification
+    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation
+    - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées pour les futures inscriptions
+    - L’activité reste publiée et disponible côté apprenant
+    - Les apprenants déjà inscrits conservent la version de l’activité à laquelle ils se sont inscrits
+    - Les nouvelles modifications ne sont pas prises en compte dans les activités déjà associées aux apprenants inscrits
+    - Les modifications sont prises en compte uniquement pour les apprenants qui s’inscrivent après l’enregistrement des modifications
+    - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
+    - Les modifications sauvegardées sont disponibles pour les futures inscriptions
+    - L’enregistrement des modifications ne nécessite pas de nouvelle action de publication
+- [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée (sans impact sur leur version) - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une notification est créée pour chaque apprenant déjà inscrit à l’activité modifiée
+    - La notification est créée après enregistrement des modifications de l’activité par le staff
+    - La notification ne modifie pas la version de l’activité associée à l’apprenant
+    - La notification est visible dans la fonctionnalité "Notifications"
+    - Le fonctionnement d’affichage, de compteur, de lecture et de classement des notifications reprend celui défini dans l’US #1652
+    - La notification est classée par ordre antéchronologique avec les autres notifications
+    - La notification affiche le message : "L'activité [Nom de l'activité] a été mise à jour. Votre version de l'activité n'est pas modifiée"
+    - Le message précise que les modifications concernent uniquement les futures inscriptions
+    - La notification permet d’accéder à l’activité concernée
+    - Les apprenants déjà inscrits conservent la version de l’activité à laquelle ils se sont inscrits
+    - Les modifications apportées par le staff ne sont pas appliquées à leur activité en cours
+    - Aucune action n’est attendue de l’apprenant après consultation de la notification
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
