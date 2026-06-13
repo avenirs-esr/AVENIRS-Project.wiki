@@ -126,7 +126,7 @@ Attributs affichés d'une compétences ROME 4.0  :
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des niveaux de compétences APC et des compétences déclarées** 
 
 <!-- US_TABLE_START_4 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des compétences](https://github.com/avenirs-esr/AVENIRS-Project/issues/4)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des compétences](https://github.com/avenirs-esr/AVENIRS-Project/issues/4)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -247,12 +247,13 @@ _A rédiger_
 **Tableau récapitulatif des fonctionnalités fines relatives à la gestion des Activités de Mises en Situations (AMS)** 
 
 <!-- US_TABLE_START_6 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des Activités](https://github.com/avenirs-esr/AVENIRS-Project/issues/6)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des Activités](https://github.com/avenirs-esr/AVENIRS-Project/issues/6)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [[Evol#960] : Afficher un texte enrichi pour la description d'une activité](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431) | Sprint 11 | ✅ |  |
 | Apprenant | [Ajouter le logo de l’organisation d’accueil à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/216) | — | 📝 |  |
 | Apprenant | [Ajouter un document contractuel à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/215) | — | 📝 |  |
 | Apprenant | [Ajouter un écrit réflexif à ma SAP](https://github.com/avenirs-esr/AVENIRS-Project/issues/217) | — | 📝 |  |
@@ -277,7 +278,6 @@ _A rédiger_
 | Apprenant | [Consulter le détail du suivi d’activité par compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/204) | — | 📝 |  |
 | Apprenant | [Consulter le niveau de compétence associé à une AMS ](https://github.com/avenirs-esr/AVENIRS-Project/issues/22) | — | 📝 |  |
 | Apprenant | [Consulter le planning de mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/75) | — | 📝 |  |
-| Apprenant | [Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | 📝 |  |
 | Apprenant | [Consulter les compétences visées dans le cadre d'une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/357) | — | 📝 |  |
 | Apprenant | [Consulter les éléments associés à l’activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/203) | — | 📝 |  |
 | Apprenant | [Consulter les éléments associés à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/975) | Sprint 10 | ✅ |  |
@@ -285,6 +285,7 @@ _A rédiger_
 | Apprenant | [Consulter mes résultats depuis la page évaluation d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/206) | — | 📝 |  |
 | Apprenant | [Consulter toutes les activités disponibles dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/964) | — | 📝 |  |
 | Apprenant | [Démontrer ma compétence via la justification des résultats et de la démarche dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/27) | — | 📝 |  |
+| Apprenant | [Déposer une trace dans une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1095) | — | 📝 |  |
 | Apprenant | [Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/962) | — | 📝 |  |
 | Apprenant | [Filtrer mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/158) | — | 📝 |  |
 | Apprenant | [Gérer une sous activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/974) | — | 📝 |  |
@@ -292,7 +293,6 @@ _A rédiger_
 | Apprenant | [M'auto-évaluer dans une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/207) | — | 📝 |  |
 | Apprenant | [M'inscrire à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/979) | Sprint 9 | ✅ |  |
 | Apprenant | [Marquer une sous-activité comme terminée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022) | — | 📝 |  |
-| Apprenant | [Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676) | Sprint 13 | 📝 |  |
 | Apprenant | [Modifier les dates de début et fin d'une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/978) | Sprint 10 | 🏁 |  |
 | Apprenant | [Modifier une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/16) | — | 📝 |  |
 | Apprenant | [Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/977) | — | 📝 |  |
@@ -301,7 +301,6 @@ _A rédiger_
 | Apprenant | [Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/980) | Sprint 9 | 📝 |  |
 | Apprenant | [Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/958) | Sprint 9 | 📝 |  |
 | Apprenant | [Personnaliser la période d’affichage du planning des AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/264) | — | 📝 |  |
-| Apprenant | [Rechercher une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/160) | — | 📝 |  |
 | Apprenant | [Renseigner ma prise de recul de mon activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/981) | Sprint 10 | 📝 |  |
 | Apprenant | [Se désinscrire d'une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/973) | Sprint 9 | 📝 |  |
 | Apprenant | [Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101) | Sprint 10 | 📝 |  |
@@ -357,7 +356,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 
 
 <!-- US_TABLE_START_5 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des traces et des documents](https://github.com/avenirs-esr/AVENIRS-Project/issues/5)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des traces et des documents](https://github.com/avenirs-esr/AVENIRS-Project/issues/5)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -392,6 +391,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Modifier une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/15) | Sprint 5 | 🏁 |  |
 | Apprenant | [Rechercher une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/151) | Sprint 5 | ✅ |  |
 | Apprenant | [Rédiger un commentaire de trace dans une zone de texte dédiée](https://github.com/avenirs-esr/AVENIRS-Project/issues/404) | Sprint 3 | 🏁 |  |
+| Apprenant | [Supprimer une trace associée sur action utilisateur](https://github.com/avenirs-esr/AVENIRS-Project/issues/266) | Sprint 13 | ⏳ |  |
 | Apprenant | [Supprimer une trace non associée sur action utilisateur](https://github.com/avenirs-esr/AVENIRS-Project/issues/19) | Sprint 3 | ✅ |  |
 | Apprenant | [Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178) | Sprint 10 | ✅ |  |
 | Apprenant | [Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083) | Sprint 10 | ✅ |  |
@@ -639,16 +639,18 @@ Attributs d'une activités créée par utilisateur "student"
 ### US non rattachées à un tableau
 
 <!-- US_TABLE_START_3 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/3)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/3)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Accepter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1072) | — | 📝 |  |
 | Apprenant | [Accepter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184) | Sprint 14 | 📝 |  |
 | Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ✅ |  |
 | Apprenant | [Consulter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183) | Sprint 14 | 📝 |  |
 | Apprenant | [Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188) | Sprint 11 | ✅ |  |
+| Apprenant | [Impossibilité de modifier son nom et prénom par l'apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/867) | — | 📝 |  |
 | Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | 📝 |  |
 | Apprenant | [Modifier ma photo de profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/122) | Sprint 1 | 📝 |  |
 | Apprenant | [Modifier mon profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/96) | Sprint 3 | ✅ |  |
@@ -658,13 +660,14 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_3 -->
 
 <!-- US_TABLE_START_38 -->
-#### Tableau de fonctionnalités de l'épic : **[Construire son projet de vie](https://github.com/avenirs-esr/AVENIRS-Project/issues/38)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Construire son projet de vie](https://github.com/avenirs-esr/AVENIRS-Project/issues/38)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [[EVOL #543] Consulter le bilan réflexif d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190) | Sprint 11 | ✅ |  |
+| Apprenant | [[EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716) | Sprint 13 | 📝 |  |
 | Apprenant | [[EVOL#730]Prendre en compte tous les éléments d'une catégorie lors d'une suppression groupée depuis la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/876) | Sprint 8 | ✅ |  |
 | Apprenant | [Ajouter un élément dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/559) | Sprint 7 | 📝 |  |
 | Apprenant | [Ajouter une catégorie optionnelle dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/728) | Sprint 7 | ✅ |  |
@@ -714,7 +717,10 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Naviguer sur la page « Explorer mes futurs »](https://github.com/avenirs-esr/AVENIRS-Project/issues/889) | — | 📝 |  |
 | Apprenant | [Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/725) | — | 📝 |  |
 | Apprenant | [Rechercher une fiche futur possible](https://github.com/avenirs-esr/AVENIRS-Project/issues/892) | — | 📝 |  |
+| Apprenant | [Renseigner mes axes d'amélioration](https://github.com/avenirs-esr/AVENIRS-Project/issues/558) | — | 📝 |  |
+| Apprenant | [Renseigner mes points forts](https://github.com/avenirs-esr/AVENIRS-Project/issues/557) | — | 📝 |  |
 | Apprenant | [Renseigner Qui je suis : Mes motivations](https://github.com/avenirs-esr/AVENIRS-Project/issues/560) | — | 📝 |  |
+| Apprenant | [Renseigner Qui je suis : Mes souhaits géographiques](https://github.com/avenirs-esr/AVENIRS-Project/issues/563) | — | 📝 |  |
 | Apprenant | [Renseigner Qui je suis : Mes valeurs](https://github.com/avenirs-esr/AVENIRS-Project/issues/561) | — | 📝 |  |
 | Apprenant | [Supprimer un élément depuis la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/730) | Sprint 7 | ✅ |  |
 | Apprenant | [Supprimer une catégorie de la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/731) | Sprint 7 | ✅ |  |
@@ -724,7 +730,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
-#### Tableau de fonctionnalités de l'épic : **[Eléments communs (plateforme)](https://github.com/avenirs-esr/AVENIRS-Project/issues/67)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Eléments communs (plateforme)](https://github.com/avenirs-esr/AVENIRS-Project/issues/67)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -751,7 +757,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_71 -->
 
 <!-- US_TABLE_START_574 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des formations](https://github.com/avenirs-esr/AVENIRS-Project/issues/574)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -766,7 +772,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_574 -->
 
 <!-- US_TABLE_START_584 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/584)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/584)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -782,7 +788,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_584 -->
 
 <!-- US_TABLE_START_9 -->
-#### Tableau de fonctionnalités de l'épic : **[Edition et partage de synthèses](https://github.com/avenirs-esr/AVENIRS-Project/issues/9)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Edition et partage de synthèses](https://github.com/avenirs-esr/AVENIRS-Project/issues/9)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -793,7 +799,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_9 -->
 
 <!-- US_TABLE_START_573 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des compétences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/573)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des compétences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/573)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -817,7 +823,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_1 -->
 
 <!-- US_TABLE_START_1350 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][V1] Gestion des kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -838,7 +844,7 @@ Attributs d'une activités créée par utilisateur "student"
 <!-- US_TABLE_END_1350 -->
 
 <!-- US_TABLE_START_7 -->
-#### Tableau de fonctionnalités de l'épic : **[Gestion des pages libres](https://github.com/avenirs-esr/AVENIRS-Project/issues/7)**
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][V2] Gestion des pages libres](https://github.com/avenirs-esr/AVENIRS-Project/issues/7)**
 
 *Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
 
@@ -846,3 +852,25 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Supprimer une page libre](https://github.com/avenirs-esr/AVENIRS-Project/issues/626) | — | 📝 |  |
 <!-- US_TABLE_END_7 -->
+
+<!-- US_TABLE_START_1855 -->
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des feedback](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855)**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | 📝 |  |
+| Apprenant | [Faire une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098) | Sprint 13 | ⏳ |  |
+| Apprenant | [Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676) | Sprint 13 | 📝 |  |
+<!-- US_TABLE_END_1855 -->
+
+<!-- US_TABLE_START_1858 -->
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][V2] Gestion des Activités](https://github.com/avenirs-esr/AVENIRS-Project/issues/1858)**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Rechercher une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/160) | — | 📝 |  |
+<!-- US_TABLE_END_1858 -->
