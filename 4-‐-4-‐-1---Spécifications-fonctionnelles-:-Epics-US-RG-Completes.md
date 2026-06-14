@@ -1,10 +1,10 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 13/06/2026 à 05:22:27*
+*Généré automatiquement le 14/06/2026 à 05:51:14*
 
 ## 📈 Statistiques
 
-- **totalEpics:** 21
+- **totalEpics:** 22
 - **totalUserStories:** 489
 - **linkedUserStories:** 364
 - **orphanUserStories:** 125
@@ -2006,6 +2006,10 @@
 #### ⚡️ User Stories
 
 - [#160](https://github.com/avenirs-esr/AVENIRS-Project/issues/160): Rechercher une AMS - *Backlog (à relire)* (OPEN)
+
+### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
+
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ## ❓ User Stories sans Epic
 
