@@ -1,10 +1,10 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 13/06/2026 à 05:23:37*
+*Généré automatiquement le 14/06/2026 à 05:52:30*
 
 ## 📈 Statistiques
 
-- **totalEpics:** 21
+- **totalEpics:** 22
 - **totalUserStories:** 489
 - **linkedUserStories:** 364
 - **orphanUserStories:** 125
