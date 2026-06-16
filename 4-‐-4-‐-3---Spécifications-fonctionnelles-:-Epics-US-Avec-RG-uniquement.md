@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 15/06/2026 à 06:27:32*
+*Généré automatiquement le 16/06/2026 à 06:36:47*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 22
 - **totalUserStories:** 489
-- **linkedUserStories:** 364
-- **orphanUserStories:** 125
+- **linkedUserStories:** 372
+- **orphanUserStories:** 117
 
 ## 🚀 Epics et User Stories
 
@@ -1720,7 +1720,7 @@
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 16 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1746,6 +1746,19 @@
     - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
     - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
+- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations maximum"
+    - Si le nombre d'itérations possible est "infini", l'information s'affiche comme suit : "Aucune limite"
+    - Le nombre d'itération va de 1 à infini
+    - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
+    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
+    - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
+- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
+    - une fois le nombre maximal fixé l'apprenant ne pourra plus émettre de nouvelle demande.
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback, il peut cliquer sur "Mettre à jour ma demande de feedback"
@@ -1771,6 +1784,14 @@
 - [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut, les demandes de feedbacks sont classées par ordre chronologique selon la date de demande de feedback. Puis un deuxième tri permet de classer les demandes ayant reçu un retour à la suite de celles en attente d'un retour (nouvelle et non traitée)
+- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les demandes de feedbacks sont classées par ordre chronologique : les plus anciennes sont en premier.
+    - les demandes sont également triées grâce à des filtres prédéfinis : "Toutes", "Nouvelles", Non traitées", "Envoyées"
+    - les "Nouvelles" demandes constituent des demandes jamais ouvertes par l'utilisateur staff
+    - les "Non traitées" constituent des demandes ouvertes mais non "envoyées"
+    - la liste présente les 20 premières demandes, au delà une pagination est disponible.
+    - Elles sont rangées par ordre antéchronologique selon leur date de publication / mise à jour.
 - [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
@@ -1784,6 +1805,35 @@
     - depuis la notification il peut accéder au détail de la demande de feedback #1656 ; elle est alors considérée comme "lue".
     - une notification qui est affichée et non cliquée est considérée comme "consultée" ; elle n'est  plus comptabilisée dans le titre de la section
     - une notification qui est cliquée est considérée comme "lue" ; elle n'est  plus comptabilisée dans le titre de la section
+- [#1654](https://github.com/avenirs-esr/AVENIRS-Project/issues/1654): Envoyer un feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le titre de l'espace est " Rédiger mon feedback - [Titre de l'activité]"
+    - Un compteur de caractères est disponible
+    - S'il atteint la limite de caractères un message lui indique "Veuillez limiter votre saisie à 2000 caractères"
+    - une fois envoyé le feedback rejoint l'historique des feedbacks #1672
+    - la demande de feedback passe de "non traitées" ou "nouvelle" à "envoyée"
+- [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
+    - la section est par défaut repliée
+    - le texte affiché correspond à la consigne renseignée lors de la création ou modification de l'activité #1157
+- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *EPIC* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - la demande de feedback passe alors de "Nouvelle" à "Non traitée"
+    - le titre de la section contient de façon dynamique le nombre d'éléments total associés à l'activité
+    - le staff à la possibilité de télécharger les traces de type fichier pour les consulter
+    - le staff à la possibilité de cliquer sur les traces de type lien pour les consulter
+- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - ils sont rangés par ordre antéchronologique
+- [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Tant que l'apprenant n'a pas consulté le feedback (#1096), le staff peut cliquer sur "Mettre à jour le feedback"
+    - Les modifications remplacent le contenu précédemment envoyé
+    - La mise à jour ne crée pas un nouveau feedback dans l'historique
+    - Une sauvegarde automatique est effectuée toutes les 5 secondes si une modification a été réalisée
+    - Si l'apprenant a consulté le feedback, l'action "Mettre à jour le feedback" n'est plus disponible
+    - Si l'apprenant a consulté le feedback, la partie "Mon feedback" est désactivée et par défaut le staff est sur la partie "Historique des feedbacks"
 
 ## ❓ User Stories sans Epic
 
@@ -1914,54 +1964,12 @@
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : A l'instant"
-- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations maximum"
-    - Si le nombre d'itérations possible est "infini", l'information s'affiche comme suit : "Aucune limite"
-    - Le nombre d'itération va de 1 à infini
-    - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
-    - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
-    - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
-- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
-  - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
-    - une fois le nombre maximal fixé l'apprenant ne pourra plus émettre de nouvelle demande.
-    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "me connecter" l'utilisateur arrive sur la page d'accueil correspondant à son profil
-- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les demandes de feedbacks sont classées par ordre chronologique : les plus anciennes sont en premier.
-    - les demandes sont également triées grâce à des filtres prédéfinis : "Toutes", "Nouvelles", Non traitées", "Envoyées"
-    - les "Nouvelles" demandes constituent des demandes jamais ouvertes par l'utilisateur staff
-    - les "Non traitées" constituent des demandes ouvertes mais non "envoyées"
-    - la liste présente les 20 premières demandes, au delà une pagination est disponible.
-    - Elles sont rangées par ordre antéchronologique selon leur date de publication / mise à jour.
-- [#1654](https://github.com/avenirs-esr/AVENIRS-Project/issues/1654): Envoyer un feedback - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le titre de l'espace est " Rédiger mon feedback - [Titre de l'activité]"
-    - Un compteur de caractères est disponible
-    - S'il atteint la limite de caractères un message lui indique "Veuillez limiter votre saisie à 2000 caractères"
-    - une fois envoyé le feedback rejoint l'historique des feedbacks #1672
-    - la demande de feedback passe de "non traitées" ou "nouvelle" à "envoyée"
-- [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
-    - la section est par défaut repliée
-    - le texte affiché correspond à la consigne renseignée lors de la création ou modification de l'activité #1157
-- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - la demande de feedback passe alors de "Nouvelle" à "Non traitée"
-    - le titre de la section contient de façon dynamique le nombre d'éléments total associés à l'activité
-    - le staff à la possibilité de télécharger les traces de type fichier pour les consulter
-    - le staff à la possibilité de cliquer sur les traces de type lien pour les consulter
 - [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - La taille maximale autorisée par fichier est de 10 Mo
-- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - ils sont rangés par ordre antéchronologique
 - [#1673](https://github.com/avenirs-esr/AVENIRS-Project/issues/1673): Recevoir une demande de feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - la demande de feedback constitue un partage des éléments en l'état
@@ -1973,14 +1981,6 @@
   - **🔍️ Règles de gestion:**
     - le feedback est supprimé uniquement pour le staff
     - une mention explicitant le fonctionnement est présente "les éléments sélectionnés seront supprimés de votre historique"
-- [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Tant que l'apprenant n'a pas consulté le feedback (#1096), le staff peut cliquer sur "Mettre à jour le feedback"
-    - Les modifications remplacent le contenu précédemment envoyé
-    - La mise à jour ne crée pas un nouveau feedback dans l'historique
-    - Une sauvegarde automatique est effectuée toutes les 5 secondes si une modification a été réalisée
-    - Si l'apprenant a consulté le feedback, l'action "Mettre à jour le feedback" n'est plus disponible
-    - Si l'apprenant a consulté le feedback, la partie "Mon feedback" est désactivée et par défaut le staff est sur la partie "Historique des feedbacks"
 - [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
