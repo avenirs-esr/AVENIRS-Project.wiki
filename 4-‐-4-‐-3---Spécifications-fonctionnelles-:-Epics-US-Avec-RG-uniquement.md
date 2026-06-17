@@ -1,19 +1,19 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 16/06/2026 à 06:36:47*
+*Généré automatiquement le 17/06/2026 à 06:15:33*
 
 ## 📈 Statistiques
 
-- **totalEpics:** 22
+- **totalEpics:** 77
 - **totalUserStories:** 489
-- **linkedUserStories:** 372
-- **orphanUserStories:** 117
+- **linkedUserStories:** 337
+- **orphanUserStories:** 152
 
 ## 🚀 Epics et User Stories
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): [EPIC][MVP] Gestion du profil
 
-**État:** OPEN | **User Stories:** 21 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -63,14 +63,6 @@
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom, prénom ou adresse mail professionnelle doit passer par les services de gestion de l'établissement des données utilisateur (voir US #1188 )
-- [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’adresse mail personnelle est facultative
-    - L’adresse mail doit respecter un format valide
-    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué et un message s'affiche "Veuillez renseigner une adresse mail valide."
-    - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
-    - L’adresse mail personnelle mise à jour est affichée dans le profil
-    - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
 - [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Par défaut une icône de profil générique est affichée
@@ -400,7 +392,7 @@
     - les traces associées sont classées par ordre antéchronologique, en fonction de leur date de dernière modification.
     - les traces non associées sont classées par ordre antéchronologique, en fonction de leur date de dernière modification.
 
-### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences
+### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences de la formation
 
 **État:** OPEN | **User Stories:** 56 | **Règles de gestion:** 0
 
@@ -467,7 +459,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 90 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 70 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -493,15 +485,6 @@
     - L'apprenant ne peut pas saisir une date antérieure à la date à laquelle il s'inscrit
     - Au clic sur "Annuler", un message s'affiche : Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ?"
     - Au clic sur "Confirmer",  aucune redirection ne s'applique, l'apprenant reste sur la page de présentation de l'activité. Un message s'affiche "Vous êtes inscrit.e avec succès. Retrouvez cette activité dans votre bibliothèque d’activités."
-- [#205](https://github.com/avenirs-esr/AVENIRS-Project/issues/205): Consulter la page évaluation d’une AMS - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - si une des activités composant l’AMS est toujours en cours, alors le message suivant apparaît : “Activités en cours. L’évaluation finale de l’AMS n’est pas initiée.”
-    - si l’ensemble des activités composant l’AMS sont terminées et que période d'évaluation est ouverte, alors le message suivant apparaît : “Vous avez terminé les activités. L’évaluation finale de l’AMS est initiée.”
-    - la date butoir d’évaluation est définie dans les paramétrages enseignant d’une AMS #49.
-    - les critères d’évaluation de la compétence sont définis dans les paramétrages enseignant d’une compétence : cette information proviendra d'un autre SI (mais pourra également être renseignée à la main par un administrateur **US à créer ultérieurement**)
-- [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - si l'enseignant sélectionne une information comme étant "à compléter par l'étudiant" alors, du côté étudiant, la section correspondante sera vide et il pourra ajouter les niveaux de compétences qu'il pense être les bons.
 - [#958](https://github.com/avenirs-esr/AVENIRS-Project/issues/958): Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - 400 caractères maximum espace compris.
@@ -890,13 +873,14 @@
   - **🔍️ Règles de gestion:**
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la ressource est conservée.
     - Au clic sur "Confirmer", la ressource est supprimée définitivement.
+    - Si des apprenants sont inscrits un message d'alerte de modification est envoyée
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - ce champ correspond à la consigne de l'activité rédigé par le staff. #1157
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 66 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 60 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -906,14 +890,6 @@
     - l'option "non évaluée" agit pour les besoins de classement des éléments comme un niveau 0 **
     - L'ajout d'un intitulé est obligatoire pour chaque élément, l'enregistrement ne peut se faire si le champ est vide, un message d'erreur apparait demandant de renseigner l'élément
     - les éléments sont classés par ordre "d'importance" puis par ordre chronologique. (Les plus récents et les plus importants en premier)
-- [#544](https://github.com/avenirs-esr/AVENIRS-Project/issues/544): Consulter la liste exhaustive de mes formations vérifiées - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les formations vérifiées sont rangées dans un ordre chronologique. Les plus récentes (champs : date de début?) apparaissent en premier dans la liste.
-    - L'établissement / organisme de rattachement de la formation
-    - le statut de la formation : "en cours", "terminée"
-    - l'évaluation liée à la formation : champ texte alimenté avec une information reçue par le SI SCO ou le SI propriétaire ?
-    - le nombre d'expérience associée (expériences renseignées dans expériences vérifiées et associées à la formation manuellement par l'utilisateur)
-    - le nombre de compétence APC associée (compétences de l'onglet "les compétences de mes formations terminées et en cours)
 - [#84](https://github.com/avenirs-esr/AVENIRS-Project/issues/84): Consulter la liste exhaustive de mes compétences complémentaires - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - par défaut l'utilisateur arrive sur la liste des compétences visées par ses formations actuelles et passées
@@ -1357,27 +1333,11 @@
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et aucune modification n’est apportée à la fiche.
     - Au clic sur "Confirmer", la fiche est définitivement supprimée ainsi que l’ensemble de ses associations.
     - Après la suppression, un message de confirmation s’affiche indiquant :
-- [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les motivations sont rangées dans l'ordre de modification (les plus récentes sont en premier)
-    - L'utilisateur peut renseigner jusqu'à 15 (à vérifier avec le métier)
-- [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les valeurs sont rangées dans l'ordre de modification (les plus récentes sont en premier)
-    - L'utilisateur peut renseigner jusqu'à 15 valeur (à vérifier avec le métier)
 - [#563](https://github.com/avenirs-esr/AVENIRS-Project/issues/563): Renseigner Qui je suis : Mes souhaits géographiques - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les souhaits géographiques sont rangés dans l'ordre de modification (les plus récentes sont en premier)
     - tous les champs sont optionnels et peuvent être rempli comme le souhaite l'utilisateur
     - L'utilisateur peut renseigner jusqu'à 15 souhait géographique (à vérifier avec le métier)
-- [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le volet “Ma bio” est le seul élément de la section “Qui je suis” à présenter un comportement différent : aucune action n’est cliquable à l'intérieur de cette catégorie (voir US : Consulter ma bio récapitulative
-    - A l'intérieur des volets l’affichage se fait sous forme de cartes repliables : trois cartes sont visibles à l’ouverture, et une navigation permet d’afficher les trois suivants.
-    - Chaque volet comporte une flèche dans le coin supérieur droit permettant de replier ou déployer le contenu du volet.(vers bas quand la le volet est ouvert et vers la gauche quand le volet est replié.
-    - L’état d’un volet (ouvert ou replié) reste mémorisé tant que l’utilisateur reste sur la page.
-    - Un bouton “+ Ajouter une catégorie” est visible en dessous de la bio, à droite, sans interaction fonctionnelle dans cette US (voir US Ajouter une section à ma bio #728).
-    - Lorsqu’ils sont survolés par le curseur, les boutons “Modifier ma bio” et “+ Ajouter une catégorie” passent en surbrillance bleue pour signaler leur interactivité.
 - [#725](https://github.com/avenirs-esr/AVENIRS-Project/issues/725): Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis" - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une seule option est cliquable
@@ -1398,24 +1358,6 @@
 - [#558](https://github.com/avenirs-esr/AVENIRS-Project/issues/558): Renseigner mes axes d'amélioration - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les axes d'amélioration sont rangés dans l'ordre de modification (les plus récents sont en premier)
-- [#555](https://github.com/avenirs-esr/AVENIRS-Project/issues/555): Valoriser un élément sur le CV - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Toutes les compétences doivent pouvoir être mise en avant dans le CV (celles des formations terminées et en cours et celles déclarées)
-    - Elles sont valorisées dans des catégories distinctes dans le CV "compétences académiques" et "autres compétences"
-    - A l'intérieur de ces catégories elles sont rangées par ordre alphabétique
-    - les expériences sont valorisées dans des catégories distinctes dans le CV "expériences académiques" et "mes expériences personnelles et professionnelles"
-    - par défaut les expériences académiques arrivent après les expériences professionnelles et personnelles
-    - a l'intérieur des catégories les expériences sont rangées par ordre antéchronologique
-    - les formations sont valorisées dans des catégories distinctes dans le CV (à vérifier avec le métier)
-    - a l'intérieur des catégories les formations sont rangées par ordre antéchronologique
-    - Les centres d'intérêt sont valorisés dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "centres d'intérêt"
-    - ils sont classés par ordre alphabétique
-    - Les valeurs sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Mes valeurs"
-    - elles sont classées par ordre alphabétique
-    - Les motivations sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Mes motivations"
-    - elles sont classées par ordre alphabétique
-    - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
-    - elles sont classées par ordre alphabétique
 - [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Si l’expérience déclarée possède une date de début et une date de fin, la période s’affiche au format "MM/AAAA - MM/AAAA"
@@ -1426,7 +1368,7 @@
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 16 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1597,7 +1539,7 @@
 
 ### ✨ Epic [#573](https://github.com/avenirs-esr/AVENIRS-Project/issues/573): [EPIC][MVP] Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 7 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1686,37 +1628,72 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): xxx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les expériences valorisées sont affichées comme sélectionnées (case cochée)
-    - Au clic sur une expérience déjà sélectionnée, celle-ci est retirée du kit
-    - L’état visuel de l’expérience change pour indiquer qu’elle n’est plus sélectionnée (case décochée)
-    - L’expérience n’apparaît plus dans le kit
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+    - Un bouton de valorisation est disponible depuis le détail d'une compétence déclarée #543
+    - Le texte du bouton est : "Oui, je valorise cette compétence déclarée dans mon kit"
+    - Par défaut, le bouton de valorisation n'est pas activé
+    - Lorsqu'il active le bouton, la compétence déclarée rejoint la section "Mes compétences déclarées" du contenu textuel du kit #1304
+    - L'information que la compétence déclarée est valorisée dans le kit est visible depuis le détail de la compétence déclarée #543
+    - L'information que la compétence déclarée est valorisée dans le kit est visible depuis la liste exhaustive des compétences déclarées #84
+    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
+    - Lorsqu'il désactive le bouton, la compétence déclarée est retirée de la section "Mes compétences déclarées" du contenu textuel du kit #1304
+    - La compétence déclarée reste disponible dans la liste exhaustive des compétences déclarées #84
+    - La dévalorisation ne supprime pas la compétence déclarée
+    - Une compétence déclarée valorisée est affichée dans la section "Mes compétences déclarées" du contenu textuel du kit #1304
+    - Une compétence déclarée non valorisée n'est pas affichée dans la section "Mes compétences déclarées" du contenu textuel du kit #1304
+    - Les informations affichées correspondent aux informations renseignées dans la compétence déclarée #543
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Une action "Ajouter" est disponible dans le kit
-    - Au clic sur cette action, une interface de sélection des éléments s’ouvre
-    - Les éléments proposés correspondent aux données disponibles dans son Cofolio
-    - Les éléments sont organisés par type (mon profil, mes formations, mes expériences, mes compétences, me connaître)
-    - Chaque élément dispose d’une action permettant de le valoriser dans le kit
+    - Un bouton de valorisation est disponible depuis le détail d'une expérience déclarée professionnelle #239
+    - Le texte du bouton est : "Oui, je valorise cette expérience déclarée professionnelle dans mon kit"
+    - Par défaut, le bouton de valorisation n'est pas activé
+    - Le bouton concerne uniquement les expériences déclarées typées "professionnelle" #62
+    - Lorsqu'il active le bouton, l'expérience déclarée professionnelle rejoint la section "Mes expériences professionnelles" du contenu textuel du kit #1304
+    - L'information que l'expérience déclarée professionnelle est valorisée dans le kit est visible depuis le détail de l'expérience déclarée professionnelle #239
+    - L'information que l'expérience déclarée professionnelle est valorisée dans le kit est visible depuis la liste exhaustive des expériences déclarées #659
+    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
+    - Lorsqu'il désactive le bouton, l'expérience déclarée professionnelle est retirée de la section "Mes expériences professionnelles" du contenu textuel du kit #1304
+    - L'expérience déclarée professionnelle reste disponible dans la liste exhaustive des expériences déclarées #659
+    - La dévalorisation ne supprime pas l'expérience déclarée professionnelle
+    - Une expérience déclarée professionnelle valorisée est affichée dans la section "Mes expériences professionnelles" du contenu textuel du kit #1304
+    - Une expérience déclarée professionnelle non valorisée n'est pas affichée dans la section "Mes expériences professionnelles" du contenu textuel du kit #1304
+    - Les informations affichées correspondent aux informations renseignées dans l'expérience déclarée professionnelle #239
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les traces sont rangées dans deux sections distinctes "associées" / "non associées"
     - A l'intérieur des sections les traces sont rangées par ordre antéchronologique de valorisation. Les valorisations les plus récentes sont en premier.
     - Le titre, la date de création ou modification de la trace, le type de trace (fichier ou lien), les XX premiers caractères de la note personnelle.
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): xx kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - La liste des kits est affichée sur la page "Mon kit prêt à l'emploi"
-    - Tous les kits disponibles pour l’apprenant sont affichés
-    - Chaque kit est identifiable par un libellé
-    - Chaque kit est sélectionnable
-    - Au clic sur un kit, l’apprenant accède à la page de détail du kit
-- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser une expérience déclarée dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+    - Un bouton de valorisation est disponible depuis le détail d'une formation déclarée #799
+    - Le texte du bouton est : "Oui, je valorise cette formation déclarée dans mon kit"
+    - Par défaut, le bouton de valorisation n'est pas activé
+    - Lorsqu'il active le bouton, la formation déclarée rejoint la section "Formations" du contenu textuel du kit #1304
+    - L'information que la formation déclarée est valorisée dans le kit est visible depuis le détail de la formation déclarée #799
+    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
+    - Lorsqu'il désactive le bouton, la formation déclarée est retirée de la section "Formations" du contenu textuel du kit #1304
+    - La formation déclarée reste disponible dans la liste des formations déclarées #799
+    - La dévalorisation ne supprime pas la formation déclarée
+    - Une formation déclarée valorisée est affichée dans la section "Formations" du contenu textuel du kit #1304
+    - Une formation déclarée non valorisée n'est pas affichée dans la section "Formations" du contenu textuel du kit #1304
+    - Les informations affichées correspondent aux informations renseignées dans la formation déclarée #799
+- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les expériences affichées correspondent aux expériences déclarées de l’apprenant
-    - Au clic sur une expérience non sélectionnée, celle-ci est ajoutée au kit
-    - L’état visuel de l’expérience change pour indiquer qu’elle est sélectionnée (case cochée)
-    - L’expérience apparaît dans la section correspondante du kit
+    - Un bouton de valorisation est disponible depuis le détail d'une expérience déclarée personnelle #239
+    - Le texte du bouton est : "Oui, je valorise cette expérience déclarée personnelle dans mon kit"
+    - Par défaut, le bouton de valorisation n'est pas activé
+    - Le bouton concerne uniquement les expériences déclarées typées "personnelle" #655
+    - Lorsqu'il active le bouton, l'expérience déclarée personnelle rejoint la section "Autres expériences" du contenu textuel du kit #1304
+    - L'information que l'expérience déclarée personnelle est valorisée dans le kit est visible depuis le détail de l'expérience déclarée personnelle #239
+    - L'information que l'expérience déclarée personnelle est valorisée dans le kit est visible depuis la liste exhaustive des expériences déclarées #659
+    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
+    - Lorsqu'il désactive le bouton, l'expérience déclarée personnelle est retirée de la section "Autres expériences" du contenu textuel du kit #1304
+    - L'expérience déclarée personnelle reste disponible dans la liste exhaustive des expériences déclarées #659
+    - La dévalorisation ne supprime pas l'expérience déclarée personnelle
+    - Une expérience déclarée personnelle valorisée est affichée dans la section "Autres expériences" du contenu textuel du kit #1304
+    - Une expérience déclarée personnelle non valorisée n'est pas affichée dans la section "Autres expériences" du contenu textuel du kit #1304
+    - Les informations affichées correspondent aux informations renseignées dans l'expérience déclarée personnelle #239
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
@@ -1837,15 +1814,32 @@
 
 ## ❓ User Stories sans Epic
 
+- [#544](https://github.com/avenirs-esr/AVENIRS-Project/issues/544): Consulter la liste exhaustive de mes formations vérifiées - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les formations vérifiées sont rangées dans un ordre chronologique. Les plus récentes (champs : date de début?) apparaissent en premier dans la liste.
+    - L'établissement / organisme de rattachement de la formation
+    - le statut de la formation : "en cours", "terminée"
+    - l'évaluation liée à la formation : champ texte alimenté avec une information reçue par le SI SCO ou le SI propriétaire ?
+    - le nombre d'expérience associée (expériences renseignées dans expériences vérifiées et associées à la formation manuellement par l'utilisateur)
+    - le nombre de compétence APC associée (compétences de l'onglet "les compétences de mes formations terminées et en cours)
 - [#629](https://github.com/avenirs-esr/AVENIRS-Project/issues/629): Gérer ma formation vérifiée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L'espace d'import de la formation, le nom de la formation, l'établissement/l'organisme, la ville, le pays et le type de formation (APC/RNCP) ne sont pas modifiables.
     - si l'étudiant travaille en APC, sa formation vérifiée en APC ne pourra pas être supprimée.
     - si l'étudiant travaille en APC, sa formation vérifiée en APC ne pourra pas être supprimée.
+- [#205](https://github.com/avenirs-esr/AVENIRS-Project/issues/205): Consulter la page évaluation d’une AMS - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - si une des activités composant l’AMS est toujours en cours, alors le message suivant apparaît : “Activités en cours. L’évaluation finale de l’AMS n’est pas initiée.”
+    - si l’ensemble des activités composant l’AMS sont terminées et que période d'évaluation est ouverte, alors le message suivant apparaît : “Vous avez terminé les activités. L’évaluation finale de l’AMS est initiée.”
+    - la date butoir d’évaluation est définie dans les paramétrages enseignant d’une AMS #49.
+    - les critères d’évaluation de la compétence sont définis dans les paramétrages enseignant d’une compétence : cette information proviendra d'un autre SI (mais pourra également être renseignée à la main par un administrateur **US à créer ultérieurement**)
 - [#522](https://github.com/avenirs-esr/AVENIRS-Project/issues/522): [PROJET COFOLIO]: Créer des tableaux automatisés dans les spécifications fonctionnelles Profil Apprenant - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - pour un "profil" donné toutes les "US" rattachée à une "EPIC"  sont présentes dans la liste (colonne "US")
     - pour un "profil" donné toutes les "US" rattachées à une "US"  en dépendance avec une US de la "colonne US" sont présentes dans la liste (colonne "mise à jour")
+- [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - si l'enseignant sélectionne une information comme étant "à compléter par l'étudiant" alors, du côté étudiant, la section correspondante sera vide et il pourra ajouter les niveaux de compétences qu'il pense être les bons.
 - [#641](https://github.com/avenirs-esr/AVENIRS-Project/issues/641): Importer une formation vérifiée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le format des dates est le suivant "MM/AAAA".
@@ -1916,6 +1910,22 @@
     - Les rubriques correspondant aux informations principales de la fiche ne sont pas supprimables. Elles incluent :
     - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
+- [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les motivations sont rangées dans l'ordre de modification (les plus récentes sont en premier)
+    - L'utilisateur peut renseigner jusqu'à 15 (à vérifier avec le métier)
+- [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les valeurs sont rangées dans l'ordre de modification (les plus récentes sont en premier)
+    - L'utilisateur peut renseigner jusqu'à 15 valeur (à vérifier avec le métier)
+- [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le volet “Ma bio” est le seul élément de la section “Qui je suis” à présenter un comportement différent : aucune action n’est cliquable à l'intérieur de cette catégorie (voir US : Consulter ma bio récapitulative
+    - A l'intérieur des volets l’affichage se fait sous forme de cartes repliables : trois cartes sont visibles à l’ouverture, et une navigation permet d’afficher les trois suivants.
+    - Chaque volet comporte une flèche dans le coin supérieur droit permettant de replier ou déployer le contenu du volet.(vers bas quand la le volet est ouvert et vers la gauche quand le volet est replié.
+    - L’état d’un volet (ouvert ou replié) reste mémorisé tant que l’utilisateur reste sur la page.
+    - Un bouton “+ Ajouter une catégorie” est visible en dessous de la bio, à droite, sans interaction fonctionnelle dans cette US (voir US Ajouter une section à ma bio #728).
+    - Lorsqu’ils sont survolés par le curseur, les boutons “Modifier ma bio” et “+ Ajouter une catégorie” passent en surbrillance bleue pour signaler leur interactivité.
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
@@ -1924,6 +1934,14 @@
     - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Un compteur de caractères restants est affiché
     - Si la limite est dépassée, un message d’erreur s'affiche  "Veuillez limiter votre saisie à 400 caractères" et l’enregistrement est bloqué
+- [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L’adresse mail personnelle est facultative
+    - L’adresse mail doit respecter un format valide
+    - Si le format de l’adresse n’est pas valide, l’enregistrement est bloqué et un message s'affiche "Veuillez renseigner une adresse mail valide."
+    - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
+    - L’adresse mail personnelle mise à jour est affichée dans le profil
+    - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
 - [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
@@ -1964,6 +1982,24 @@
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : A l'instant"
+- [#555](https://github.com/avenirs-esr/AVENIRS-Project/issues/555): Valoriser un élément sur le CV - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Toutes les compétences doivent pouvoir être mise en avant dans le CV (celles des formations terminées et en cours et celles déclarées)
+    - Elles sont valorisées dans des catégories distinctes dans le CV "compétences académiques" et "autres compétences"
+    - A l'intérieur de ces catégories elles sont rangées par ordre alphabétique
+    - les expériences sont valorisées dans des catégories distinctes dans le CV "expériences académiques" et "mes expériences personnelles et professionnelles"
+    - par défaut les expériences académiques arrivent après les expériences professionnelles et personnelles
+    - a l'intérieur des catégories les expériences sont rangées par ordre antéchronologique
+    - les formations sont valorisées dans des catégories distinctes dans le CV (à vérifier avec le métier)
+    - a l'intérieur des catégories les formations sont rangées par ordre antéchronologique
+    - Les centres d'intérêt sont valorisés dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "centres d'intérêt"
+    - ils sont classés par ordre alphabétique
+    - Les valeurs sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Mes valeurs"
+    - elles sont classées par ordre alphabétique
+    - Les motivations sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Mes motivations"
+    - elles sont classées par ordre alphabétique
+    - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
+    - elles sont classées par ordre alphabétique
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "me connecter" l'utilisateur arrive sur la page d'accueil correspondant à son profil
@@ -2010,12 +2046,12 @@
     - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
     - Les modifications sauvegardées sont prises en compte dans l’activité publiée
     - Si le staff quitte sans attendre la sauvegarde automatique, les dernières modifications non sauvegardées ne sont pas prises en compte
-- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée avec inscrits - *N/A* (OPEN)
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une activité publiée avec au moins un apprenant inscrit peut être modifiée
     - Au clic sur "Modifier", le staff accède au formulaire de modification de l’activité
     - Le statut publié de l’activité ne bloque pas la modification
-    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation
+    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation (ajoute de documents, modification de texte...)
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées pour les futures inscriptions
     - L’activité reste publiée et disponible côté apprenant
     - Les apprenants déjà inscrits conservent la version de l’activité à laquelle ils se sont inscrits
