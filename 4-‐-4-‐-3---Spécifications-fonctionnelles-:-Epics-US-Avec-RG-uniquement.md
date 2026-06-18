@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 17/06/2026 à 06:15:33*
+*Généré automatiquement le 18/06/2026 à 05:59:07*
 
 ## 📈 Statistiques
 
@@ -1385,6 +1385,26 @@
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le logo Cofolio est affiché et permet de revenir à la page d’accueil depuis n’importe quel endroit de la plateforme
+- [#1423](https://github.com/avenirs-esr/AVENIRS-Project/issues/1423): Accessibilité - Garantir l'exploitabilité du MVP par tous les utilisateurs - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Tous les composants interactifs sont accessibles et utilisables au clavier.
+    - L'ordre de tabulation est cohérent avec l'ordre visuel de l'interface.
+    - Les indicateurs de focus sont visibles et perceptibles sur tous les éléments interactifs.
+    - Aucun piège clavier n'est présent dans les pages, modales ou composants.
+    - Les champs de formulaire possèdent un libellé accessible.
+    - Les messages d'erreur, d'information et de succès sont restitués aux technologies d'assistance.
+    - Les contenus dynamiques sont annoncés correctement lorsque nécessaire.
+    - Les images porteuses d'information disposent d'une alternative textuelle pertinente.
+    - Les pages utilisent une structure de titres cohérente.
+    - Les composants interactifs utilisent les éléments HTML natifs appropriés ou une alternative accessible équivalente.
+    - Les attributs ARIA nécessaires sont implémentés lorsque la sémantique native n'est pas suffisante.
+    - Les modales, menus, listes déroulantes et composants complexes respectent les comportements attendus par les technologies d'assistance.
+    - Les contrastes de couleurs respectent les seuils minimums recommandés par le RGAA.
+    - Les informations ne sont pas transmises uniquement par la couleur, la forme ou la position.
+    - Les contenus restent utilisables lors de l'agrandissement du texte et du zoom navigateur.
+    - Les composants développés pour le MVP respectent les règles d'accessibilité définies pour le projet.
+    - Aucune dette d'accessibilité connue ne nécessite une refonte majeure avant la mise en production des futures versions.
+    - Toute nouvelle fonctionnalité est vérifiée au regard des exigences d'accessibilité avant sa validation.
 - [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - par défaut les notifications sont désactivées avec le message "Pour recevoir des notifications, veuillez activer le paramètre ci-dessous." affiché.
