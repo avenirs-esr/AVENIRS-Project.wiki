@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 17/06/2026 à 06:14:48*
+*Généré automatiquement le 18/06/2026 à 05:58:24*
 
 ## 📈 Statistiques
 
@@ -343,7 +343,7 @@
 - [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (CLOSED)
 - [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1423](https://github.com/avenirs-esr/AVENIRS-Project/issues/1423): Accessibilité - *N/A* (OPEN)
+- [#1423](https://github.com/avenirs-esr/AVENIRS-Project/issues/1423): Accessibilité - Garantir l'exploitabilité du MVP par tous les utilisateurs - *N/A* (OPEN)
 - [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (OPEN)
 - [#1715](https://github.com/avenirs-esr/AVENIRS-Project/issues/1715): [EVOL] Enlever la flèche de retour arrière à côté du fil d'ariane - *N/A* (OPEN)
 - [#852](https://github.com/avenirs-esr/AVENIRS-Project/issues/852): [FE] Intégration de la carte mentale en VueFlow - *N/A* (CLOSED)
