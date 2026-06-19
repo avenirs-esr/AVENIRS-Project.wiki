@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 18/06/2026 à 05:58:24*
+*Généré automatiquement le 19/06/2026 à 06:23:22*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 77
 - **totalUserStories:** 489
-- **linkedUserStories:** 337
-- **orphanUserStories:** 152
+- **linkedUserStories:** 338
+- **orphanUserStories:** 151
 
 ## 🚀 Epics et User Stories
 
@@ -102,7 +102,7 @@
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences de la formation
 
-**État:** OPEN | **User Stories:** 56 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 55 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -159,7 +159,6 @@
 - [#531](https://github.com/avenirs-esr/AVENIRS-Project/issues/531): Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
 - [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
@@ -495,7 +494,11 @@
 
 ### ✨ Epic [#1868](https://github.com/avenirs-esr/AVENIRS-Project/issues/1868): [EPIC][V1] Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#1869](https://github.com/avenirs-esr/AVENIRS-Project/issues/1869): [EPIC][V1] Gestion des compétences de la formation
 
@@ -507,7 +510,11 @@
 
 ### ✨ Epic [#1871](https://github.com/avenirs-esr/AVENIRS-Project/issues/1871): [EPIC][V1] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
@@ -844,7 +851,6 @@
 - [#1357](https://github.com/avenirs-esr/AVENIRS-Project/issues/1357): Compresser une photo sur COFOLIO - *N/A* (OPEN)
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
 - [#1448](https://github.com/avenirs-esr/AVENIRS-Project/issues/1448): Naviguer dans la page de création de la publication d'une activité nationale - *N/A* (OPEN)
-- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
 - [#1673](https://github.com/avenirs-esr/AVENIRS-Project/issues/1673): Recevoir une demande de feedback - *N/A* (OPEN)
 - [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): Supprimer un feedback de l'historique des feedbacks - *N/A* (OPEN)
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
