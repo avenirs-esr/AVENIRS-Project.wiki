@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 18/06/2026 à 05:57:43*
+*Généré automatiquement le 19/06/2026 à 06:22:45*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 77
 - **totalUserStories:** 489
-- **linkedUserStories:** 337
-- **orphanUserStories:** 152
+- **linkedUserStories:** 338
+- **orphanUserStories:** 151
 
 ## 🚀 Epics et User Stories
 
@@ -425,7 +425,7 @@
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences de la formation
 
-**État:** OPEN | **User Stories:** 56 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 55 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -503,16 +503,6 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - le bouton "Associer..." donne accès à l'association d'une expérience déclarée
-    - dans la modale, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
-    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les expériences dont le libellé contient cette chaîne.
-    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
-    - l'apprenant peut sélectionner autant d'expériences qu'il le souhaite.
-    - lorsqu'une expérience est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
-    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'expériences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
-    - au clic sur "Associer les expériences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? [liste des expériences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] expériences. Retrouvez-les dans la catégorie “Mes expériences associées”." s'affiche.
 - [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
@@ -2038,7 +2028,20 @@
 
 ### ✨ Epic [#1868](https://github.com/avenirs-esr/AVENIRS-Project/issues/1868): [EPIC][V1] Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Associer..." donne accès à l'association d'une expérience déclarée
+    - dans la modale, la liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
+    - lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les expériences dont le libellé contient cette chaîne.
+    - dans la liste de recherche, l'intitulé de l'expérience s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage du référentiel.
+    - l'apprenant peut sélectionner autant d'expériences qu'il le souhaite.
+    - lorsqu'une expérience est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
+    - au clic sur "annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l’association d'expériences ? ". Lors de la confirmation, l'apprenant revient sur la page des éléments associés.
+    - au clic sur "Associer les expériences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? [liste des expériences sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] expériences. Retrouvez-les dans la catégorie “Mes expériences associées”." s'affiche.
 
 ### ✨ Epic [#1869](https://github.com/avenirs-esr/AVENIRS-Project/issues/1869): [EPIC][V1] Gestion des compétences de la formation
 
@@ -2050,7 +2053,13 @@
 
 ### ✨ Epic [#1871](https://github.com/avenirs-esr/AVENIRS-Project/issues/1871): [EPIC][V1] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La taille maximale autorisée par fichier est de 10 Mo
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
@@ -2554,9 +2563,6 @@
   - **🔍️ Règles de gestion:**
     - Au clic sur "me connecter" l'utilisateur arrive sur la page d'accueil correspondant à son profil
 - [#1448](https://github.com/avenirs-esr/AVENIRS-Project/issues/1448): Naviguer dans la page de création de la publication d'une activité nationale - *N/A* (OPEN)
-- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - La taille maximale autorisée par fichier est de 10 Mo
 - [#1673](https://github.com/avenirs-esr/AVENIRS-Project/issues/1673): Recevoir une demande de feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - la demande de feedback constitue un partage des éléments en l'état
