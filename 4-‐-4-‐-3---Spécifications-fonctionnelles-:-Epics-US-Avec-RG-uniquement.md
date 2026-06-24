@@ -1,19 +1,19 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 19/06/2026 à 06:24:04*
+*Généré automatiquement le 24/06/2026 à 05:07:25*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 77
-- **totalUserStories:** 489
-- **linkedUserStories:** 338
-- **orphanUserStories:** 151
+- **totalUserStories:** 488
+- **linkedUserStories:** 341
+- **orphanUserStories:** 147
 
 ## 🚀 Epics et User Stories
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): [EPIC][MVP] Gestion du profil
 
-**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 19 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -63,7 +63,7 @@
     - Les champs "Nom", "Prénom" et "adresse mail professionnelle" ne sont pas éditables
     - Les valeurs affichées correspondent aux informations d’identité du compte utilisateur
     - Toute modification du nom, prénom ou adresse mail professionnelle doit passer par les services de gestion de l'établissement des données utilisateur (voir US #1188 )
-- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Par défaut une icône de profil générique est affichée
     - Le STAFF peut cliquer sur "Ajouter une photo" pour charger une image depuis son appareil
@@ -76,7 +76,7 @@
     - Au clic sur "Annuler", la photo est conservée
     - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
     - Au clic sur "Quitter", un message s'affiche ""Souhaitez-vous abandonner la modification de votre profil ?"". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
-- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une image de couverture par défaut est affichée
     - Le STAFF peut cliquer sur "Ajouter une couverture" pour charger une image depuis son appareil
@@ -424,7 +424,7 @@
     - L'apprenant peut choisir d'ouvrir toutes les catégories pour avoir une visualisation globale
     - Les éléments des catégories sont affichés à la suite les uns des autres, la catégorie s'agrandit en fonction du nombre d'éléments présents.
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
     - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
@@ -449,7 +449,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 70 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 74 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -490,7 +490,7 @@
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de publication.
     - si une thématique ne contient aucune activité le message "Cette thématique ne contient pas encore d'activité" est affiché
     - si le texte dépasse les trois lignes, il est terminé par des points de suspension
-- [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le statut est "inscrit" à une activité s'il s'est inscrit à l'activité #979
     - le statut est "en cours" s'il commencé à rédiger une prise de recul #981
@@ -551,7 +551,7 @@
     - Au clic sur "Annuler", la fenêtre modale se ferme sans modification des dates existantes.
     - Les dates mises à jour sont affichées immédiatement dans la page de détail de l’activité.
     - La modification des dates n’altère pas le statut de l’activité.
-- [#980](https://github.com/avenirs-esr/AVENIRS-Project/issues/980): Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#980](https://github.com/avenirs-esr/AVENIRS-Project/issues/980): Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le menu est composé des thématiques ci-après
     - les activités sont rangées dans le même ordre que dans les listes exhaustives : les plus récemment publiées apparaissent en premier.
@@ -654,7 +654,7 @@
     - Au clic sur l'action d'enregistrement de l'activité, le titre est sauvegardé avec le reste des informations de l'activité
     - Après enregistrement, le titre saisi est affiché dans l'activité
     - Le titre est utilisé comme libellé principal de l'activité dans les listes et dans la page de présentation de l'activité
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un champ obligatoire de type liste déroulante intitulé "Thématique" est affiché
     - Par défaut la thématique présente est "Transverse"
@@ -747,7 +747,7 @@
     - L’apprenant ne peut pas déposer plus de traces que le nombre défini
     - Si la limite est atteinte, l’action permettant d’ajouter une trace n’est plus disponible ou est désactivée
     - Un message informatif indique que le nombre maximum de traces autorisées est atteint
-- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à l'association de traces est affiché dans le formulaire de création de l’activité
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut activé.
@@ -864,6 +864,39 @@
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la ressource est conservée.
     - Au clic sur "Confirmer", la ressource est supprimée définitivement.
     - Si des apprenants sont inscrits un message d'alerte de modification est envoyée
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
+    - La section "Groupe(s) cible(s)" est supprimée du menu latéral "Préparer la publication"
+- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les champs obligatoires pour publier une activité sont : Titre, Thématique, Consigne et Extrait
+    - Un contrôle automatique est effectué au clic sur "Publier"
+    - Si au moins un des champs obligatoires est vide, la publication est impossible
+    - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne et un extrait pour publier l’activité"
+    - Si tous les champs obligatoires sont complétés, la publication reste accessible selon le comportement défini dans l’US #1512
+- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Enregistrer pour plus tard" est disponible dans la page de création de l’activité
+    - L’activité enregistrée reste au statut brouillon
+    - Les champs "Titre" et "Thématique" sont obligatoires pour activer l’action "Enregistrer pour plus tard"
+    - Tant que le titre ou la thématique ne sont pas renseignés, le bouton "Enregistrer pour plus tard" est grisé
+    - Les autres sections de l’activité ne sont pas obligatoires pour enregistrer un brouillon
+    - Si le titre et la thématique sont renseignés, toutes les informations déjà saisies dans les autres sections sont sauvegardées
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une activité publiée avec au moins un apprenant inscrit peut être modifiée
+    - Au clic sur "Modifier", le staff accède au formulaire de modification de l’activité
+    - Le statut publié de l’activité ne bloque pas la modification
+    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation (ajoute de documents, modification de texte...)
+    - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées pour les futures inscriptions
+    - L’activité reste publiée et disponible côté apprenant
+    - Les apprenants déjà inscrits conservent la version de l’activité à laquelle ils se sont inscrits
+    - Les nouvelles modifications ne sont pas prises en compte dans les activités déjà associées aux apprenants inscrits
+    - Les modifications sont prises en compte uniquement pour les apprenants qui s’inscrivent après l’enregistrement des modifications
+    - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
+    - Les modifications sauvegardées sont disponibles pour les futures inscriptions
+    - L’enregistrement des modifications ne nécessite pas de nouvelle action de publication
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - ce champ correspond à la consigne de l'activité rédigé par le staff. #1157
@@ -874,7 +907,7 @@
 
 #### ⚡️ User Stories
 
-- [#559](https://github.com/avenirs-esr/AVENIRS-Project/issues/559): Ajouter un élément dans la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#559](https://github.com/avenirs-esr/AVENIRS-Project/issues/559): Ajouter un élément dans la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Par défaut lors de l'ajout d'un élément l'option "non évalué" est sélectionnée.
     - l'option "non évaluée" agit pour les besoins de classement des éléments comme un niveau 0 **
@@ -884,7 +917,7 @@
   - **🔍️ Règles de gestion:**
     - par défaut l'utilisateur arrive sur la liste des compétences visées par ses formations actuelles et passées
     - les compétences complémentaires sont rangées dans un ordre alphabétique en fonction de l'intitulé.
-- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *Done* (OPEN)
+- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Ces 3 catégories sont fixes et obligatoires, l'apprenant ne peut pas les supprimer
 - [#731](https://github.com/avenirs-esr/AVENIRS-Project/issues/731): Supprimer une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -911,7 +944,7 @@
     - Au clic sur "Confirmer", l’élément est supprimé et l’apprenant est redirigé vers la page Qui je suis
     - Au clic sur "Annuler", aucune action n’est effectuée et l’apprenant reste sur la page de détail
     - Un message de confirmation s’affiche : "Votre élément a été supprimé avec succès"
-- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le clic rend toutes les données de la page modifiables.
     - L'onglet "Gérer mon/ma [nom de l'élément]" change en "modification en cours"
@@ -932,7 +965,7 @@
   - **🔍️ Règles de gestion:**
     - Tous les champs sont en lecture seule dans cette US (voir US 729).
     - Les étoiles de degré d’importance sont affichées selon la valeur enregistrée mais non interactives.
-- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le nombre total d'associations référencées dans la compétence déclarée est affiché dans le libellé du titre comme suit : Mes associations (x)
 - [#556](https://github.com/avenirs-esr/AVENIRS-Project/issues/556): Consulter ma bio récapitulative dans "Me connaitre" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -1434,7 +1467,7 @@
   - **🔍️ Règles de gestion:**
     - les expériences sont rangées dans un ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste. (comme sur la liste exhaustive)
     - seul l'intitulé de l'élément s'affiche
-- [#659](https://github.com/avenirs-esr/AVENIRS-Project/issues/659): Consulter la liste exhaustive de mes expériences déclarées - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#659](https://github.com/avenirs-esr/AVENIRS-Project/issues/659): Consulter la liste exhaustive de mes expériences déclarées - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - les expériences déclarées sont rangées dans un ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste.
     - Si un de ces éléments n'est pas renseigné par l'étudiant alors il ne s'affiche pas dans la card.
@@ -1963,7 +1996,7 @@
     - L’état d’un volet (ouvert ou replié) reste mémorisé tant que l’utilisateur reste sur la page.
     - Un bouton “+ Ajouter une catégorie” est visible en dessous de la bio, à droite, sans interaction fonctionnelle dans cette US (voir US Ajouter une section à ma bio #728).
     - Lorsqu’ils sont survolés par le curseur, les boutons “Modifier ma bio” et “+ Ajouter une catégorie” passent en surbrillance bleue pour signaler leur interactivité.
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
     - Un texte par défaut "Rédiger ici un texte court qui permet d’avoir un aperçu de l’activé et donne envie de s’inscrire" s'affiche dans la zone éditable et est à supprimer par le staff.
@@ -2051,25 +2084,6 @@
   - **🔍️ Règles de gestion:**
     - le feedback est supprimé uniquement pour le staff
     - une mention explicitant le fonctionnement est présente "les éléments sélectionnés seront supprimés de votre historique"
-- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
-    - La section "Groupe(s) cible(s)" est supprimée du menu latéral "Préparer la publication"
-- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les champs obligatoires pour publier une activité sont : Titre, Thématique, Consigne et Extrait
-    - Un contrôle automatique est effectué au clic sur "Publier"
-    - Si au moins un des champs obligatoires est vide, la publication est impossible
-    - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne et un extrait pour publier l’activité"
-    - Si tous les champs obligatoires sont complétés, la publication reste accessible selon le comportement défini dans l’US #1512
-- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une action "Enregistrer pour plus tard" est disponible dans la page de création de l’activité
-    - L’activité enregistrée reste au statut brouillon
-    - Les champs "Titre" et "Thématique" sont obligatoires pour activer l’action "Enregistrer pour plus tard"
-    - Tant que le titre ou la thématique ne sont pas renseignés, le bouton "Enregistrer pour plus tard" est grisé
-    - Les autres sections de l’activité ne sont pas obligatoires pour enregistrer un brouillon
-    - Si le titre et la thématique sont renseignés, toutes les informations déjà saisies dans les autres sections sont sauvegardées
 - [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une activité publiée sans apprenants inscrits peut être modifiée
@@ -2080,20 +2094,6 @@
     - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
     - Les modifications sauvegardées sont prises en compte dans l’activité publiée
     - Si le staff quitte sans attendre la sauvegarde automatique, les dernières modifications non sauvegardées ne sont pas prises en compte
-- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une activité publiée avec au moins un apprenant inscrit peut être modifiée
-    - Au clic sur "Modifier", le staff accède au formulaire de modification de l’activité
-    - Le statut publié de l’activité ne bloque pas la modification
-    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation (ajoute de documents, modification de texte...)
-    - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées pour les futures inscriptions
-    - L’activité reste publiée et disponible côté apprenant
-    - Les apprenants déjà inscrits conservent la version de l’activité à laquelle ils se sont inscrits
-    - Les nouvelles modifications ne sont pas prises en compte dans les activités déjà associées aux apprenants inscrits
-    - Les modifications sont prises en compte uniquement pour les apprenants qui s’inscrivent après l’enregistrement des modifications
-    - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
-    - Les modifications sauvegardées sont disponibles pour les futures inscriptions
-    - L’enregistrement des modifications ne nécessite pas de nouvelle action de publication
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée (sans impact sur leur version) - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une notification est créée pour chaque apprenant déjà inscrit à l’activité modifiée
