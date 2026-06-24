@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 19/06/2026 à 06:23:22*
+*Généré automatiquement le 24/06/2026 à 05:06:44*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 77
-- **totalUserStories:** 489
-- **linkedUserStories:** 338
-- **orphanUserStories:** 151
+- **totalUserStories:** 488
+- **linkedUserStories:** 341
+- **orphanUserStories:** 147
 
 ## 🚀 Epics et User Stories
 
@@ -17,7 +17,7 @@
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): [EPIC][MVP] Gestion du profil
 
-**État:** OPEN | **User Stories:** 20 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 19 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -31,15 +31,14 @@
 - [#267](https://github.com/avenirs-esr/AVENIRS-Project/issues/267): Consultation du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
 - [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1072](https://github.com/avenirs-esr/AVENIRS-Project/issues/1072): Accepter les CGU - *Annulée* (OPEN)
 - [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Préparer la déconnexion de cofolio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1188](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188): Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1252](https://github.com/avenirs-esr/AVENIRS-Project/issues/1252): Empêcher la modification des éléments d'identité du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1261](https://github.com/avenirs-esr/AVENIRS-Project/issues/1261): Modifier la photo de profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#1262](https://github.com/avenirs-esr/AVENIRS-Project/issues/1262): Modifier la photo de couverture du profil STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1719](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719): [EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître" - *N/A* (OPEN)
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
@@ -112,7 +111,7 @@
 - [#155](https://github.com/avenirs-esr/AVENIRS-Project/issues/155): Filtrer mes compétences - *Done* (CLOSED)
 - [#156](https://github.com/avenirs-esr/AVENIRS-Project/issues/156): Trier mes compétences  - *Done* (OPEN)
 - [#633](https://github.com/avenirs-esr/AVENIRS-Project/issues/633): Trier mes formations vérifiées - *À Refiner (à corriger)* (OPEN)
-- [#17](https://github.com/avenirs-esr/AVENIRS-Project/issues/17): Supprimer une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#17](https://github.com/avenirs-esr/AVENIRS-Project/issues/17): Supprimer une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#64](https://github.com/avenirs-esr/AVENIRS-Project/issues/64): Filtrer mes compétences complémentaires - *À Refiner (à corriger)* (OPEN)
 - [#177](https://github.com/avenirs-esr/AVENIRS-Project/issues/177): Trier mes compétences complémentaires - *Backlog (à relire)* (OPEN)
 - [#71](https://github.com/avenirs-esr/AVENIRS-Project/issues/71): Widget "Les compétences visées par ma formation" - *Done* (CLOSED)
@@ -159,7 +158,7 @@
 - [#531](https://github.com/avenirs-esr/AVENIRS-Project/issues/531): Consulter la grille d’évaluation depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
 - [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#9](https://github.com/avenirs-esr/AVENIRS-Project/issues/9): [EPIC][MVP] Edition et partage de synthèses
@@ -176,7 +175,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 70 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 74 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -198,7 +197,7 @@
 - [#361](https://github.com/avenirs-esr/AVENIRS-Project/issues/361): Télécharger le contenu de son AMS - *À Refiner (à corriger)* (OPEN)
 - [#958](https://github.com/avenirs-esr/AVENIRS-Project/issues/958): Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#961](https://github.com/avenirs-esr/AVENIRS-Project/issues/961): Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#962](https://github.com/avenirs-esr/AVENIRS-Project/issues/962): Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#963](https://github.com/avenirs-esr/AVENIRS-Project/issues/963): Télécharger mon activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
@@ -208,7 +207,7 @@
 - [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#977](https://github.com/avenirs-esr/AVENIRS-Project/issues/977): Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#978](https://github.com/avenirs-esr/AVENIRS-Project/issues/978): Modifier les dates de début et fin d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#980](https://github.com/avenirs-esr/AVENIRS-Project/issues/980): Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#980](https://github.com/avenirs-esr/AVENIRS-Project/issues/980): Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#981](https://github.com/avenirs-esr/AVENIRS-Project/issues/981): Renseigner ma prise de recul de mon activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#973](https://github.com/avenirs-esr/AVENIRS-Project/issues/973): Se désinscrire d'une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1018](https://github.com/avenirs-esr/AVENIRS-Project/issues/1018): Ajouter une activité à ma bibliothèque d’activités dans "Construire mon projet de vie" - *N/A* (OPEN)
@@ -224,7 +223,7 @@
 - [#1100](https://github.com/avenirs-esr/AVENIRS-Project/issues/1100): Associer une compétence déclarée depuis le détail de son activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
@@ -233,7 +232,7 @@
 - [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
 - [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (OPEN)
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
@@ -249,6 +248,10 @@
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
 - [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
 - [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un document ou lien d'une activité publiée ou non publiée - *N/A* (OPEN)
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
+- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
+- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée - *N/A* (OPEN)
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): [EPIC][V2] Gestion des pages libres
@@ -266,7 +269,7 @@
 
 #### ⚡️ User Stories
 
-- [#559](https://github.com/avenirs-esr/AVENIRS-Project/issues/559): Ajouter un élément dans la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#559](https://github.com/avenirs-esr/AVENIRS-Project/issues/559): Ajouter un élément dans la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#83](https://github.com/avenirs-esr/AVENIRS-Project/issues/83): Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées - *Done* (OPEN)
 - [#401](https://github.com/avenirs-esr/AVENIRS-Project/issues/401): Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire - *Done* (CLOSED)
 - [#392](https://github.com/avenirs-esr/AVENIRS-Project/issues/392): M'auto-positionner lors de l'ajout d'une compétence complémentaire - *Done* (CLOSED)
@@ -275,17 +278,17 @@
 - [#389](https://github.com/avenirs-esr/AVENIRS-Project/issues/389): Naviguer sur la page "Bâtir mon projet" - *Done* (CLOSED)
 - [#427](https://github.com/avenirs-esr/AVENIRS-Project/issues/427): Choisir le nombre de compétences complémentaires affichées par page - *Done* (CLOSED)
 - [#388](https://github.com/avenirs-esr/AVENIRS-Project/issues/388): Naviguer sur la page "Mon parcours" - *Done* (OPEN)
-- [#61](https://github.com/avenirs-esr/AVENIRS-Project/issues/61): Ajouter une compétence complémentaire - *Done* (OPEN)
+- [#61](https://github.com/avenirs-esr/AVENIRS-Project/issues/61): Ajouter une compétence complémentaire - *Done* (CLOSED)
 - [#85](https://github.com/avenirs-esr/AVENIRS-Project/issues/85): Consulter la frise chronologique synthèse de mon parcours - *À Refiner (à corriger)* (OPEN)
-- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *Done* (OPEN)
+- [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *Done* (CLOSED)
 - [#731](https://github.com/avenirs-esr/AVENIRS-Project/issues/731): Supprimer une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#730](https://github.com/avenirs-esr/AVENIRS-Project/issues/730): Supprimer un élément depuis la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#729](https://github.com/avenirs-esr/AVENIRS-Project/issues/729): Modifier le détails d'un élément d'une catégorie de la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#728](https://github.com/avenirs-esr/AVENIRS-Project/issues/728): Ajouter une catégorie optionnelle dans la section "Qui je suis" - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#734](https://github.com/avenirs-esr/AVENIRS-Project/issues/734): Consulter le détail d'un élément de "Qui je suis"  - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#243](https://github.com/avenirs-esr/AVENIRS-Project/issues/243): Modifier la période d'affichage de la frise chronologique synthèse de mon parcours - *À Refiner (à corriger)* (OPEN)
 - [#426](https://github.com/avenirs-esr/AVENIRS-Project/issues/426): Choisir le nombre de compétences APC affichées par page - *Done* (OPEN)
-- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#556](https://github.com/avenirs-esr/AVENIRS-Project/issues/556): Consulter ma bio récapitulative dans "Me connaitre" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#564](https://github.com/avenirs-esr/AVENIRS-Project/issues/564): Explorer mes futurs : Consulter les consignes de l'espace - *Backlog (à relire)* (OPEN)
 - [#726](https://github.com/avenirs-esr/AVENIRS-Project/issues/726): Modifier ma bio dans la section "Qui je suis" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -376,7 +379,7 @@
 - [#18](https://github.com/avenirs-esr/AVENIRS-Project/issues/18): Supprimer une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#82](https://github.com/avenirs-esr/AVENIRS-Project/issues/82): Consulter mes dernières expériences - *À Refiner (à corriger)* (OPEN)
 - [#239](https://github.com/avenirs-esr/AVENIRS-Project/issues/239): Consulter le détail d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#659](https://github.com/avenirs-esr/AVENIRS-Project/issues/659): Consulter la liste exhaustive de mes expériences déclarées - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#659](https://github.com/avenirs-esr/AVENIRS-Project/issues/659): Consulter la liste exhaustive de mes expériences déclarées - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer un élément à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
 - [#814](https://github.com/avenirs-esr/AVENIRS-Project/issues/814): Modifier mon expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
@@ -820,7 +823,7 @@
 - [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *Annulée* (OPEN)
 - [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
-- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -855,11 +858,7 @@
 - [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): Supprimer un feedback de l'historique des feedbacks - *N/A* (OPEN)
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
-- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
-- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
-- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
 - [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
-- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée - *N/A* (OPEN)
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée (sans impact sur leur version) - *N/A* (OPEN)
 
 ---
