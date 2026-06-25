@@ -628,9 +628,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Accepter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184) | Sprint 15 | 📝 |  |
 | Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ✅ |  |
-| Apprenant | [Consulter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183) | Sprint 15 | 📝 |  |
 | Apprenant | [Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188) | Sprint 11 | ✅ |  |
 | Apprenant | [Impossibilité de modifier son nom et prénom par l'apprenant](https://github.com/avenirs-esr/AVENIRS-Project/issues/867) | — | 📝 |  |
 | Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | 📝 |  |
@@ -754,16 +752,12 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [Ajouter une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/62) | Sprint 8 | 📝 |  |
-| Apprenant | [Associer un élément à une expérience déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/365) | Sprint 15 | 📝 |  |
-| Apprenant | [Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090) | Sprint 15 | 📝 |  |
-| Apprenant | [Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089) | Sprint 15 | 📝 |  |
 | Apprenant | [Consulter la liste exhaustive de mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/659) | Sprint 8 | ✅ |  |
 | Apprenant | [Consulter le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/239) | Sprint 8 | ✅ |  |
 | Apprenant | [Consulter les éléments associés d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1088) | Sprint 11 | ✅ |  |
 | Apprenant | [Consulter mes dernières expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/82) | — | 📝 |  |
 | Apprenant | [Modifier mon expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/814) | Sprint 8 | 📝 |  |
 | Apprenant | [Supprimer une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/18) | Sprint 8 | ✅ |  |
-| Apprenant | [Supprimer une ou plusieurs association(s) d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091) | Sprint 15 | 📝 |  |
 <!-- US_TABLE_END_584 -->
 
 <!-- US_TABLE_START_9 -->
@@ -808,14 +802,9 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Consulter la page Mon "kit prêt à l'emploi"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | Sprint 14 | 📝 |  |
-| Apprenant | [Consulter le contenu multimédia composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | Sprint 14 | 📝 |  |
-| Apprenant | [Consulter le contenu textuel composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 14 | 📝 |  |
 | Apprenant | [Exporter mon kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 📝 |  |
 | Apprenant | [Supprimer la valorisation d’un élément (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302) | Sprint 15 | 📝 |  |
-| Apprenant | [Supprimer une trace d'un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258) | Sprint 14 | 📝 |  |
 | Apprenant | [Valoriser un élément textuel (PDV) dans un kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306) | Sprint 15 | 📝 |  |
-| Apprenant | [Valoriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | 📝 |  |
 <!-- US_TABLE_END_1350 -->
 
 <!-- US_TABLE_START_7 -->
@@ -850,3 +839,41 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Rechercher une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/160) | — | 📝 |  |
 <!-- US_TABLE_END_1858 -->
+
+<!-- US_TABLE_START_1870 -->
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][V1] Gestion des expériences](https://github.com/avenirs-esr/AVENIRS-Project/issues/1870)**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Associer un élément à une expérience déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/365) | Sprint 15 | 📝 |  |
+| Apprenant | [Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090) | Sprint 15 | 📝 |  |
+| Apprenant | [Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089) | Sprint 15 | 📝 |  |
+| Apprenant | [Supprimer une ou plusieurs association(s) d'une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091) | Sprint 15 | 📝 |  |
+<!-- US_TABLE_END_1870 -->
+
+<!-- US_TABLE_START_1874 -->
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][V1] Gestion du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/1874)**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Accepter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184) | Sprint 15 | 📝 |  |
+| Apprenant | [Consulter les CGU](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183) | Sprint 15 | 📝 |  |
+<!-- US_TABLE_END_1874 -->
+
+<!-- US_TABLE_START_1968 -->
+#### Tableau de fonctionnalités de l'épic : **[[EPIC][MVP] Gestion des kits](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968)**
+
+*Légende :* ✅ Terminé · 🏁 En Recette · ⏳ En cours/Review · 📝 À faire · ❌ Won’t do
+
+| Profil | US | Sprint | État | Mise à jour |
+|---|---|:--:|:--:|---|
+| Apprenant | [Consulter la page Mon "kit prêt à l'emploi"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | Sprint 14 | 📝 |  |
+| Apprenant | [Consulter le contenu multimédia composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | Sprint 14 | 📝 |  |
+| Apprenant | [Consulter le contenu textuel composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 14 | 📝 |  |
+| Apprenant | [Supprimer une trace d'un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258) | Sprint 14 | 📝 |  |
+| Apprenant | [Valoriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | 📝 |  |
+<!-- US_TABLE_END_1968 -->
