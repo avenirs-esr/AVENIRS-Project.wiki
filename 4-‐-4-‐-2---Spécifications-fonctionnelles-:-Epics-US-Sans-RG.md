@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 25/06/2026 à 05:10:46*
+*Généré automatiquement le 26/06/2026 à 05:14:21*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 339
-- **orphanUserStories:** 149
+- **linkedUserStories:** 338
+- **orphanUserStories:** 150
 
 ## 🚀 Epics et User Stories
 
@@ -172,7 +172,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 73 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 72 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -243,9 +243,8 @@
 - [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité nationale publiée - *N/A* (OPEN)
 - [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
 - [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un document ou lien d'une activité publiée ou non publiée - *N/A* (OPEN)
-- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
 - [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
-- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
 - [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée avec inscrits - *N/A* (OPEN)
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée - *N/A* (OPEN)
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
@@ -878,6 +877,7 @@
 - [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): Supprimer un feedback de l'historique des feedbacks - *N/A* (OPEN)
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
+- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
 - [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
 
 ---
