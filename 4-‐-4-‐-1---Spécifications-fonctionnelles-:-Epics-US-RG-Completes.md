@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 25/06/2026 à 05:09:55*
+*Généré automatiquement le 26/06/2026 à 05:13:41*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 339
-- **orphanUserStories:** 149
+- **linkedUserStories:** 338
+- **orphanUserStories:** 150
 
 ## 🚀 Epics et User Stories
 
@@ -512,7 +512,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 73 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 72 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -932,7 +932,7 @@
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la ressource est conservée.
     - Au clic sur "Confirmer", la ressource est supprimée définitivement.
     - Si des apprenants sont inscrits un message d'alerte de modification est envoyée
-- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Modalités" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
     - La section "Groupe(s) cible(s)" est supprimée du menu latéral "Préparer la publication"
@@ -943,14 +943,6 @@
     - Si au moins un des champs obligatoires est vide, la publication est impossible
     - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne et un extrait pour publier l’activité"
     - Si tous les champs obligatoires sont complétés, la publication reste accessible selon le comportement défini dans l’US #1512
-- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une action "Enregistrer pour plus tard" est disponible dans la page de création de l’activité
-    - L’activité enregistrée reste au statut brouillon
-    - Les champs "Titre" et "Thématique" sont obligatoires pour activer l’action "Enregistrer pour plus tard"
-    - Tant que le titre ou la thématique ne sont pas renseignés, le bouton "Enregistrer pour plus tard" est grisé
-    - Les autres sections de l’activité ne sont pas obligatoires pour enregistrer un brouillon
-    - Si le titre et la thématique sont renseignés, toutes les informations déjà saisies dans les autres sections sont sauvegardées
 - [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée avec inscrits - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une action "Modifier" est disponible pour l'activité publiée
@@ -2666,6 +2658,14 @@
     - une mention explicitant le fonctionnement est présente "les éléments sélectionnés seront supprimés de votre historique"
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
+- [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Enregistrer pour plus tard" est disponible dans la page de création de l’activité
+    - L’activité enregistrée reste au statut brouillon
+    - Les champs "Titre" et "Thématique" sont obligatoires pour activer l’action "Enregistrer pour plus tard"
+    - Tant que le titre ou la thématique ne sont pas renseignés, le bouton "Enregistrer pour plus tard" est grisé
+    - Les autres sections de l’activité ne sont pas obligatoires pour enregistrer un brouillon
+    - Si le titre et la thématique sont renseignés, toutes les informations déjà saisies dans les autres sections sont sauvegardées
 - [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une activité publiée sans apprenants inscrits peut être modifiée
