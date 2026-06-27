@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 26/06/2026 à 05:13:41*
+*Généré automatiquement le 27/06/2026 à 04:57:56*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 338
-- **orphanUserStories:** 150
+- **linkedUserStories:** 336
+- **orphanUserStories:** 152
 
 ## 🚀 Epics et User Stories
 
@@ -512,7 +512,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 72 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 71 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -611,15 +611,6 @@
     - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
 - [#974](https://github.com/avenirs-esr/AVENIRS-Project/issues/974): Gérer une sous activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le champ de recherche est intitulé "Chercher une activité".
-    - Lors de la saisie de texte, la liste des activités est mise à jour dynamiquement en fonction de la saisie.
-    - La recherche s’effectue en temps réel sans rechargement complet de la page.
-    - La recherche s’effectue sur les données suivantes :
-    - Les résultats de recherche respectent les filtres et le tri déjà appliqués, le cas échéant.
-    - Le message affiché est : "Aucune activité trouvée".
-    - Au vidage du champ de recherche, l’ensemble des activités est de nouveau affiché selon l’ordre et les filtres en cours.
 - [#977](https://github.com/avenirs-esr/AVENIRS-Project/issues/977): Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#978](https://github.com/avenirs-esr/AVENIRS-Project/issues/978): Modifier les dates de début et fin d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -960,19 +951,20 @@
     - La modification de ces contenus ne réinitialise pas le parcours déjà commencé par les apprenants
     - Le staff ne peut pas modifier les modalités de l'activité
     - Les champs composant les modalités sont affichés en lecture seule
-    - Une information indique que les modalités ne peuvent plus être modifiées car des apprenants sont inscrits à l'activité
+    - **Au passage de la souris, une information "Interdit" indique que les modalités ne peuvent pas être modifiées car des apprenants sont inscrits à l'activité**
     - Un brouillon de modification est créé à partir de la version actuellement publiée de l'activité
     - Les modifications sont automatiquement enregistrées dans ce brouillon
     - Le brouillon de modification est distinct de la version publiée de l'activité
     - Les apprenants continuent à consulter la dernière version publiée tant que les modifications n'ont pas été publiées
     - L'enregistrement automatique du brouillon ne modifie pas le contenu visible par les apprenants
     - L'enregistrement automatique du brouillon ne déclenche aucune notification à destination des apprenants
+    - Si un brouillon est déjà existant, la création d'un nouveau brouillon est bloquée. Le staff est redirigé automatiquement vers le brouillon précédemment créé
     - Une action "Publier les modifications" ou lieu du bouton "Publier" permet de remplacer la version publiée par le contenu du brouillon de modification
     - La publication des modifications rend la nouvelle version de l'activité accessible aux apprenants inscrits
     - L'activité conserve son statut "Publiée"
     - Les inscriptions existantes sont conservées
     - La publication des modifications ne réinitialise pas le parcours déjà commencé par les apprenants
-    - Les demandes de feedback et les feedbacks existants sont conservés
+    - Les demandes feedbacks existantes sont conservés si elles sont activés
     - Le brouillon de modification est supprimé après la publication réussie des modifications
     - Les apprenants inscrits sont informés des sections modifiées conformément à l'US #1847
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée - *N/A* (OPEN)
@@ -1737,7 +1729,7 @@
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): [EPIC][V1] Gestion des kits
 
-**État:** OPEN | **User Stories:** 7 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1752,21 +1744,10 @@
     - Si le champ est vide, l’export est impossible
     - Seuls les éléments valorisés dans le kit sont inclus dans l’export
     - Au clic sur "Exporter", l’export est généré avec les paramètres définis
-    - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès !"
-- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+    - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès."
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
-    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
-    - Au clic sur un élément déjà sélectionné, celui-ci est retiré du kit
-    - L’état visuel de l’élément change pour indiquer qu’il n’est plus sélectionné (case décochée)
-    - Les éléments désélectionnés n’apparaissent plus dans la section correspondante du kit
-- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
-    - Les éléments affichés correspondent aux données disponibles dans le Cofolio
-    - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
-    - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
-    - Les éléments sélectionnés apparaissent dans la section correspondante du kit
+    - si la section est vide un message placeholder est présent "vous n'avez pas encore valorisé ce type de contenu, ajoutez et valorisez [une compétence/expérience - avec le lien hypertexte] afin de constituer votre kit"
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un bouton de valorisation est disponible depuis le détail d'une compétence déclarée #543
@@ -1948,7 +1929,19 @@
 
 ### ✨ Epic [#1857](https://github.com/avenirs-esr/AVENIRS-Project/issues/1857): [EPIC][V2] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le champ de recherche est intitulé "Chercher une activité".
+    - Lors de la saisie de texte, la liste des activités est mise à jour dynamiquement en fonction de la saisie.
+    - La recherche s’effectue en temps réel sans rechargement complet de la page.
+    - La recherche s’effectue sur les données suivantes :
+    - Les résultats de recherche respectent les filtres et le tri déjà appliqués, le cas échéant.
+    - Le message affiché est : "Aucune activité trouvée".
+    - Au vidage du champ de recherche, l’ensemble des activités est de nouveau affiché selon l’ordre et les filtres en cours.
 
 ### ✨ Epic [#1858](https://github.com/avenirs-esr/AVENIRS-Project/issues/1858): [EPIC][V3] Gestion des Activités
 
@@ -2284,7 +2277,7 @@
 
 ### ✨ Epic [#1968](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968): [EPIC][MVP] Gestion des kits
 
-**État:** OPEN | **User Stories:** 5 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -2297,9 +2290,6 @@
     - Par défaut, l'option est désactivé
     - La trace rejoint la liste des contenus mutlimédia composant le Kit #1309
     - L'information que la trace est valorisée dans un kit est visible depuis la liste exhaustive des traces associées ou non #223 #224
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - si la section est vide un message placeholder est présent "vous n'avez pas encore valorisé ce type de contenu, ajoutez et valorisez [une compétence/expérience - avec le lien hypertexte] afin de constituer votre kit"
 - [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -2561,6 +2551,20 @@
     - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
     - L’adresse mail personnelle mise à jour est affichée dans le profil
     - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
+- [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
+    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
+    - Au clic sur un élément déjà sélectionné, celui-ci est retiré du kit
+    - L’état visuel de l’élément change pour indiquer qu’il n’est plus sélectionné (case décochée)
+    - Les éléments désélectionnés n’apparaissent plus dans la section correspondante du kit
+- [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les éléments sont organisés par type : tout le contenu, mon profil, mes formations, mes expériences, mes compétences, me connaître
+    - Les éléments affichés correspondent aux données disponibles dans le Cofolio
+    - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
+    - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
+    - Les éléments sélectionnés apparaissent dans la section correspondante du kit
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): Réaliser une activité projet de vie poussée particulièrement à mon contexte établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
