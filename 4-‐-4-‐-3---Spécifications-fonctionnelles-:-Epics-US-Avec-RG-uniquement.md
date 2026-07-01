@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 28/06/2026 à 05:23:00*
+*Généré automatiquement le 01/07/2026 à 05:22:31*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 488
-- **linkedUserStories:** 336
-- **orphanUserStories:** 152
+- **totalUserStories:** 487
+- **linkedUserStories:** 333
+- **orphanUserStories:** 154
 
 ## 🚀 Epics et User Stories
 
@@ -367,7 +367,7 @@
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences de la formation
 
-**État:** OPEN | **User Stories:** 55 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 54 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -407,18 +407,6 @@
     - toutes les activités déjà associées à la compétence déclarée lors d'un précédent ajout s'affichent grisées dans la liste de recherche.
     - lorsqu'une activité est sélectionnée dans la liste, la card correspondante s'affiche dans la modale. L'apprenant peut à tout moment la désélectionner.
     - au clic sur "Associer les activités sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces activités ? [liste des activités sélectionnées] ". Lors de la confirmation, un toaster "Vous avez associé [x] activités. Retrouvez-les dans la catégorie “Mes activités associées”." s'affiche.
-- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
-    - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
-    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
-    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
-    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
-    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
-    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
-    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
-    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
-    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
@@ -647,9 +635,6 @@
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Un bouton "Ajouter un document" permet d’ouvrir un sélecteur de fichiers
     - Les formats autorisés sont : PDF, DOC, DOCX, ODT, JPG, PNG
-    - La taille maximale autorisée par fichier Texte est de 10 Mo et par fichier Image, 5 Mo
-    - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du document n'est pas accepté"
-    - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du document dépasse la limite autorisée"
     - Seul l'auteur de l'activité peut effectuer cette action
     - Un champ permet de renseigner une URL
     - Si aucun lien ou document n'est ajouté la section n'apparait pas côté apprenant
@@ -750,10 +735,9 @@
     - Le champ est limité à 80 caractères maximum (espaces inclus)
     - S'il n'y a pas de titre l'enregistrement est bloqué et seule l'annulation de la création est possible
     - Si la limite est dépassée, un message d'erreur est affiché et l'enregistrement est bloqué
-- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (OPEN)
+- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
-    - Si l’administrateur quitte sans enregistrer, les modifications ne sont pas prises en compte
 - [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités nationales, le staff peut sélectionner une activité
@@ -776,6 +760,7 @@
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] traces"
     - Le nombre d'association va de 1 à 10
     - Si le staff n'a pas autorisé l'association de traces alors la zone "Limite d'association" n'apparait pas
+    - Si le nombre d'association de trace est illimité, le mention suivante est indiquée : "Traces illimitées"
     - L'information s'affiche comme suit : "Mes traces associées [(nombre de traces associées par l'apprenant/nombre de traces associées possible)]
 - [#1512](https://github.com/avenirs-esr/AVENIRS-Project/issues/1512): Publier une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -799,6 +784,7 @@
     - le chiffre correspond au nombre de chargement de l'activité pour obtenir son détail
     - le chiffre correspond au nombre d'apprenants actuellement inscrits à l'activité (un apprenant qui s'inscrit puis se désinscrit n'est donc pas comptabilisé) #979
     - le chiffre correspond au nombre d'apprenant ayant cliqué sur "me désinscrire" #973 dans les 30 jours précédents la date du jour réel.
+    - si un étudiant se réinscrit à la même activité, il conservera les informations précédemment inscrites et elle seront automatiquement rajoutées à l'inscrit de l'apprenant
 - [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - le staff accède à la section située après la consigne de l'activité.
@@ -811,7 +797,6 @@
   - **🔍️ Règles de gestion:**
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la ressource est conservée.
     - Au clic sur "Confirmer", la ressource est supprimée définitivement.
-    - Si des apprenants sont inscrits un message d'alerte de modification est envoyée
 - [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
@@ -840,7 +825,7 @@
     - La modification de ces contenus ne réinitialise pas le parcours déjà commencé par les apprenants
     - Le staff ne peut pas modifier les modalités de l'activité
     - Les champs composant les modalités sont affichés en lecture seule
-    - **Au passage de la souris, une information "Interdit" indique que les modalités ne peuvent pas être modifiées car des apprenants sont inscrits à l'activité**
+    - Au passage de la souris, une information "Interdit" indique que les modalités ne peuvent pas être modifiées car des apprenants sont inscrits à l'activité
     - Un brouillon de modification est créé à partir de la version actuellement publiée de l'activité
     - Les modifications sont automatiquement enregistrées dans ce brouillon
     - Le brouillon de modification est distinct de la version publiée de l'activité
@@ -852,10 +837,11 @@
     - La publication des modifications rend la nouvelle version de l'activité accessible aux apprenants inscrits
     - L'activité conserve son statut "Publiée"
     - Les inscriptions existantes sont conservées
-    - La publication des modifications ne réinitialise pas le parcours déjà commencé par les apprenants
+    - La publication des modifications ne réinitialise pas le parcours déjà commencé par les apprenants inscrits
     - Les demandes feedbacks existantes sont conservés si elles sont activés
     - Le brouillon de modification est supprimé après la publication réussie des modifications
     - Les apprenants inscrits sont informés des sections modifiées conformément à l'US #1847
+    - Une information en dessous du label du champ indique : "Après la publication de l'activité et suite à l'inscription d'un apprenant ce champ ne sera plus modifiable"
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une notification est créée lorsque la publication des modifications est réalisée avec succès
@@ -1527,7 +1513,7 @@
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Champ texte libre de 4000 caractères espaces compris
-- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) ou des traces associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
@@ -1569,72 +1555,108 @@
     - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès."
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - si la section est vide un message placeholder est présent "vous n'avez pas encore valorisé ce type de contenu, ajoutez et valorisez [une compétence/expérience - avec le lien hypertexte] afin de constituer votre kit"
+    - L’apprenant peut sélectionner l’onglet "Contenu textuel"
+    - L’onglet "Contenu textuel" est distinct de l’onglet "Contenu multimédia"
+    - Les éléments textuels valorisés sont répartis dans différentes sections repliables
+    - Le nombre d’éléments présents dans chaque section est affiché entre parenthèses dans son intitulé
+    - Au clic sur une section repliée, son contenu est affiché
+    - Au clic sur une section dépliée, son contenu est masqué
+    - La section "Mes compétences déclarées (n)" contient les compétences déclarées valorisées dans le kit #1307
+    - La section "Mes expériences professionnelles (n)" contient les expériences déclarées de type "Professionnelle" valorisées dans le kit #1308
+    - La section "Autres expériences (n)" contient les expériences déclarées de type "Personnelle" valorisées dans le kit #1314
+    - La section "Formations (n)" contient les formations déclarées valorisées dans le kit #1310
+    - La section "Mes activités (n)" contient les activités de projet de vie valorisées dans le kit #1995
+    - La section "Mes activités (n)" concerne uniquement les activités de projet de vie
+    - Les activités de type AMS ne sont pas affichées dans la section "Mes activités (n)"
+    - La section "Centres d’intérêts (n)" contient les éléments valorisés appartenant à la catégorie "Centres d’intérêt" de la section "Qui je suis" #1925
+    - La section "Autres informations (n)" contient les éléments valorisés depuis les autres catégories de la section "Qui je suis" #1926
+    - Les catégories concernées par la section "Autres informations (n)" sont "Mes points forts", "Mes valeurs", "Mes envies", "Mes motivations professionnelles", "Mes axes d’amélioration", "Mes inspirations", "Mes obligations" et "Mes témoignages"
+    - Seuls les éléments valorisés par l’apprenant sont affichés dans les sections du contenu textuel
+    - Une section reste affichée même lorsqu’elle ne contient aucun élément valorisé
+    - Lorsqu’une section est vide, un message placeholder est affiché
+    - Le message affiché est : "Vous n’avez pas encore valorisé ce type de contenu, ajoutez et valorisez [un type d’élément] afin de constituer votre kit"
+    - Le type d’élément mentionné dans le message est adapté à la section consultée
+    - Le type d’élément mentionné dans le message comporte un lien hypertexte permettant d’accéder à la page correspondante
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un bouton de valorisation est disponible depuis le détail d'une compétence déclarée #543
+    - Depuis le bouton "Gérer ma compétence", l'apprenant peut accéder à "Paramètre de la compétence déclarée" puis à l'action "Modifier ma compétence" #702
+    - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de la compétence déclarée
+    - Le bouton est disponible depuis la page de modification de la compétence déclarée
     - Le texte du bouton est : "Oui, je valorise cette compétence déclarée dans mon kit"
-    - Par défaut, le bouton de valorisation n'est pas activé
-    - Lorsqu'il active le bouton, la compétence déclarée rejoint la section "Mes compétences déclarées" du contenu textuel du kit #1304
-    - L'information que la compétence déclarée est valorisée dans le kit est visible depuis le détail de la compétence déclarée #543
-    - L'information que la compétence déclarée est valorisée dans le kit est visible depuis la liste exhaustive des compétences déclarées #84
-    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
-    - Lorsqu'il désactive le bouton, la compétence déclarée est retirée de la section "Mes compétences déclarées" du contenu textuel du kit #1304
+    - Pour une compétence déclarée qui n'est pas valorisée, le bouton est positionné sur "Non" par défaut
+    - Pour une compétence déclarée déjà valorisée, le bouton est positionné sur "Oui"
+    - L'apprenant valorise la compétence déclarée en positionnant le bouton sur "Oui"
+    - La valorisation est prise en compte lors de l'enregistrement des modifications de la compétence déclarée
+    - Après l'enregistrement, la compétence déclarée rejoint la section "Mes compétences déclarées" du contenu textuel du kit #1304
+    - L'information que la compétence déclarée est valorisée est visible depuis son détail #543 et depuis la liste exhaustive des compétences déclarées #84
+    - L'apprenant dévalorise la compétence déclarée en positionnant le bouton sur "Non"
+    - La dévalorisation est prise en compte lors de l'enregistrement des modifications de la compétence déclarée
+    - Après l'enregistrement, la compétence déclarée est retirée de la section "Mes compétences déclarées" du contenu textuel du kit #1304
     - La compétence déclarée reste disponible dans la liste exhaustive des compétences déclarées #84
-    - La dévalorisation ne supprime pas la compétence déclarée
-    - Une compétence déclarée valorisée est affichée dans la section "Mes compétences déclarées" du contenu textuel du kit #1304
-    - Une compétence déclarée non valorisée n'est pas affichée dans la section "Mes compétences déclarées" du contenu textuel du kit #1304
-    - Les informations affichées correspondent aux informations renseignées dans la compétence déclarée #543
+    - La dévalorisation ne supprime pas la compétence déclarée ni ses associations
+    - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
+    - La compétence déclarée conserve son état de valorisation précédent
 - [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un bouton de valorisation est disponible depuis le détail d'une expérience déclarée professionnelle #239
+    - Depuis le bouton "Gérer mon expérience", l'apprenant peut accéder à l'action "Modifier mon expérience"
+    - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de l'expérience déclarée
+    - Le bouton est disponible depuis la page de modification de l'expérience déclarée
     - Le texte du bouton est : "Oui, je valorise cette expérience déclarée professionnelle dans mon kit"
-    - Par défaut, le bouton de valorisation n'est pas activé
-    - Le bouton concerne uniquement les expériences déclarées typées "professionnelle" #62
-    - Lorsqu'il active le bouton, l'expérience déclarée professionnelle rejoint la section "Mes expériences professionnelles" du contenu textuel du kit #1304
-    - L'information que l'expérience déclarée professionnelle est valorisée dans le kit est visible depuis le détail de l'expérience déclarée professionnelle #239
-    - L'information que l'expérience déclarée professionnelle est valorisée dans le kit est visible depuis la liste exhaustive des expériences déclarées #659
-    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
-    - Lorsqu'il désactive le bouton, l'expérience déclarée professionnelle est retirée de la section "Mes expériences professionnelles" du contenu textuel du kit #1304
-    - L'expérience déclarée professionnelle reste disponible dans la liste exhaustive des expériences déclarées #659
-    - La dévalorisation ne supprime pas l'expérience déclarée professionnelle
-    - Une expérience déclarée professionnelle valorisée est affichée dans la section "Mes expériences professionnelles" du contenu textuel du kit #1304
-    - Une expérience déclarée professionnelle non valorisée n'est pas affichée dans la section "Mes expériences professionnelles" du contenu textuel du kit #1304
-    - Les informations affichées correspondent aux informations renseignées dans l'expérience déclarée professionnelle #239
+    - Pour une expérience qui n'est pas valorisée, le bouton est positionné sur "Non" par défaut
+    - Pour une expérience déjà valorisée, le bouton est positionné sur "Oui"
+    - L'apprenant valorise l'expérience déclarée professionnelle en positionnant le bouton sur "Oui"
+    - La valorisation est prise en compte lors de l'enregistrement des modifications de l'expérience déclarée
+    - Après l'enregistrement, l'expérience rejoint la section "Mes expériences professionnelles" du contenu textuel du kit #1304
+    - L'information que l'expérience est valorisée est visible depuis son détail #239 et depuis la liste exhaustive des expériences déclarées #659
+    - L'apprenant dévalorise l'expérience déclarée professionnelle en positionnant le bouton sur "Non"
+    - La dévalorisation est prise en compte lors de l'enregistrement des modifications de l'expérience déclarée
+    - Après l'enregistrement, l'expérience est retirée de la section "Mes expériences professionnelles" du contenu textuel du kit #1304
+    - L'expérience reste disponible dans la liste exhaustive des expériences déclarées #659
+    - La dévalorisation ne supprime pas l'expérience déclarée ni ses associations
+    - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
+    - L'expérience déclarée professionnelle conserve son état de valorisation précédent
 - [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un bouton de valorisation est disponible depuis le détail d'une formation déclarée #799
+    - Depuis le détail de la formation déclarée, l'apprenant peut accéder à l'action "Modifier ma formation"
+    - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de la formation déclarée
+    - Le bouton est disponible depuis la page de modification de la formation déclarée
     - Le texte du bouton est : "Oui, je valorise cette formation déclarée dans mon kit"
-    - Par défaut, le bouton de valorisation n'est pas activé
-    - Lorsqu'il active le bouton, la formation déclarée rejoint la section "Formations" du contenu textuel du kit #1304
-    - L'information que la formation déclarée est valorisée dans le kit est visible depuis le détail de la formation déclarée #799
-    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
-    - Lorsqu'il désactive le bouton, la formation déclarée est retirée de la section "Formations" du contenu textuel du kit #1304
-    - La formation déclarée reste disponible dans la liste des formations déclarées #799
+    - Pour une formation déclarée qui n'est pas valorisée, le bouton est positionné sur "Non" par défaut
+    - Pour une formation déclarée déjà valorisée, le bouton est positionné sur "Oui"
+    - L'apprenant valorise la formation déclarée en positionnant le bouton sur "Oui"
+    - La valorisation est prise en compte lors de l'enregistrement des modifications de la formation déclarée
+    - Après l'enregistrement, la formation déclarée rejoint la section "Mes formations déclarées" du contenu textuel du kit #1304
+    - L'information que la formation déclarée est valorisée est visible depuis son détail #838 et depuis la liste exhaustive des formations déclarées #799
+    - L'apprenant dévalorise la formation déclarée en positionnant le bouton sur "Non"
+    - La dévalorisation est prise en compte lors de l'enregistrement des modifications de la formation déclarée
+    - Après l'enregistrement, la formation déclarée est retirée de la section "Mes formations déclarées" du contenu textuel du kit #1304
+    - La formation déclarée reste disponible dans la liste exhaustive des formations déclarées #799
     - La dévalorisation ne supprime pas la formation déclarée
-    - Une formation déclarée valorisée est affichée dans la section "Formations" du contenu textuel du kit #1304
-    - Une formation déclarée non valorisée n'est pas affichée dans la section "Formations" du contenu textuel du kit #1304
-    - Les informations affichées correspondent aux informations renseignées dans la formation déclarée #799
+    - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
+    - La formation déclarée conserve son état de valorisation précédent
 - [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un bouton de valorisation est disponible depuis le détail d'une expérience déclarée personnelle #239
+    - Depuis le bouton "Gérer mon expérience", l'apprenant peut accéder à l'action "Modifier mon expérience"
+    - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de l'expérience déclarée
+    - Le bouton est disponible depuis la page de modification de l'expérience déclarée
     - Le texte du bouton est : "Oui, je valorise cette expérience déclarée personnelle dans mon kit"
-    - Par défaut, le bouton de valorisation n'est pas activé
-    - Le bouton concerne uniquement les expériences déclarées typées "personnelle" #655
-    - Lorsqu'il active le bouton, l'expérience déclarée personnelle rejoint la section "Autres expériences" du contenu textuel du kit #1304
-    - L'information que l'expérience déclarée personnelle est valorisée dans le kit est visible depuis le détail de l'expérience déclarée personnelle #239
-    - L'information que l'expérience déclarée personnelle est valorisée dans le kit est visible depuis la liste exhaustive des expériences déclarées #659
-    - Lorsque le bouton de valorisation est activé, l'apprenant peut le désactiver
-    - Lorsqu'il désactive le bouton, l'expérience déclarée personnelle est retirée de la section "Autres expériences" du contenu textuel du kit #1304
-    - L'expérience déclarée personnelle reste disponible dans la liste exhaustive des expériences déclarées #659
-    - La dévalorisation ne supprime pas l'expérience déclarée personnelle
-    - Une expérience déclarée personnelle valorisée est affichée dans la section "Autres expériences" du contenu textuel du kit #1304
-    - Une expérience déclarée personnelle non valorisée n'est pas affichée dans la section "Autres expériences" du contenu textuel du kit #1304
-    - Les informations affichées correspondent aux informations renseignées dans l'expérience déclarée personnelle #239
+    - Pour une expérience qui n'est pas valorisée, le bouton est positionné sur "Non" par défaut
+    - Pour une expérience déjà valorisée, le bouton est positionné sur "Oui"
+    - L'apprenant valorise l'expérience déclarée personnelle en positionnant le bouton sur "Oui"
+    - La valorisation est prise en compte lors de l'enregistrement des modifications de l'expérience déclarée
+    - Après l'enregistrement, l'expérience rejoint la section "Autres expériences" du contenu textuel du kit #1304
+    - L'information que l'expérience est valorisée est visible depuis son détail #239 et depuis la liste exhaustive des expériences déclarées #659
+    - L'apprenant dévalorise l'expérience déclarée personnelle en positionnant le bouton sur "Non"
+    - La dévalorisation est prise en compte lors de l'enregistrement des modifications de l'expérience déclarée
+    - Après l'enregistrement, l'expérience est retirée de la section "Autres expériences" du contenu textuel du kit #1304
+    - L'expérience reste disponible dans la liste exhaustive des expériences déclarées #659
+    - La dévalorisation ne supprime pas l'expérience déclarée ni ses associations
+    - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
+    - L'expérience déclarée personnelle conserve son état de valorisation précédent
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 16 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1660,7 +1682,7 @@
     - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
     - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
     - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
-- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations maximum"
     - Si le nombre d'itérations possible est "infini", l'information s'affiche comme suit : "Aucune limite"
@@ -1668,11 +1690,6 @@
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
     - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
-- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
-  - **🔍️ Règles de gestion:**
-    - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
-    - une fois le nombre maximal fixé l'apprenant ne pourra plus émettre de nouvelle demande.
-    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback, il peut cliquer sur "Mettre à jour ma demande de feedback"
@@ -1686,7 +1703,7 @@
     - Si la demande est ouverte par le staff pendant la modification des éléments par l'apprenant, un message d'erreur s'affiche au moment de l'envoi : "Mise à jour impossible, votre demande est désormais en cours de traitement"
     - Les éléments modifiés sont conservés
     - L'utilisateur peut cliquer sur "Annuler" pour quitter le mode modification
-- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
+- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - la demande de feedback constitue un partage des éléments en l'état
     - l'envoi d'une demande constitue une itération
@@ -1695,7 +1712,7 @@
     - L'apprenant doit attendre que le staff termine le feedback pour soumettre une nouvelle demande de feedback
     - Si l'apprenant a atteint la limite maximale autorisée #1675, le bouton "Faire une demande de feedback" est désactivé
     - Le message affiché est : "Vous avez atteint le nombre maximal de demande autorisé"
-- [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (OPEN)
+- [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Par défaut, les demandes de feedbacks sont classées par ordre chronologique selon la date de demande de feedback. Puis un deuxième tri permet de classer les demandes ayant reçu un retour à la suite de celles en attente d'un retour (nouvelle et non traitée)
 - [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
@@ -1731,7 +1748,7 @@
     - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
     - la section est par défaut repliée
     - le texte affiché correspond à la consigne renseignée lors de la création ou modification de l'activité #1157
-- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *EPIC* (OPEN)
+- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *EPIC* (CLOSED)
   - **🔍️ Règles de gestion:**
     - la demande de feedback passe alors de "Nouvelle" à "Non traitée"
     - le titre de la section contient de façon dynamique le nombre d'éléments total associés à l'activité
@@ -1745,13 +1762,12 @@
     - Tant que l'apprenant n'a pas consulté le feedback (#1096), le staff peut cliquer sur "Mettre à jour le feedback"
     - Les modifications remplacent le contenu précédemment envoyé
     - La mise à jour ne crée pas un nouveau feedback dans l'historique
-    - Une sauvegarde automatique est effectuée toutes les 5 secondes si une modification a été réalisée
     - Si l'apprenant a consulté le feedback, l'action "Mettre à jour le feedback" n'est plus disponible
     - Si l'apprenant a consulté le feedback, la partie "Mon feedback" est désactivée et par défaut le staff est sur la partie "Historique des feedbacks"
 
-### ✨ Epic [#1857](https://github.com/avenirs-esr/AVENIRS-Project/issues/1857): [EPIC][V2] Gestion des Activités
+### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1764,13 +1780,6 @@
     - Les résultats de recherche respectent les filtres et le tri déjà appliqués, le cas échéant.
     - Le message affiché est : "Aucune activité trouvée".
     - Au vidage du champ de recherche, l’ensemble des activités est de nouveau affiché selon l’ordre et les filtres en cours.
-
-### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
-
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - le staff accède à un sélecteur avec d'un côté le "Contenu de l'activité", " L'extrait du catalogue" et "les chiffres clés".
@@ -1895,24 +1904,53 @@
 
 ### ✨ Epic [#1968](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968): [EPIC][MVP] Gestion des kits
 
-**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - plus aucun tag n'est visible
-    - La trace est retirée de la liste des contenus multimédia composant le Kit #1309
-- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Par défaut, l'option est désactivé
-    - La trace rejoint la liste des contenus mutlimédia composant le Kit #1309
-    - L'information que la trace est valorisée dans un kit est visible depuis la liste exhaustive des traces associées ou non #223 #224
+    - Depuis le menu "Plus d'actions", l'apprenant peut cliquer sur "Modifier ma trace"
+    - Le bouton "Valoriser dans mon kit" n'est pas modifiable depuis la page de consultation de la trace
+    - Le bouton "Valoriser dans mon kit" est disponible depuis la page de modification de la trace
+    - Pour une trace qui n'est pas valorisée, le bouton est positionné sur "Non" par défaut
+    - Pour une trace déjà valorisée, le bouton est positionné sur "Oui"
+    - L'apprenant valorise la trace en positionnant le bouton "Valoriser dans mon kit" sur "Oui"
+    - La valorisation est prise en compte lors de l'enregistrement des modifications de la trace
+    - Après l'enregistrement, la trace rejoint la liste des contenus multimédia composant le kit #1309
+    - La trace reste valorisée tant que l'apprenant ne positionne pas le bouton sur "Non"
+    - L'apprenant dévalorise la trace en positionnant le bouton "Valoriser dans mon kit" sur "Non"
+    - La dévalorisation est prise en compte lors de l'enregistrement des modifications de la trace
+    - Après l'enregistrement, la trace est retirée de la liste des contenus multimédia composant le kit #1309
+    - La dévalorisation ne supprime pas la trace de la bibliothèque de traces de l'apprenant
+    - La dévalorisation ne supprime pas les associations existantes de la trace
+    - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
+    - La trace conserve son état de valorisation précédent
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les traces sont rangées dans deux sections distinctes "associées" / "non associées"
-    - A l'intérieur des sections les traces sont rangées par ordre antéchronologique de valorisation. Les valorisations les plus récentes sont en premier.
-    - Le titre, la date de création ou modification de la trace, le type de trace (fichier ou lien), les XX premiers caractères de la note personnelle.
+    - Une entrée "Contenu multimédia" est disponible dans le sélecteur de la page
+    - Au clic sur "Contenu multimédia", les traces valorisées par l’apprenant sont affichées
+    - L’entrée "Contenu multimédia" est visuellement active lorsque l’apprenant consulte cette partie du kit
+    - Les traces valorisées sont réparties dans deux sections distinctes
+    - La première section est intitulée "Mes traces associées (n)"
+    - La seconde section est intitulée "Mes traces non associées (n)"
+    - Le nombre "(n)" correspond au nombre de traces valorisées présentes dans la section
+    - Une trace associée est affichée dans la section "Mes traces associées (n)"
+    - Une trace non associée est affichée dans la section "Mes traces non associées (n)"
+    - Les sections peuvent être repliées et dépliées
+    - Les traces sont classées par ordre antéchronologique de valorisation, de la plus récente à la plus ancienne
+    - L’intitulé de la trace est affiché
+    - La date de création ou de dernière modification de la trace est affichée
+    - La taille de la trace est affichée lorsqu’il s’agit d’un fichier
+    - Le type de la trace est affiché, fichier ou lien
+    - Le format du fichier est affiché lorsqu’il s’agit d’une trace de type fichier
+    - La déclaration relative à l’auteur de la trace est affichée
+    - La déclaration relative à l’utilisation de l’intelligence artificielle est affichée
+    - Les premiers caractères de la note personnelle sont affichés
+    - Lorsque la note personnelle dépasse l’espace disponible, son contenu est tronqué avec...
+    - Une action "Accéder" est affichée pour chaque trace
+    - Au clic sur "Accéder", l’apprenant accède au détail de la trace sélectionnée
+    - La consultation du détail de la trace ne modifie pas son état de valorisation dans le kit
 
 ## ❓ User Stories sans Epic
 
@@ -2046,6 +2084,18 @@
     - L’état d’un volet (ouvert ou replié) reste mémorisé tant que l’utilisateur reste sur la page.
     - Un bouton “+ Ajouter une catégorie” est visible en dessous de la bio, à droite, sans interaction fonctionnelle dans cette US (voir US Ajouter une section à ma bio #728).
     - Lorsqu’ils sont survolés par le curseur, les boutons “Modifier ma bio” et “+ Ajouter une catégorie” passent en surbrillance bleue pour signaler leur interactivité.
+- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
+    - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
+    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
+    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
+    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
+    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
+    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
+    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
+    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
+    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un champ éditable intitulé "Extrait" est affiché dans le formulaire de création d’une activité nationale
@@ -2072,6 +2122,10 @@
     - Au clic sur "Enregistrer", la modification est sauvegardée, un toaster affiche le message "Vos modifications ont bien été prises en compte."
     - L’adresse mail personnelle mise à jour est affichée dans le profil
     - Au clic sur Quitter, un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?"
+- [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - plus aucun tag n'est visible
+    - La trace est retirée de la liste des contenus multimédia composant le Kit #1309
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les éléments valorisés sont affichés comme sélectionnés (case cochée)
@@ -2126,6 +2180,11 @@
     - La date de publication/modification s'affiche comme suit : jj/mm/aaaa
     - Une publication/modification qui a lieu le jour même s'affichera en nombre de minutes ou d'heures : "dernière modification : il y a (n) minutes/heures"
     - Une publication/modification qui a eu lieu il y a quelques secondes affichera : "dernière modification : A l'instant"
+- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - Un paramètre dédié à la limite du nombre de demande de feedback permettant de choisir de 1 à l'infini.
+    - une fois le nombre maximal fixé l'apprenant ne pourra plus émettre de nouvelle demande.
+    - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
 - [#555](https://github.com/avenirs-esr/AVENIRS-Project/issues/555): Valoriser un élément sur le CV - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Toutes les compétences doivent pouvoir être mise en avant dans le CV (celles des formations terminées et en cours et celles déclarées)
@@ -2144,6 +2203,34 @@
     - elles sont classées par ordre alphabétique
     - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
     - elles sont classées par ordre alphabétique
+- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La zone d'ajout indique les formats de fichiers autorisés
+    - La zone d'ajout indique la taille maximale autorisée
+    - La zone d'ajout indique les dimensions ou les proportions recommandées pour l'image
+    - Les dimensions ou proportions indiquées sont adaptées à l'emplacement dans lequel l'image sera affichée
+    - Les indications sont visibles avant l'ouverture du sélecteur de fichiers
+    - Une prévisualisation de l'image sélectionnée est affichée
+    - La prévisualisation respecte les proportions de l'emplacement final
+    - L'image n'est pas déformée dans la prévisualisation
+    - L'utilisateur peut sélectionner une autre image avant de valider
+    - L'utilisateur peut annuler l'ajout sans modifier l'image actuellement enregistrée
+    - Une zone de recadrage est affichée sur l'image sélectionnée
+    - La zone de recadrage respecte les proportions attendues pour l'emplacement final
+    - L'utilisateur peut déplacer l'image dans la zone de recadrage
+    - L'utilisateur peut agrandir ou réduire l'image afin d'ajuster le cadrage
+    - La partie de l'image située en dehors de la zone de recadrage n'est pas conservée dans le rendu final
+    - L'utilisateur peut réinitialiser le recadrage avant de valider
+    - Une action "Valider" permet de confirmer le recadrage
+    - Au clic sur "Valider", l'image recadrée remplace la prévisualisation initiale
+    - L'image enregistrée correspond au rendu affiché dans la prévisualisation
+    - L'image enregistrée n'est pas étirée ni déformée
+    - L'enregistrement respecte les règles définies dans l'US d'ajout d'image concernée
+    - Pour l'image descriptive d'une activité nationale, l'enregistrement respecte l'US #1153
+    - Les indications de format, la prévisualisation et le recadrage sont disponibles quel que soit l'emplacement de dépôt de l'image
+    - Les proportions de la zone de recadrage peuvent varier selon l'emplacement d'affichage
+    - La modification d'une image existante permet de sélectionner une nouvelle image et de la recadrer
+    - L'annulation de la modification conserve l'image précédemment enregistrée
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "me connecter" l'utilisateur arrive sur la page d'accueil correspondant à son profil
@@ -2166,16 +2253,6 @@
     - Tant que le titre ou la thématique ne sont pas renseignés, le bouton "Enregistrer pour plus tard" est grisé
     - Les autres sections de l’activité ne sont pas obligatoires pour enregistrer un brouillon
     - Si le titre et la thématique sont renseignés, toutes les informations déjà saisies dans les autres sections sont sauvegardées
-- [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une activité publiée sans apprenants inscrits peut être modifiée
-    - Au clic sur "Modifier", le staff accède au formulaire de modification de l’activité
-    - Le statut publié de l’activité ne bloque pas la modification si aucun apprenant n’est inscrit
-    - L’utilisateur peut modifier tous les éléments de l’activité, qu’il s’agisse du contenu ou de la présentation
-    - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
-    - Une sauvegarde automatique a lieu 5 secondes après la dernière action utilisateur
-    - Les modifications sauvegardées sont prises en compte dans l’activité publiée
-    - Si le staff quitte sans attendre la sauvegarde automatique, les dernières modifications non sauvegardées ne sont pas prises en compte
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
