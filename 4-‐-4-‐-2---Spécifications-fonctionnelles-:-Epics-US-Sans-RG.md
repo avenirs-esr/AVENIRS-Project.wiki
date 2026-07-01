@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 28/06/2026 à 05:22:16*
+*Généré automatiquement le 01/07/2026 à 05:21:50*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 488
-- **linkedUserStories:** 336
-- **orphanUserStories:** 152
+- **totalUserStories:** 487
+- **linkedUserStories:** 333
+- **orphanUserStories:** 154
 
 ## 🚀 Epics et User Stories
 
@@ -98,7 +98,7 @@
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences de la formation
 
-**État:** OPEN | **User Stories:** 55 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 54 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -156,7 +156,6 @@
 - [#532](https://github.com/avenirs-esr/AVENIRS-Project/issues/532): Consulter la page progression d’une compétence - *À Refiner (à corriger)* (OPEN)
 - [#1076](https://github.com/avenirs-esr/AVENIRS-Project/issues/1076): Consulter les éléments associés d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1078](https://github.com/avenirs-esr/AVENIRS-Project/issues/1078): Associer une activité de "Construire mon projet de vie" depuis le détail d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#9](https://github.com/avenirs-esr/AVENIRS-Project/issues/9): [EPIC][MVP] Edition et partage de synthèses
 
@@ -233,7 +232,7 @@
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (OPEN)
 - [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
 - [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (OPEN)
+- [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (CLOSED)
 - [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
 - [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
@@ -414,7 +413,7 @@
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (OPEN)
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) ou des traces associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): [EPIC][V1] Gestion des kits
@@ -432,34 +431,29 @@
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 16 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
+- [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
-- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
-- [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (OPEN)
+- [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (CLOSED)
+- [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (CLOSED)
 - [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
 - [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (OPEN)
 - [#1652](https://github.com/avenirs-esr/AVENIRS-Project/issues/1652): Être notifié en cas de demande de feedback - *N/A* (OPEN)
 - [#1654](https://github.com/avenirs-esr/AVENIRS-Project/issues/1654): Envoyer un feedback - *N/A* (OPEN)
 - [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (OPEN)
-- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *EPIC* (OPEN)
+- [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *EPIC* (CLOSED)
 - [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (OPEN)
 - [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
 
 ### ✨ Epic [#1857](https://github.com/avenirs-esr/AVENIRS-Project/issues/1857): [EPIC][V2] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1858](https://github.com/avenirs-esr/AVENIRS-Project/issues/1858): [EPIC][V3] Gestion des Activités
 
@@ -467,10 +461,11 @@
 
 ### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
+- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
@@ -719,12 +714,11 @@
 
 ### ✨ Epic [#1968](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968): [EPIC][MVP] Gestion des kits
 
-**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 
@@ -841,10 +835,12 @@
 - [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *Annulée* (OPEN)
 - [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *Annulée* (OPEN)
 - [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
+- [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
+- [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
 - [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Annulée* (OPEN)
 - [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): Réaliser une activité projet de vie poussée particulièrement à mon contexte cohorte - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -865,6 +861,7 @@
 - [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1449](https://github.com/avenirs-esr/AVENIRS-Project/issues/1449): Naviguer dans la page de préparation de la publication d'une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1450](https://github.com/avenirs-esr/AVENIRS-Project/issues/1450): Consulter la liste exhaustive des activités publiées dans la bibliothèque des activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
 - [#208](https://github.com/avenirs-esr/AVENIRS-Project/issues/208): Utiliser un éditeur WYSIWYG - *Annulée* (OPEN)
 - [#555](https://github.com/avenirs-esr/AVENIRS-Project/issues/555): Valoriser un élément sur le CV - *N/A* (OPEN)
 - [#656](https://github.com/avenirs-esr/AVENIRS-Project/issues/656): [US]: Erreur - US à réutiliser - *N/A* (OPEN)
@@ -881,7 +878,6 @@
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
-- [#1845](https://github.com/avenirs-esr/AVENIRS-Project/issues/1845): Modifier une activité publiée sans inscrits - *N/A* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
