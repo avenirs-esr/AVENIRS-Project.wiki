@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 01/07/2026 à 05:22:31*
+*Généré automatiquement le 02/07/2026 à 04:58:36*
 
 ## 📈 Statistiques
 
@@ -1660,14 +1660,14 @@
 
 #### ⚡️ User Stories
 
-- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "faire une demande de feedback" #1098
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
     - Lorsqu'il n'y a pas de feedback reçu, une mention s'affiche "Vous n’avez aucun feedback pour le moment."
     - Le nombre de feedback reçu s'incrémente dans le titre "Feedback(s) reçu(s) (n)"
     - Lorsqu'il y a plusieurs feedbacks, ils s'affichent les uns à la suite des autres, par ordre antéchronologique : du plus récent au plus ancien
-- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à la demande de feedback présentant l'explication ci après "Lorsque le paramètre est désactivé, les apprenants ne peuvent pas demander de feedback sur leur activité en passant par COFOLIO"
     - Ce paramètre est présenté sous forme d’option activable ou désactivable, par défaut l'option est activée.
