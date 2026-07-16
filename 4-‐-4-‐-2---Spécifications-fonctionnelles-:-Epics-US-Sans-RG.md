@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 02/07/2026 à 04:57:54*
+*Généré automatiquement le 16/07/2026 à 06:45:17*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 487
+- **totalUserStories:** 488
 - **linkedUserStories:** 333
-- **orphanUserStories:** 154
+- **orphanUserStories:** 155
 
 ## 🚀 Epics et User Stories
 
@@ -171,7 +171,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 71 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 70 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -230,7 +230,6 @@
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (OPEN)
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
 - [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (CLOSED)
 - [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
@@ -240,11 +239,11 @@
 - [#1529](https://github.com/avenirs-esr/AVENIRS-Project/issues/1529): Consulter l'extrait du catalogue - *N/A* (OPEN)
 - [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité nationale publiée - *N/A* (OPEN)
 - [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
-- [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un document ou lien d'une activité publiée ou non publiée - *N/A* (OPEN)
+- [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un/des document(s) ou lien(s) d'une activité publiée ou non publiée - *N/A* (OPEN)
 - [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
 - [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
-- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée avec inscrits - *N/A* (OPEN)
-- [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Informer les apprenants inscrits qu’une activité a été modifiée - *N/A* (OPEN)
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (OPEN)
+- [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Notifier les apprenants inscrits qu’une activité a été modifiée - *N/A* (OPEN)
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): [EPIC][V2] Gestion des pages libres
@@ -411,7 +410,7 @@
 
 - [#702](https://github.com/avenirs-esr/AVENIRS-Project/issues/702): Modifier une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (OPEN)
-- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer un élément à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) ou des traces associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -461,11 +460,12 @@
 
 ### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
@@ -486,7 +486,7 @@
 
 #### ⚡️ User Stories
 
-- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#1869](https://github.com/avenirs-esr/AVENIRS-Project/issues/1869): [EPIC][V1] Gestion des compétences de la formation
 
@@ -498,9 +498,9 @@
 
 #### ⚡️ User Stories
 
-- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer un élément à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
-- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une expérience déclarée à une trace depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une expérience déclarée à une compétence déclarée depuis le détail d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer des compétences déclarées et des traces à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une trace à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#1871](https://github.com/avenirs-esr/AVENIRS-Project/issues/1871): [EPIC][V1] Gestion des feedback
@@ -509,7 +509,7 @@
 
 #### ⚡️ User Stories
 
-- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un document joint à un feedback - *N/A* (OPEN)
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un/des documents joint à un feedback - *N/A* (OPEN)
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
@@ -878,6 +878,7 @@
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
+- [#2075](https://github.com/avenirs-esr/AVENIRS-Project/issues/2075): Personnalisation des éléments d'accessibilité - *N/A* (OPEN)
 
 ---
 *Ce rapport est généré automatiquement par le workflow GitHub Actions.*
