@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 16/07/2026 à 06:44:32*
+*Généré automatiquement le 23/07/2026 à 07:13:57*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 333
-- **orphanUserStories:** 155
+- **linkedUserStories:** 309
+- **orphanUserStories:** 179
 
 ## 🚀 Epics et User Stories
 
@@ -17,12 +17,12 @@
 
 ### ✨ Epic [#3](https://github.com/avenirs-esr/AVENIRS-Project/issues/3): [EPIC][MVP] Gestion du profil
 
-**État:** OPEN | **User Stories:** 17 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#516](https://github.com/avenirs-esr/AVENIRS-Project/issues/516): Supprimer ma photo de profil  - *Done* (CLOSED)
-- [#96](https://github.com/avenirs-esr/AVENIRS-Project/issues/96): Modifier mon profil - *Done* (OPEN)
+- [#96](https://github.com/avenirs-esr/AVENIRS-Project/issues/96): Modifier mon profil - *Done* (CLOSED)
 - [#510](https://github.com/avenirs-esr/AVENIRS-Project/issues/510): Gestion des photos du profil et de couverture - *Done* (CLOSED)
 - [#69](https://github.com/avenirs-esr/AVENIRS-Project/issues/69): Consultation du profil - *Done* (CLOSED)
 - [#123](https://github.com/avenirs-esr/AVENIRS-Project/issues/123): Modifier ma photo de couverture - *Done* (CLOSED)
@@ -32,15 +32,6 @@
   - **🔍️ Règles de gestion:**
     - Les éléments affichés correspondent à ceux définis dans l’US #69
     - Les règles de gestion, contraintes fonctionnelles, contraintes légales et contraintes de sécurité sont identiques à celles définies dans l’US de consultation du profil apprenant
-- [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - le drawer s’ouvre sur les sections sous forme d’accordéons et la section "Identité" permet l’accès aux champs d’identité
-    - les champs "Nom" et "Prénom" sont affichés en lecture seule (champ désactivé ou non éditable)
-    - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
-    - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
-    - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
-- [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1074](https://github.com/avenirs-esr/AVENIRS-Project/issues/1074): Préparer la déconnexion de cofolio - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "me déconnecter" un message de confirmation s'affiche  "Vous êtes sur le point de vous déconnecter."
@@ -89,13 +80,13 @@
   - **🔍️ Règles de gestion:**
     - Le bouton "Modifier" est renommé "Modifier mon profil"
     - Le bouton conserve le même comportement fonctionnel que précédemment
-    - Au clic sur "Modifier ma bio", le drawer de modification du profil (#121) s’ouvre
+    - Au clic sur "Modifier mon profil", le drawer de modification du profil (#121) s’ouvre
     - Le changement concerne uniquement le libellé du bouton
     - Les autres fonctionnalités de modification du profil restent inchangées
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 50 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 47 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -105,16 +96,10 @@
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentée en début de process de modification (critère 1)
 - [#40](https://github.com/avenirs-esr/AVENIRS-Project/issues/40): Consulter le détail de la trace - *Blocked [A suivre dans le kanban COFOLIO]* (OPEN)
-- [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Blocked [A suivre dans le kanban COFOLIO]* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - l'étudiant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
-    - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
-    - la liste des propositions de cette liste déroulante se compose de la liste exhaustive des compétences visées par mes formations actuelles et passées #83 et de la liste exhaustive de mes compétences complémentaires #84
-    - au sein de cette liste, les compétences sont classées par ordre alphabétique.
-- [#223](https://github.com/avenirs-esr/AVENIRS-Project/issues/223): Consulter la liste exhaustive de mes traces associées - *Done* (OPEN)
+- [#223](https://github.com/avenirs-esr/AVENIRS-Project/issues/223): Consulter la liste exhaustive de mes traces associées - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - les traces associées sont classées par ordre antéchronologique, en fonction de leur date de dernière modification.
-- [#212](https://github.com/avenirs-esr/AVENIRS-Project/issues/212): Associer une trace à un niveau de compétence depuis la bibliothèque de traces - *Done* (OPEN)
+- [#212](https://github.com/avenirs-esr/AVENIRS-Project/issues/212): Associer une trace à un niveau de compétence depuis la bibliothèque de traces - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - l’étudiant peut sélectionner exclusivement de niveaux de compétences ayant le statut “En cours d'acquisition”.
     - les niveaux de compétences n’ayant pas le statut “En cours d'acquisition” ne sont pas remontées.
@@ -189,16 +174,7 @@
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
-- [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - si la trace est associée à un élément se situant dans "Construire mon projet de vie" (comme une compétence déclarée) , alors la mention “Projet de vie” apparaît.  **A VERIFIER TSO/MLE**
 - [#612](https://github.com/avenirs-esr/AVENIRS-Project/issues/612): [US]: Implémenter les règles de gestion modification de trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - L'étudiant peut sélectionner plusieurs traces à associer
-    - Les traces sont classées par section (mes traces non associées et mes traces associées) et par ordre alphabétique
 - [#749](https://github.com/avenirs-esr/AVENIRS-Project/issues/749): Télécharger un document joint - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les documents joints sont affichés dans une section dédiée "Documents joints"
@@ -397,27 +373,19 @@
 
 ### ✨ Epic [#4](https://github.com/avenirs-esr/AVENIRS-Project/issues/4): [EPIC][MVP] Gestion des compétences de la formation
 
-**État:** OPEN | **User Stories:** 54 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 51 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#703](https://github.com/avenirs-esr/AVENIRS-Project/issues/703): Gérer les associations d'une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#703](https://github.com/avenirs-esr/AVENIRS-Project/issues/703): Gérer les associations d'une compétence déclarée - *À Refiner (à corriger)* (CLOSED)
 - [#12](https://github.com/avenirs-esr/AVENIRS-Project/issues/12): Ajouter une compétence établissement - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#251](https://github.com/avenirs-esr/AVENIRS-Project/issues/251): Consulter les statuts d'une compétence visée par ma ou mes formation(s) - *Done* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - le statut d'un niveau de compétence terminé est attribué par l'enseignant **US à créer**
 - [#155](https://github.com/avenirs-esr/AVENIRS-Project/issues/155): Filtrer mes compétences - *Done* (CLOSED)
-- [#156](https://github.com/avenirs-esr/AVENIRS-Project/issues/156): Trier mes compétences  - *Done* (OPEN)
 - [#633](https://github.com/avenirs-esr/AVENIRS-Project/issues/633): Trier mes formations vérifiées - *À Refiner (à corriger)* (OPEN)
 - [#17](https://github.com/avenirs-esr/AVENIRS-Project/issues/17): Supprimer une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#64](https://github.com/avenirs-esr/AVENIRS-Project/issues/64): Filtrer mes compétences complémentaires - *À Refiner (à corriger)* (OPEN)
 - [#177](https://github.com/avenirs-esr/AVENIRS-Project/issues/177): Trier mes compétences complémentaires - *Backlog (à relire)* (OPEN)
 - [#71](https://github.com/avenirs-esr/AVENIRS-Project/issues/71): Widget "Les compétences visées par ma formation" - *Done* (CLOSED)
 - [#11](https://github.com/avenirs-esr/AVENIRS-Project/issues/11): Consulter la liste exhaustive des compétences visées par mes formations actuelles - *Done* (CLOSED)
-- [#39](https://github.com/avenirs-esr/AVENIRS-Project/issues/39): Consulter le détail d'une compétence visée par ma formation - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - elles sont rangées par date de début (NB : si l'étudiant redouble et fait 2 fois un niveau il aura 2 fois l'onglet de "niveau")
-    - lorsque le menu est réduit, les labels des entrées du menu disparaissent, ne restent que les icônes.
 - [#157](https://github.com/avenirs-esr/AVENIRS-Project/issues/157): Rechercher une compétence - *À Refiner (à corriger)* (OPEN)
 - [#178](https://github.com/avenirs-esr/AVENIRS-Project/issues/178): Rechercher une compétence complémentaire - *À Refiner (à corriger)* (OPEN)
 - [#316](https://github.com/avenirs-esr/AVENIRS-Project/issues/316): M'auto-évaluer dans un niveau de compétence - *À Refiner (à corriger)* (OPEN)
@@ -539,7 +507,7 @@
 - [#41](https://github.com/avenirs-esr/AVENIRS-Project/issues/41): Consulter le détail d'une AMS - *À Refiner (à corriger)* (OPEN)
 - [#357](https://github.com/avenirs-esr/AVENIRS-Project/issues/357): Consulter les compétences visées dans le cadre d'une AMS - *À Refiner (à corriger)* (OPEN)
 - [#361](https://github.com/avenirs-esr/AVENIRS-Project/issues/361): Télécharger le contenu de son AMS - *À Refiner (à corriger)* (OPEN)
-- [#958](https://github.com/avenirs-esr/AVENIRS-Project/issues/958): Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#958](https://github.com/avenirs-esr/AVENIRS-Project/issues/958): Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - 400 caractères maximum espace compris.
     - l'accès rapide "voir toutes les activités" emmène l'utilisateur sur le filtre "Toutes les activités"
@@ -779,7 +747,7 @@
     - La taille maximale autorisée par fichier est de 5 Mo
     - Si le format n’est pas accepté, un message d’erreur est affiché : "Le format du fichier n'est pas accepté"
     - Si la taille dépasse la limite autorisée, un message d’erreur est affiché : "La taille du fichier dépasse la limite autorisée"
-- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - La section en accordéon est intitulée "Consigne".
     - Le champ "consigne" correspond à la "description" de l'activité côté apprenant.
@@ -823,7 +791,7 @@
     - Si une date de fin est renseignée, elle ne peut pas être antérieure à la date de début
     - Au clic sur l’action d’enregistrement de l’activité, les dates de début et de fin sont sauvegardées
     - Après enregistrement, les dates saisies sont visibles lors des consultations ultérieures de l’activité
-- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (OPEN)
+- [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - la section "Modalités" est dépliable, par défaut elle est dépliée
     - Un paramètre dédié à la prise de recul est affiché dans le formulaire de l’activité avec un message précisant le fonctionnement du paramètre :
@@ -831,7 +799,7 @@
     - Lorsque l’option est désactivée, la section liée à la prise de recul et les éléments associés ne sont pas visibles côté apprenant
     - Lorsque la prise de recul est désactivée le paramètre d'association de trace l'est également automatiquement.
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
-- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités, il clique sur "Créer une activité"
     - Au clic sur cette action, une modale s'ouvre, permettant à l'utilisateur de renseigner le titre de l'activité
@@ -850,7 +818,7 @@
     - Les informations affichées correspondent aux paramètres configurés lors de la création ou de la modification de l’activité
     - Les informations peuvent inclure :
     - Si une des ces informations n'est pas donnée, elle ne sera pas affichée dans le détail de l'activité.
-- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (OPEN)
+- [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Supprimer" est disponible uniquement sur les activités nationales non publiées
     - Au clic sur "Supprimer l’activité", une fenêtre de confirmation s’affiche
@@ -914,7 +882,7 @@
     - Les champs obligatoires pour publier une activité sont : Titre, Thématique, Consigne, Extrait et Contexte(s) de réalisation conseillé(s)
     - Un contrôle automatique est effectué au clic sur "Publier"
     - Si au moins un des champs obligatoires est vide, la publication est impossible
-    - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne et un extrait pour publier l’activité"
+    - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne, un/des contexte(s) de réalisation conseillé(s) et un extrait pour publier l’activité"
     - Si tous les champs obligatoires sont complétés, la publication reste accessible selon le comportement défini dans l’US #1512
 - [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -986,17 +954,22 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 59 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 52 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
+- [#799](https://github.com/avenirs-esr/AVENIRS-Project/issues/799): Ajouter une formation déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
+    - le format des dates est le suivant "MM/AAAA".
+    - si la formation est en cours, l'étudiant peut activer le libellé "en cours"
+    - l’étudiant doit avoir complété l’ensemble des éléments obligatoire (intitulé, date de début /date fin ou coche "en cours" et organisme"). Dans le cas où l’étudiant tenterait d’enregistrer en laissant ces champs vides  les champs obligatoires sont mis en surbrillance rouge avec un message d'alerte “Cette information est obligatoire.”
 - [#559](https://github.com/avenirs-esr/AVENIRS-Project/issues/559): Ajouter un élément dans la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Par défaut lors de l'ajout d'un élément l'option "non évalué" est sélectionnée.
     - l'option "non évaluée" agit pour les besoins de classement des éléments comme un niveau 0 **
     - L'ajout d'un intitulé est obligatoire pour chaque élément, l'enregistrement ne peut se faire si le champ est vide, un message d'erreur apparait demandant de renseigner l'élément
     - les éléments sont classés par ordre "d'importance" puis par ordre chronologique. (Les plus récents et les plus importants en premier)
-- [#83](https://github.com/avenirs-esr/AVENIRS-Project/issues/83): Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées - *Done* (OPEN)
 - [#401](https://github.com/avenirs-esr/AVENIRS-Project/issues/401): Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire - *Done* (CLOSED)
 - [#392](https://github.com/avenirs-esr/AVENIRS-Project/issues/392): M'auto-positionner lors de l'ajout d'une compétence complémentaire - *Done* (CLOSED)
 - [#403](https://github.com/avenirs-esr/AVENIRS-Project/issues/403): Consulter l'aide à la construction du projet - *Done* (CLOSED)
@@ -1006,8 +979,16 @@
     - les compétences complémentaires sont rangées dans un ordre alphabétique en fonction de l'intitulé.
 - [#389](https://github.com/avenirs-esr/AVENIRS-Project/issues/389): Naviguer sur la page "Bâtir mon projet" - *Done* (CLOSED)
 - [#427](https://github.com/avenirs-esr/AVENIRS-Project/issues/427): Choisir le nombre de compétences complémentaires affichées par page - *Done* (CLOSED)
-- [#388](https://github.com/avenirs-esr/AVENIRS-Project/issues/388): Naviguer sur la page "Mon parcours" - *Done* (OPEN)
+- [#388](https://github.com/avenirs-esr/AVENIRS-Project/issues/388): Naviguer sur la page "Mon parcours" - *Done* (CLOSED)
 - [#61](https://github.com/avenirs-esr/AVENIRS-Project/issues/61): Ajouter une compétence complémentaire - *Done* (CLOSED)
+- [#632](https://github.com/avenirs-esr/AVENIRS-Project/issues/632): Modifier ma formation déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
+    - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
+    - le format est le suivant "MM/AAAA".
+    - si la formation est en cours, l'étudiant peut activer le libellé "en cours"
+    - un contrôle sur le fait que l'élément renseigné est bien de type "lien" est effectué.
+    - si ce n'est pas un lien, le message d'erreur "Lien non valide"
 - [#85](https://github.com/avenirs-esr/AVENIRS-Project/issues/85): Consulter la frise chronologique synthèse de mon parcours - *À Refiner (à corriger)* (OPEN)
 - [#746](https://github.com/avenirs-esr/AVENIRS-Project/issues/746): Consulter une catégorie fixe de "Qui je suis" - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
@@ -1053,12 +1034,11 @@
     - Les catégories déjà utilisée n'est plus affichée dans les choix
     - Si toutes les catégories sont déjà ajoutées, un message s'affiche "vous avez ajouté toutes les catégories actuellement disponible sur COFOLIO"
     - Lors de l’ajout, les catégories se rangent dans l'ordre de la liste les unes à la suite des autres, sans laisser d'espace dans l'éventualité où une ou plusieurs catégories intermédiaires n'ont pas été sélectionnées.
-- [#734](https://github.com/avenirs-esr/AVENIRS-Project/issues/734): Consulter le détail d'un élément de "Qui je suis"  - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#734](https://github.com/avenirs-esr/AVENIRS-Project/issues/734): Consulter le détail d'un élément de "Qui je suis"  - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Tous les champs sont en lecture seule dans cette US (voir US 729).
     - Les étoiles de degré d’importance sont affichées selon la valeur enregistrée mais non interactives.
 - [#243](https://github.com/avenirs-esr/AVENIRS-Project/issues/243): Modifier la période d'affichage de la frise chronologique synthèse de mon parcours - *À Refiner (à corriger)* (OPEN)
-- [#426](https://github.com/avenirs-esr/AVENIRS-Project/issues/426): Choisir le nombre de compétences APC affichées par page - *Done* (OPEN)
 - [#543](https://github.com/avenirs-esr/AVENIRS-Project/issues/543): Consulter le détail d'une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le nombre total d'associations référencées dans la compétence déclarée est affiché dans le libellé du titre comme suit : Mes associations (x)
@@ -1066,13 +1046,12 @@
   - **🔍️ Règles de gestion:**
     - La bio est la première catégorie de la section "me connaître"
     - Cette catégorie est fixe, l'apprenant ne peut pas la supprimer
-- [#564](https://github.com/avenirs-esr/AVENIRS-Project/issues/564): Explorer mes futurs : Consulter les consignes de l'espace - *Backlog (à relire)* (OPEN)
 - [#726](https://github.com/avenirs-esr/AVENIRS-Project/issues/726): Modifier ma bio dans la section "Qui je suis" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#838](https://github.com/avenirs-esr/AVENIRS-Project/issues/838): Consulter le détail d'une formation déclarée - *In review [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#838](https://github.com/avenirs-esr/AVENIRS-Project/issues/838): Consulter le détail d'une formation déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - les expériences sont rangées dans un ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste. (comme sur la liste exhaustive)
     - seul l'intitulé de la formation s'affiche
-- [#860](https://github.com/avenirs-esr/AVENIRS-Project/issues/860): Supprimer une formation déclarée - *Backlog (à relire)* (OPEN)
+- [#860](https://github.com/avenirs-esr/AVENIRS-Project/issues/860): Supprimer une formation déclarée - *Backlog (à relire)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - la suppression agit en cascade
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la formation est conservée.
@@ -1444,50 +1423,19 @@
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et aucune modification n’est apportée à la fiche.
     - Au clic sur "Confirmer", la fiche est définitivement supprimée ainsi que l’ensemble de ses associations.
     - Après la suppression, un message de confirmation s’affiche indiquant :
-- [#563](https://github.com/avenirs-esr/AVENIRS-Project/issues/563): Renseigner Qui je suis : Mes souhaits géographiques - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les souhaits géographiques sont rangés dans l'ordre de modification (les plus récentes sont en premier)
-    - tous les champs sont optionnels et peuvent être rempli comme le souhaite l'utilisateur
-    - L'utilisateur peut renseigner jusqu'à 15 souhait géographique (à vérifier avec le métier)
-- [#725](https://github.com/avenirs-esr/AVENIRS-Project/issues/725): Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis" - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une seule option est cliquable
-    - Notation par défaut de 1/5 à 5/5
-- [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
-    - Les compétences déclarées sont classées par ordre alphabétique
 - [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
     - Le champ est affiché dans l’onglet "Ma compétence déclarée"
     - Le nombre de caractères est limité à 4000, espaces inclus"
-- [#557](https://github.com/avenirs-esr/AVENIRS-Project/issues/557): Renseigner mes points forts - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les points forts sont rangés dans l'ordre de modification (les plus récents sont en premier)
-- [#558](https://github.com/avenirs-esr/AVENIRS-Project/issues/558): Renseigner mes axes d'amélioration - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les axes d'amélioration sont rangés dans l'ordre de modification (les plus récents sont en premier)
-- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Si l’expérience déclarée possède une date de début et une date de fin, la période s’affiche au format "MM/AAAA - MM/AAAA"
-    - La période est affichée dans la card de l’expérience déclarée
-    - Si l’expérience déclarée est renseignée comme "en cours", un badge/tag "En cours" est affiché dans la card
-    - Le badge/tag remplace l’affichage de la date de fin
-    - Les expériences déclarées restent rangées dans un ordre antéchronologique puis alphabétique conformément à l’US #659
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 11 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#88](https://github.com/avenirs-esr/AVENIRS-Project/issues/88): Personnaliser ma page d'accueil - *À Refiner (à corriger)* (OPEN)
 - [#68](https://github.com/avenirs-esr/AVENIRS-Project/issues/68): Consulter le header de mon COFOLIO d'apprenant - *Done* (CLOSED)
-- [#37](https://github.com/avenirs-esr/AVENIRS-Project/issues/37): Traduire mon portfolio dans une autre langue - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#220](https://github.com/avenirs-esr/AVENIRS-Project/issues/220): Me connecter à mon Cofolio - *À Refiner (à corriger)* (OPEN)
-- [#221](https://github.com/avenirs-esr/AVENIRS-Project/issues/221): Créer mon compte Cofolio - *À Refiner (à corriger)* (OPEN)
 - [#866](https://github.com/avenirs-esr/AVENIRS-Project/issues/866): [EVOLUTION]: Mise en oeuvre d'un contrôle sur les champs "lien" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
@@ -1547,11 +1495,11 @@
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
-**État:** OPEN | **User Stories:** 10 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 8 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#62](https://github.com/avenirs-esr/AVENIRS-Project/issues/62): Ajouter une expérience déclarée - *Backlog (à relire)* (OPEN)
+- [#62](https://github.com/avenirs-esr/AVENIRS-Project/issues/62): Ajouter une expérience déclarée - *Backlog (à relire)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
     - le format des dates est le suivant "MM/AAAA".
@@ -1568,7 +1516,6 @@
     - Si aucune expérience n’est sélectionnée, le bouton de confirmation est désactivé.
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme sans suppression.
     - Au clic sur "Confirmer", les expériences sélectionnées sont supprimées définitivement ainsi que l’ensemble de leurs associations.
-- [#82](https://github.com/avenirs-esr/AVENIRS-Project/issues/82): Consulter mes dernières expériences - *À Refiner (à corriger)* (OPEN)
 - [#239](https://github.com/avenirs-esr/AVENIRS-Project/issues/239): Consulter le détail d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - les expériences sont rangées dans un ordre antéchronologique puis par ordre alphabétique. Les plus récentes (champs : date de fin ou coche "en cours") apparaissent en premier dans la liste. (comme sur la liste exhaustive)
@@ -1579,17 +1526,7 @@
     - Si un de ces éléments n'est pas renseigné par l'étudiant alors il ne s'affiche pas dans la card.
     - par défaut, l’affichage est de 4 expériences par page.
     - si le nombre total d'expériences dépasse le nombre sélectionné, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune le nombre d'expériences défini par l’utilisateur.
-- [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - les expériences vérifiées sont rangées dans un ordre antéchronologique. Les plus récentes (champs : date de début) apparaissent en premier dans la liste.
-    - Si pas d'expérience vérifiée, un écran affiche : "vous n'avez aucune expérience vérifiée dans votre espace"
-    - Les expériences vérifiées sont rangées dans un ordre antéchronologique.
-    - Si un filtre est mis et qu'aucune expérience vérifiée n'y est rattachée, un écran affiche : "vous n'avez aucune expérience vérifiée dans votre espace"
-    - par défaut, l’affichage est de 4 expériences par page. L'apprenant peut choisir entre 4/8/12 [#837](https://github.com/avenirs-esr/AVENIRS-Project/issues/837)
-    - par défaut, l'entrée dans la liste des expériences se fait sur la page 1.
-    - si le nombre total d'expériences ne dépasse pas le chiffre 4, aucune information de page ne s'affiche sur l'écran.
-    - si le nombre total d'expériences dépasse le chiffre 4, celles-ci sont automatiquement réparties sur une seconde page et ainsi de suite.
-- [#814](https://github.com/avenirs-esr/AVENIRS-Project/issues/814): Modifier mon expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#814](https://github.com/avenirs-esr/AVENIRS-Project/issues/814): Modifier mon expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
     - le champ est vide par défaut
@@ -1612,17 +1549,11 @@
 
 ### ✨ Epic [#574](https://github.com/avenirs-esr/AVENIRS-Project/issues/574): [EPIC][MVP] Gestion des formations
 
-**État:** OPEN | **User Stories:** 9 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#799](https://github.com/avenirs-esr/AVENIRS-Project/issues/799): Ajouter une formation déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
-    - le format des dates est le suivant "MM/AAAA".
-    - si la formation est en cours, l'étudiant peut activer le libellé "en cours"
-    - l’étudiant doit avoir complété l’ensemble des éléments obligatoire (intitulé, date de début /date fin ou coche "en cours" et organisme"). Dans le cas où l’étudiant tenterait d’enregistrer en laissant ces champs vides  les champs obligatoires sont mis en surbrillance rouge avec un message d'alerte “Cette information est obligatoire.”
-- [#553](https://github.com/avenirs-esr/AVENIRS-Project/issues/553): Consulter la liste exhaustive de mes formations déclarées - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#553](https://github.com/avenirs-esr/AVENIRS-Project/issues/553): Consulter la liste exhaustive de mes formations déclarées - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le sélecteur est par défaut activé sur les formations déclarées
     - Les deux sections ne sont pas cumulables. Au clic sur l'une, la page se rafraîchît et appelle seulement les formations présentes dans la section correspondante.
@@ -1630,27 +1561,6 @@
     - Si un de ces éléments n'est pas renseigné par l'étudiant alors il ne s'affiche pas dans la card.
     - Par défaut, l'affichage est de 8 formations déclarées par page
     - Si le nombre de formations déclarées dépassent le nombre sélectionné, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune le nombre de formations déclarées défini par l'étudiant.
-- [#634](https://github.com/avenirs-esr/AVENIRS-Project/issues/634): Trier mes formations déclarées - *À Refiner (à corriger)* (OPEN)
-- [#632](https://github.com/avenirs-esr/AVENIRS-Project/issues/632): Modifier ma formation déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
-    - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
-    - le format est le suivant "MM/AAAA".
-    - si la formation est en cours, l'étudiant peut activer le libellé "en cours"
-    - un contrôle sur le fait que l'élément renseigné est bien de type "lien" est effectué.
-    - si ce n'est pas un lien, le message d'erreur "Lien non valide"
-- [#630](https://github.com/avenirs-esr/AVENIRS-Project/issues/630): Filtrer mes formations vérifiées - *À Refiner (à corriger)* (OPEN)
-- [#631](https://github.com/avenirs-esr/AVENIRS-Project/issues/631): Filtrer mes formations déclarées - *À Refiner (à corriger)* (OPEN)
-- [#81](https://github.com/avenirs-esr/AVENIRS-Project/issues/81): Consulter mes dernières formations - *À Refiner (à corriger)* (OPEN)
-- [#240](https://github.com/avenirs-esr/AVENIRS-Project/issues/240): Consulter le détail d'une formation vérifiée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - elles sont rangées dans le même ordre que dans la vue liste (antéchronologique puis alphabétique)
-- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Si l'apprenant n'a aucune expérience correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - Si l'apprenant n'a aucune expérience correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - L'étudiant peut sélectionner plusieurs expériences à associer
-    - Les expériences sont classées par section (mes expérience vérifiées et mes expériences déclarées) et par ordre alphabétique
 
 ### ✨ Epic [#786](https://github.com/avenirs-esr/AVENIRS-Project/issues/786): [EPIC][V3] Paramétrage des AMS
 
@@ -1673,7 +1583,7 @@
     - Les critères d'auto-positionnement ne sont pas cumulables.
     - L'intitulé de la compétence, le référentiel ainsi que le chemin d'accès à la compétence ne sont pas modifiables.
     - A la suite de l'enregistrement des modifications un pop-up apparaît avec le message : "Compétence déclarée mise à jour"
-- [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (OPEN)
+- [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (CLOSED)
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur)
@@ -1684,7 +1594,7 @@
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Champ texte libre de 4000 caractères espaces compris
-- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/ des activité(s) ou des traces associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
@@ -1728,7 +1638,6 @@
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’apprenant peut sélectionner l’onglet "Contenu textuel"
-    - L’onglet "Contenu textuel" est distinct de l’onglet "Contenu multimédia"
     - Les éléments textuels valorisés sont répartis dans différentes sections repliables
     - Le nombre d’éléments présents dans chaque section est affiché entre parenthèses dans son intitulé
     - Au clic sur une section repliée, son contenu est affiché
@@ -1746,8 +1655,15 @@
     - Une section reste affichée même lorsqu’elle ne contient aucun élément valorisé
     - Lorsqu’une section est vide, un message placeholder est affiché
     - Le message affiché est : "Vous n’avez pas encore valorisé ce type de contenu, ajoutez et valorisez [un type d’élément] afin de constituer votre kit"
-    - Le type d’élément mentionné dans le message est adapté à la section consultée
-    - Le type d’élément mentionné dans le message comporte un lien hypertexte permettant d’accéder à la page correspondante
+    - Lorsqu’une section est dépliée, chaque élément valorisé comporte une action permettant d’y accéder avec le bouton "Accéder"
+    - L’action est affichée au niveau de l’élément concerné
+    - Chaque section comporte un bouton "Voir toutes mes [nom de la catégorie]" permettant d’accéder à la liste exhaustive des éléments correspondants (sauf quand ce n'est pas possible)
+    - Au clic sur le bouton, l’apprenant accède à la page contenant la liste des éléments correspondant à la section
+    - Pour la section "Mes expériences professionnelles (n)", la liste des expériences déclarées est ouverte (car ce n'est pas possible de filtré sur le type "Professionnelle")
+    - Pour la section "Autres expériences (n)", la liste des expériences déclarées est ouverte (car ce n'est pas possible de filtré sur le type "Personnelle")
+    - Pour la section "Centres d’intérêts (n)", l’apprenant accède aux éléments de la catégorie "Centres d’intérêt" de la section "Qui je suis"
+    - Pour la section "Autres informations (n)", l’apprenant accède au début de la page "Qui je suis"
+    - L’action permettant d’accéder à la liste exhaustive est disponible lorsque la section est repliée ou dépliée
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de la compétence déclarée
@@ -1824,7 +1740,7 @@
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 15 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1842,14 +1758,6 @@
     - Lorsque l’option est activée, la demande de feedback est rendue disponible côté apprenant, il pourra alors "envoyer [son] mon activité" #1098
     - Lorsque l’option est désactivée, aucune action liée à la demande de feedback n’est visible côté apprenant ; il pourra uniquement "terminer" l'activité.  #1062
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la demande de feedback est sauvegardé
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
-    - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
-    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
-    - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
-    - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
-    - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
 - [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] itérations maximum"
@@ -1922,9 +1830,9 @@
     - S'il atteint la limite de caractères un message lui indique "Veuillez limiter votre saisie à 2000 caractères"
     - une fois envoyé le feedback rejoint l'historique des feedbacks #1672
     - la demande de feedback passe de "non traitées" ou "nouvelle" à "envoyée"
-- [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (OPEN)
+- [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
-    - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
+    - la section se nomme "[Titre de l'activité]"
     - la section est par défaut repliée
     - le texte affiché correspond à la consigne renseignée lors de la création ou modification de l'activité #1157
 - [#1656](https://github.com/avenirs-esr/AVENIRS-Project/issues/1656): Consulter le détail de la demande de feedback - *EPIC* (CLOSED)
@@ -1983,7 +1891,23 @@
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
+    - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
+    - Les compétences déclarées sont classées par ordre alphabétique
+- [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
+- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l’expérience déclarée possède une date de début et une date de fin, la période s’affiche au format "MM/AAAA - MM/AAAA"
+    - La période est affichée dans la card de l’expérience déclarée
+    - Si l’expérience déclarée est renseignée comme "en cours", un badge/tag "En cours" est affiché dans la card
+    - Le badge/tag remplace l’affichage de la date de fin
+    - Les expériences déclarées restent rangées dans un ordre antéchronologique puis alphabétique conformément à l’US #659
 
 ### ✨ Epic [#1866](https://github.com/avenirs-esr/AVENIRS-Project/issues/1866): [EPIC][V1] Edition et partage de synthèses
 
@@ -2029,7 +1953,7 @@
 
 #### ⚡️ User Stories
 
-- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer des compétences déclarées et des traces à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un drawer s'ouvre permettant à l'apprenant de choisir les contenus à associer
     - Les catégories proposées sont "Mes compétences déclarées" et "Mes traces"
@@ -2051,7 +1975,7 @@
     - Les associations sont bidirectionnelles et sont également visibles depuis le détail des compétences déclarées et des traces associées
     - Au clic sur "Annuler" dans le drawer, les associations sélectionnées depuis son ouverture ne sont pas conservées et l'apprenant revient au formulaire d'ajout de l'expérience déclarée
     - Au clic sur "Annuler" depuis le formulaire d'ajout, la création de l'expérience déclarée et les associations sélectionnées ne sont pas enregistrées
-- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une trace à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux associations possibles avec une compétence déclarée ou une trace
     - Au clic sur l'association d'une trace, une modale s'ouvre permettant à l'apprenant de sélectionner les traces à associer
@@ -2089,18 +2013,42 @@
     - Au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées]"
     - Lors de la confirmation, les compétences déclarées sélectionnées sont associées à l'expérience déclarée
     - Lors de la confirmation, un toaster affiche le message : "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie « Mes compétences associées »"
-- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs association(s) d'une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
-    - Si une catégorie n'est pas disponible à la suppression, le bouton n'est pas actif.
-    - Depuis la modale, l’apprenant peut sélectionner une ou plusieurs associations à supprimer.
-    - Le bouton d’action affiche dynamiquement le nombre d'associations sélectionnées : “Supprimer les associations sélectionnées (n)”
-    - Si l'apprenant ne sélectionne aucune association, le bouton "Supprimer les associations sélectionnées (n)" n'est pas actif.
-    - Au clic sur “Supprimer les associations sélectionnées (n)”, une fenêtre de confirmation s’affiche listant les éléments concernés et le message : “Êtes-vous certain(e) de vouloir supprimer cette(ces) association(s) ?”
-    - L’apprenant peut choisir entre “Annuler” ou “Confirmer"
-    - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
-    - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
-    - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
+    - L'action "Supprimer..." est disponible lorsque l'expérience déclarée possède au moins un élément associé
+    - Au clic sur l'action "Supprimer...", un menu présente les catégories d'associations pouvant être supprimées
+    - Une entrée "Mes traces associées" est proposée lorsque l'expérience déclarée possède au moins une trace associée
+    - L'entrée "Mes traces associées" est désactivée lorsque l'expérience déclarée ne possède aucune trace associée
+    - Au clic sur l'entrée "Mes traces associées", une modale contenant uniquement les traces associées à l'expérience déclarée s'ouvre
+    - Les compétences déclarées associées ne sont pas affichées dans cette modale
+    - L'ouverture de la modale n'entraîne aucune suppression d'association
+    - Seules les traces associées à l'expérience déclarée consultée sont affichées
+    - Les traces associées à d'autres expériences déclarées ne sont pas affichées
+    - Chaque trace est identifiable par son intitulé
+    - Une même trace n'est affichée qu'une seule fois
+    - L'affichage d'une trace dans la modale ne modifie ni son contenu ni ses autres associations
+    - Chaque trace associée peut être sélectionnée individuellement
+    - L'apprenant peut sélectionner plusieurs traces dans la même modale
+    - Une trace sélectionnée peut être désélectionnée avant la confirmation
+    - Le bouton d'action affiche dynamiquement le nombre d'associations sélectionnées sous la forme "Supprimer les associations sélectionnées (n)"
+    - Le nombre affiché correspond uniquement aux associations de traces sélectionnées dans la modale
+    - Le bouton "Supprimer les associations sélectionnées (n)" est désactivé tant qu'aucune trace n'est sélectionnée
+    - Au clic sur "Supprimer les associations sélectionnées (n)", une fenêtre de confirmation est affichée
+    - La fenêtre de confirmation présente les traces concernées par la suppression
+    - Le message "Êtes-vous certain(e) de vouloir supprimer cette/ces association(s) ?" est affiché
+    - Les actions "Annuler" et "Confirmer" sont proposées
+    - L'affichage de la fenêtre de confirmation ne supprime encore aucune association
+    - Au clic sur "Confirmer", seules les associations entre l'expérience déclarée et les traces sélectionnées sont supprimées
+    - La suppression d'une association ne supprime pas l'expérience déclarée
+    - La suppression d'une association ne supprime pas la trace concernée
+    - Les associations de traces non sélectionnées sont conservées
+    - Les autres associations des traces concernées sont conservées
+    - Les traces dissociées ne sont plus affichées dans les éléments associés à l'expérience déclarée
+    - L'expérience déclarée n'est plus affichée dans les éléments associés aux traces concernées
+    - Le message "Les associations sélectionnées ont été supprimées avec succès." est affiché
+    - Au clic sur "Annuler" dans la fenêtre de confirmation, aucune association n'est supprimée
+    - À la fermeture de la modale de sélection, aucune association non confirmée n'est supprimée
+    - Les sélections effectuées ne sont pas conservées après la fermeture de la modale
 
 ### ✨ Epic [#1871](https://github.com/avenirs-esr/AVENIRS-Project/issues/1871): [EPIC][V1] Gestion des feedback
 
@@ -2116,14 +2064,36 @@
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
-
-### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
-
 **État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
+- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l'apprenant n'a aucune expérience correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
+    - Si l'apprenant n'a aucune expérience correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
+    - L'étudiant peut sélectionner plusieurs expériences à associer
+    - Les expériences sont classées par section (mes expérience vérifiées et mes expériences déclarées) et par ordre alphabétique
+
+### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
+
+**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Blocked [A suivre dans le kanban COFOLIO]* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - l'étudiant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
+    - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
+    - la liste des propositions de cette liste déroulante se compose de la liste exhaustive des compétences visées par mes formations actuelles et passées #83 et de la liste exhaustive de mes compétences complémentaires #84
+    - au sein de cette liste, les compétences sont classées par ordre alphabétique.
+- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): Filtrer mes traces non associées - *Backlog (à relire)* (OPEN)
+- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
+    - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
+    - L'étudiant peut sélectionner plusieurs traces à associer
+    - Les traces sont classées par section (mes traces non associées et mes traces associées) et par ordre alphabétique
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
@@ -2152,7 +2122,7 @@
   - **🔍️ Règles de gestion:**
     - Les CGU s’affichent automatiquement après authentification
     - Tant que les CGU en vigueur ne sont pas acceptées, l’utilisateur est redirigé vers cet écran à chaque nouvelle connexion
-    - Deux actions sont proposées : "Accepter" ou "Refuser"
+    - Deux actions sont proposées : "Accepter" ou "Refuser" en bas de page
     - Au clic sur "Refuser", l’utilisateur est déconnecté
     - L’utilisateur devra accepter les CGU pour accéder à la plateforme lors d’une prochaine connexion
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
@@ -2394,6 +2364,7 @@
 
 - [#73](https://github.com/avenirs-esr/AVENIRS-Project/issues/73): "Widget" Consulter mes prochains évènements - *À Refiner (à corriger)* (OPEN)
 - [#86](https://github.com/avenirs-esr/AVENIRS-Project/issues/86): Consulter ma messagerie contextualisée - *À Refiner (à corriger)* (OPEN)
+- [#88](https://github.com/avenirs-esr/AVENIRS-Project/issues/88): Personnaliser ma page d'accueil - *À Refiner (à corriger)* (OPEN)
 - [#701](https://github.com/avenirs-esr/AVENIRS-Project/issues/701): Accéder à la messagerie contextualisée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un bouton “Messagerie” est accessible depuis les pages où la communication est possible
@@ -2405,6 +2376,7 @@
     - L’ouverture de la messagerie se fait sans rechargement complet de la page.
     - L’apprenant peut fermer la messagerie à tout moment pour revenir sur la page initiale.
 - [#89](https://github.com/avenirs-esr/AVENIRS-Project/issues/89): Ajouter les tests de conformité en accessibilité - *Done* (CLOSED)
+- [#83](https://github.com/avenirs-esr/AVENIRS-Project/issues/83): Consulter la liste exhaustive des compétences visées par mes formations actuelles et passées - *Done* (OPEN)
 - [#252](https://github.com/avenirs-esr/AVENIRS-Project/issues/252): Choisir le nombre de traces associées affichées par page - *Done* (OPEN)
 - [#544](https://github.com/avenirs-esr/AVENIRS-Project/issues/544): Consulter la liste exhaustive de mes formations vérifiées - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -2414,6 +2386,12 @@
     - l'évaluation liée à la formation : champ texte alimenté avec une information reçue par le SI SCO ou le SI propriétaire ?
     - le nombre d'expérience associée (expériences renseignées dans expériences vérifiées et associées à la formation manuellement par l'utilisateur)
     - le nombre de compétence APC associée (compétences de l'onglet "les compétences de mes formations terminées et en cours)
+- [#251](https://github.com/avenirs-esr/AVENIRS-Project/issues/251): Consulter les statuts d'une compétence visée par ma ou mes formation(s) - *Done* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le statut d'un niveau de compétence terminé est attribué par l'enseignant **US à créer**
+- [#156](https://github.com/avenirs-esr/AVENIRS-Project/issues/156): Trier mes compétences  - *Done* (OPEN)
+- [#634](https://github.com/avenirs-esr/AVENIRS-Project/issues/634): Trier mes formations déclarées - *À Refiner (à corriger)* (OPEN)
+- [#630](https://github.com/avenirs-esr/AVENIRS-Project/issues/630): Filtrer mes formations vérifiées - *À Refiner (à corriger)* (OPEN)
 - [#629](https://github.com/avenirs-esr/AVENIRS-Project/issues/629): Gérer ma formation vérifiée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L'espace d'import de la formation, le nom de la formation, l'établissement/l'organisme, la ville, le pays et le type de formation (APC/RNCP) ne sont pas modifiables.
@@ -2421,11 +2399,16 @@
     - si l'étudiant travaille en APC, sa formation vérifiée en APC ne pourra pas être supprimée.
 - [#160](https://github.com/avenirs-esr/AVENIRS-Project/issues/160): Rechercher une AMS - *Backlog (à relire)* (OPEN)
 - [#210](https://github.com/avenirs-esr/AVENIRS-Project/issues/210): Consulter l’aide à la rédaction - *Backlog (à relire)* (OPEN)
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): Filtrer mes traces non associées - *Backlog (à relire)* (OPEN)
+- [#631](https://github.com/avenirs-esr/AVENIRS-Project/issues/631): Filtrer mes formations déclarées - *À Refiner (à corriger)* (OPEN)
 - [#35](https://github.com/avenirs-esr/AVENIRS-Project/issues/35): Exporter la liste de mes compétences visées par ma formation - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#39](https://github.com/avenirs-esr/AVENIRS-Project/issues/39): Consulter le détail d'une compétence visée par ma formation - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - elles sont rangées par date de début (NB : si l'étudiant redouble et fait 2 fois un niveau il aura 2 fois l'onglet de "niveau")
+    - lorsque le menu est réduit, les labels des entrées du menu disparaissent, ne restent que les icônes.
 - [#36](https://github.com/avenirs-esr/AVENIRS-Project/issues/36): Exporter la liste (à vérifier) de mes traces - *À Refiner (à corriger)* (OPEN)
 - [#87](https://github.com/avenirs-esr/AVENIRS-Project/issues/87): Ajouter un widget - *Backlog (à relire)* (OPEN)
 - [#45](https://github.com/avenirs-esr/AVENIRS-Project/issues/45): Consulter la liste exhaustive de mes cohortes - *À Refiner (à corriger)* (OPEN)
+- [#37](https://github.com/avenirs-esr/AVENIRS-Project/issues/37): Traduire mon portfolio dans une autre langue - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#23](https://github.com/avenirs-esr/AVENIRS-Project/issues/23): Démontrer ma compétence via écrit réflexif dans mon niveau de compétence - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#28](https://github.com/avenirs-esr/AVENIRS-Project/issues/28): Demander un feedback sur la démonstration de ma compétence via les critères d'apprentissage [A faire] - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#29](https://github.com/avenirs-esr/AVENIRS-Project/issues/29): Demander un feedback sur la démonstration de ma compétence via l'écrit réflexif (rapport de compétence) [A faire] - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -2454,6 +2437,8 @@
 - [#75](https://github.com/avenirs-esr/AVENIRS-Project/issues/75): Consulter le planning de mes AMS - *À Refiner (à corriger)* (OPEN)
 - [#76](https://github.com/avenirs-esr/AVENIRS-Project/issues/76): Consulter le détail d’une activité dans une AMS - *À Refiner (à corriger)* (OPEN)
 - [#79](https://github.com/avenirs-esr/AVENIRS-Project/issues/79): Paramétrer une AMS : Définir les modalités d'évaluation [A finaliser] - *À Refiner (à corriger)* (OPEN)
+- [#81](https://github.com/avenirs-esr/AVENIRS-Project/issues/81): Consulter mes dernières formations - *À Refiner (à corriger)* (OPEN)
+- [#82](https://github.com/avenirs-esr/AVENIRS-Project/issues/82): Consulter mes dernières expériences - *À Refiner (à corriger)* (OPEN)
 - [#146](https://github.com/avenirs-esr/AVENIRS-Project/issues/146): Widget "Consulter mes prochains rendus" - *À Refiner (à corriger)* (OPEN)
 - [#201](https://github.com/avenirs-esr/AVENIRS-Project/issues/201): Consulter la liste exhaustive des AMS archivées - *À Refiner (à corriger)* (OPEN)
 - [#202](https://github.com/avenirs-esr/AVENIRS-Project/issues/202): Consulter le déroulé des activités d'une AMS - *À Refiner (à corriger)* (OPEN)
@@ -2474,6 +2459,11 @@
 - [#217](https://github.com/avenirs-esr/AVENIRS-Project/issues/217): Ajouter un écrit réflexif à ma SAP - *À Refiner (à corriger)* (OPEN)
 - [#218](https://github.com/avenirs-esr/AVENIRS-Project/issues/218): Associer des compétences à une SAP - *À Refiner (à corriger)* (OPEN)
 - [#219](https://github.com/avenirs-esr/AVENIRS-Project/issues/219): Associer des apprentissages principaux à une SAP - *À Refiner (à corriger)* (OPEN)
+- [#220](https://github.com/avenirs-esr/AVENIRS-Project/issues/220): Me connecter à mon Cofolio - *À Refiner (à corriger)* (OPEN)
+- [#221](https://github.com/avenirs-esr/AVENIRS-Project/issues/221): Créer mon compte Cofolio - *À Refiner (à corriger)* (OPEN)
+- [#240](https://github.com/avenirs-esr/AVENIRS-Project/issues/240): Consulter le détail d'une formation vérifiée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - elles sont rangées dans le même ordre que dans la vue liste (antéchronologique puis alphabétique)
 - [#242](https://github.com/avenirs-esr/AVENIRS-Project/issues/242): Exporter la frise chronologique synthèse de mon parcours - *À Refiner (à corriger)* (OPEN)
 - [#264](https://github.com/avenirs-esr/AVENIRS-Project/issues/264): Personnaliser la période d’affichage du planning des AMS - *À Refiner (à corriger)* (OPEN)
 - [#274](https://github.com/avenirs-esr/AVENIRS-Project/issues/274): Suppression automatique des traces non associées - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -2486,7 +2476,7 @@
 - [#328](https://github.com/avenirs-esr/AVENIRS-Project/issues/328): Ajouter le SIREN d’une entreprise liée à une expérience professionnelle - *À Refiner (à corriger)* (OPEN)
 - [#330](https://github.com/avenirs-esr/AVENIRS-Project/issues/330): Ajouter le logo d'une entreprise à une expérience professionnelle - *À Refiner (à corriger)* (OPEN)
 - [#331](https://github.com/avenirs-esr/AVENIRS-Project/issues/331): Ajouter une description à mon expérience professionnelle - *À Refiner (à corriger)* (OPEN)
-- [#333](https://github.com/avenirs-esr/AVENIRS-Project/issues/333): Associer des compétences à une expérience professionnelle - *À Refiner (à corriger)* (OPEN)
+- [#333](https://github.com/avenirs-esr/AVENIRS-Project/issues/333): Associer des compétences à une expérience professionnelle - *Annulée* (OPEN)
 - [#343](https://github.com/avenirs-esr/AVENIRS-Project/issues/343): Consulter le statut d’une AMS - *À Refiner (à corriger)* (OPEN)
 - [#344](https://github.com/avenirs-esr/AVENIRS-Project/issues/344): Gérer le descriptif d'une AMS - *À Refiner (à corriger)* (OPEN)
 - [#350](https://github.com/avenirs-esr/AVENIRS-Project/issues/350): Gérer la tâche confiée dans une AMS - *À Refiner (à corriger)* (OPEN)
@@ -2502,11 +2492,16 @@
 - [#369](https://github.com/avenirs-esr/AVENIRS-Project/issues/369): Consulter le détail du suivi d'activité par compétence depuis la page AMS - *À Refiner (à corriger)* (OPEN)
 - [#370](https://github.com/avenirs-esr/AVENIRS-Project/issues/370): Consulter des commentaires enseignants depuis la page détail d'une AMS - *À Refiner (à corriger)* (OPEN)
 - [#386](https://github.com/avenirs-esr/AVENIRS-Project/issues/386): Consulter la liste des Open badges - *À Refiner (à corriger)* (OPEN)
+- [#426](https://github.com/avenirs-esr/AVENIRS-Project/issues/426): Choisir le nombre de compétences APC affichées par page - *Done* (OPEN)
 - [#428](https://github.com/avenirs-esr/AVENIRS-Project/issues/428): Contrôler les doublons de trace sur la base du couple titre/poids - *À Refiner (à corriger)* (OPEN)
 - [#522](https://github.com/avenirs-esr/AVENIRS-Project/issues/522): [PROJET COFOLIO]: Créer des tableaux automatisés dans les spécifications fonctionnelles Profil Apprenant - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - pour un "profil" donné toutes les "US" rattachée à une "EPIC"  sont présentes dans la liste (colonne "US")
     - pour un "profil" donné toutes les "US" rattachées à une "US"  en dépendance avec une US de la "colonne US" sont présentes dans la liste (colonne "mise à jour")
+- [#564](https://github.com/avenirs-esr/AVENIRS-Project/issues/564): Explorer mes futurs : Consulter les consignes de l'espace - *Annulée* (OPEN)
+- [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - si la trace est associée à un élément se situant dans "Construire mon projet de vie" (comme une compétence déclarée) , alors la mention “Projet de vie” apparaît.  **A VERIFIER TSO/MLE**
 - [#623](https://github.com/avenirs-esr/AVENIRS-Project/issues/623): Ajouter un template de page libre (en attente) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
@@ -2521,6 +2516,16 @@
 - [#654](https://github.com/avenirs-esr/AVENIRS-Project/issues/654): Ajouter une activité par l'étudiant (Projet de vie) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#655](https://github.com/avenirs-esr/AVENIRS-Project/issues/655): Gestion des activités par le staff (Projet de vie) - *Annulée* (OPEN)
 - [#657](https://github.com/avenirs-esr/AVENIRS-Project/issues/657): Choisir un template de pages libres dans une liste exhaustive - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les expériences vérifiées sont rangées dans un ordre antéchronologique. Les plus récentes (champs : date de début) apparaissent en premier dans la liste.
+    - Si pas d'expérience vérifiée, un écran affiche : "vous n'avez aucune expérience vérifiée dans votre espace"
+    - Les expériences vérifiées sont rangées dans un ordre antéchronologique.
+    - Si un filtre est mis et qu'aucune expérience vérifiée n'y est rattachée, un écran affiche : "vous n'avez aucune expérience vérifiée dans votre espace"
+    - par défaut, l’affichage est de 4 expériences par page. L'apprenant peut choisir entre 4/8/12 [#837](https://github.com/avenirs-esr/AVENIRS-Project/issues/837)
+    - par défaut, l'entrée dans la liste des expériences se fait sur la page 1.
+    - si le nombre total d'expériences ne dépasse pas le chiffre 4, aucune information de page ne s'affiche sur l'écran.
+    - si le nombre total d'expériences dépasse le chiffre 4, celles-ci sont automatiquement réparties sur une seconde page et ainsi de suite.
 - [#660](https://github.com/avenirs-esr/AVENIRS-Project/issues/660): Filtre mes expériences vérifiées - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - la base de données des propositions de cette liste déroulante est composée de la liste exhaustive des formations déclarées #553  et la liste exhaustive des formations vérifiées #544
@@ -2566,6 +2571,13 @@
     - Si un de ces éléments n'est pas renseigné par l'étudiant alors il ne s'affiche pas dans la card.
     - Par défaut, l'affichage est de 8 formations déclarées par page
     - Si le nombre de formations déclarées dépassent le nombre sélectionné, celles-ci sont automatiquement réparties sur plusieurs pages, contenant chacune le nombre de formations déclarées défini par l'étudiant.
+- [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - le drawer s’ouvre sur les sections sous forme d’accordéons et la section "Identité" permet l’accès aux champs d’identité
+    - les champs "Nom" et "Prénom" sont affichés en lecture seule (champ désactivé ou non éditable)
+    - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
+    - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
+    - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
 - [#900](https://github.com/avenirs-esr/AVENIRS-Project/issues/900): Ajouter une/des rubrique(s) dans une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
@@ -2609,6 +2621,11 @@
   - **🔍️ Règles de gestion:**
     - les valeurs sont rangées dans l'ordre de modification (les plus récentes sont en premier)
     - L'utilisateur peut renseigner jusqu'à 15 valeur (à vérifier avec le métier)
+- [#563](https://github.com/avenirs-esr/AVENIRS-Project/issues/563): Renseigner Qui je suis : Mes souhaits géographiques - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les souhaits géographiques sont rangés dans l'ordre de modification (les plus récentes sont en premier)
+    - tous les champs sont optionnels et peuvent être rempli comme le souhaite l'utilisateur
+    - L'utilisateur peut renseigner jusqu'à 15 souhait géographique (à vérifier avec le métier)
 - [#724](https://github.com/avenirs-esr/AVENIRS-Project/issues/724): Consulter les éléments de la section "Qui je suis" - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le volet “Ma bio” est le seul élément de la section “Qui je suis” à présenter un comportement différent : aucune action n’est cliquable à l'intérieur de cette catégorie (voir US : Consulter ma bio récapitulative
@@ -2617,6 +2634,12 @@
     - L’état d’un volet (ouvert ou replié) reste mémorisé tant que l’utilisateur reste sur la page.
     - Un bouton “+ Ajouter une catégorie” est visible en dessous de la bio, à droite, sans interaction fonctionnelle dans cette US (voir US Ajouter une section à ma bio #728).
     - Lorsqu’ils sont survolés par le curseur, les boutons “Modifier ma bio” et “+ Ajouter une catégorie” passent en surbrillance bleue pour signaler leur interactivité.
+- [#725](https://github.com/avenirs-esr/AVENIRS-Project/issues/725): Préciser le degré d'importance d'un élément lors de son ajout dans la section "Qui je suis" - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une seule option est cliquable
+    - Notation par défaut de 1/5 à 5/5
+- [#1071](https://github.com/avenirs-esr/AVENIRS-Project/issues/1071): Activation du compte cofolio - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1073](https://github.com/avenirs-esr/AVENIRS-Project/issues/1073): Accéder à son profil en se connectant en SSO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
@@ -2648,6 +2671,14 @@
     - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
     - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
+    - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
+    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
+    - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
+    - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
+    - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
@@ -2688,7 +2719,13 @@
 - [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1330](https://github.com/avenirs-esr/AVENIRS-Project/issues/1330): Être notifié en cas d'inactivité - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1331](https://github.com/avenirs-esr/AVENIRS-Project/issues/1331): Recherche globale/transverse (contenu COFOLIO (titres/écrit réflexif) - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#557](https://github.com/avenirs-esr/AVENIRS-Project/issues/557): Renseigner mes points forts - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les points forts sont rangés dans l'ordre de modification (les plus récents sont en premier)
+- [#558](https://github.com/avenirs-esr/AVENIRS-Project/issues/558): Renseigner mes axes d'amélioration - *Annulée* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - les axes d'amélioration sont rangés dans l'ordre de modification (les plus récents sont en premier)
+- [#1446](https://github.com/avenirs-esr/AVENIRS-Project/issues/1446): Naviguer dans la page de création du contenu d'une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
     - Le changement de sous-section met à jour l’état actif du menu latéral.
@@ -2696,7 +2733,7 @@
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
     - Le menu latéral est, par défaut, affiché ouvert.
     - Le menu latéral peut être replié et l'utilisateur ne verra plus que les icônes du menu latéral.
-- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1447](https://github.com/avenirs-esr/AVENIRS-Project/issues/1447): Consulter mon espace de travail dans la bibliothèque d'activités - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de création et/ou modification
     - Il dispose de trois choix possibles : 4, 8 ou 12
@@ -2753,7 +2790,6 @@
     - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
     - elles sont classées par ordre alphabétique
 - [#656](https://github.com/avenirs-esr/AVENIRS-Project/issues/656): [US]: Erreur - US à réutiliser - *N/A* (OPEN)
-- [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
 - [#727](https://github.com/avenirs-esr/AVENIRS-Project/issues/727): Consulter un élément synthétique de Qui je suis - *N/A* (OPEN)
 - [#885](https://github.com/avenirs-esr/AVENIRS-Project/issues/885): Utilisation du endpoint /search d'interopéabilité - *N/A* (OPEN)
 - [#997](https://github.com/avenirs-esr/AVENIRS-Project/issues/997): Gestion du profil en fonction des champs modifiables/non modifiables - *N/A* (OPEN)
