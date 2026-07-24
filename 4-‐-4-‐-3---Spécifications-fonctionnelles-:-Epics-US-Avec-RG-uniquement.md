@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 23/07/2026 à 07:38:35*
+*Généré automatiquement le 24/07/2026 à 04:03:35*
 
 ## 📈 Statistiques
 
@@ -67,7 +67,7 @@
     - Au clic sur "Quitter", un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
 - [#1719](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719): [EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître" - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le bouton "Modifier" est renommé "Modifier mon profil"
+    - Le bouton "Modifier ma bio" est renommé "Modifier mon profil"
     - Le bouton conserve le même comportement fonctionnel que précédemment
     - Au clic sur "Modifier mon profil", le drawer de modification du profil (#121) s’ouvre
     - Le changement concerne uniquement le libellé du bouton
@@ -1872,11 +1872,13 @@
 
 #### ⚡️ User Stories
 
-- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un/des documents joint à un feedback - *N/A* (OPEN)
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter et supprimer un/des documents joint à un feedback - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur le bouton "Joindre un/des documents" les STAFF peut ajouter des documents
     - Les formats autorisés pour les documents sont : PDF, DOC, DOCX, ODT, JPG, PNG
     - La taille maximale autorisée par fichier est de 10 Mo
+    - Rajouter un label "Texte de mon feedback" à la zone de texte
+    - Au clic sur le bouton de suppression, le STAFF peut supprimer un/des documents joints
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
