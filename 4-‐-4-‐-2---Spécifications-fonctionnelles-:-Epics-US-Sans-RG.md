@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 23/07/2026 à 07:37:48*
+*Généré automatiquement le 24/07/2026 à 04:02:47*
 
 ## 📈 Statistiques
 
@@ -484,7 +484,7 @@
 
 #### ⚡️ User Stories
 
-- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter un/des documents joint à un feedback - *N/A* (OPEN)
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter et supprimer un/des documents joint à un feedback - *N/A* (OPEN)
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
