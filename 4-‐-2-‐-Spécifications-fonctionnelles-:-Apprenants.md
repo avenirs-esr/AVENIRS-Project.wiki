@@ -277,7 +277,7 @@ _A rédiger_
 | Apprenant | [M'inscrire à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/979) | Sprint 9 | ✅ |  |
 | Apprenant | [Marquer une sous-activité comme terminée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022) | — | 📝 |  |
 | Apprenant | [Modifier les dates de début et fin d'une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/978) | Sprint 10 | 🏁 |  |
-| Apprenant | [Modifier une activité publiée (avec inscrits)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846) | Sprint 14 | ⏳ |  |
+| Apprenant | [Modifier une activité publiée (avec inscrits)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846) | Sprint 14 | 🏁 |  |
 | Apprenant | [Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/977) | — | 📝 |  |
 | Apprenant | [Naviguer à l'intérieur de mon activité via le menu latéral](https://github.com/avenirs-esr/AVENIRS-Project/issues/972) | — | 📝 |  |
 | Apprenant | [Naviguer d'une activité à une autre depuis la page de présentation d'une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1039) | — | 📝 |  |
@@ -624,6 +624,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [[EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719) | Sprint 15 | 📝 |  |
 | Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ✅ |  |
 | Apprenant | [Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188) | Sprint 11 | ✅ |  |
 | Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | 🏁 |  |
@@ -760,7 +761,7 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées"](https://github.com/avenirs-esr/AVENIRS-Project/issues/586) | Sprint 5 | ✅ |  |
 | Apprenant | [Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/887) | Sprint 11 | ✅ |  |
-| Apprenant | [Associer une activité à une compétence déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/366) | Sprint 14 | ⏳ |  |
+| Apprenant | [Associer une activité à une compétence déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/366) | Sprint 14 | 🏁 |  |
 | Apprenant | [Consulter les compétences associées à une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341) | Sprint 11 | ✅ |  |
 | Apprenant | [Modifier une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/702) | Sprint 6 | ✅ |  |
 | Apprenant | [Supprimer une/des activité(s) associée(s) à une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179) | Sprint 14 | 🏁 |  |
@@ -785,10 +786,10 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Consulter le contenu textuel composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 15 | ⏳ |  |
 | Apprenant | [Exporter mon kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 📝 |  |
-| Apprenant | [Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | ⏳ |  |
 | Apprenant | [Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | Sprint 15 | 📝 |  |
-| Apprenant | [Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 📝 |  |
-| Apprenant | [Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | ⏳ |  |
+| Apprenant | [Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | ⏳ |  |
 <!-- US_TABLE_END_1350 -->
 
 <!-- US_TABLE_START_7 -->
@@ -867,7 +868,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [[EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716) | Sprint 15 | ⏳ |  |
+| Apprenant | [[EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716) | Sprint 15 | 🏁 |  |
 | Apprenant | [Trier mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/663) | Sprint 16 | 📝 |  |
 <!-- US_TABLE_END_1865 -->
 
