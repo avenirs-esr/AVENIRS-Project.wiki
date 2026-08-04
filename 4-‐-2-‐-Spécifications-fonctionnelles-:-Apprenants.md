@@ -832,10 +832,10 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090) | Sprint 15 | 📝 |  |
-| Apprenant | [Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/365) | Sprint 15 | 📝 |  |
-| Apprenant | [Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089) | Sprint 15 | 📝 |  |
-| Apprenant | [Supprimer une ou plusieurs traces associées à une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091) | Sprint 15 | 📝 |  |
+| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090) | Sprint 15 | ⏳ |  |
+| Apprenant | [Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/365) | Sprint 15 | ⏳ |  |
+| Apprenant | [Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089) | Sprint 15 | ⏳ |  |
+| Apprenant | [Supprimer une ou plusieurs traces associées à une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091) | Sprint 15 | ⏳ |  |
 <!-- US_TABLE_END_1870 -->
 
 <!-- US_TABLE_START_1874 -->
@@ -879,7 +879,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077) | Sprint 15 | 📝 |  |
+| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077) | Sprint 15 | ⏳ |  |
 <!-- US_TABLE_END_1868 -->
 
 <!-- US_TABLE_START_1872 -->
