@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 20/08/2026 à 02:11:21*
+*Généré automatiquement le 21/08/2026 à 02:18:21*
 
 ## 📈 Statistiques
 
@@ -799,7 +799,7 @@
     - Lorsque l’option est désactivée, la section liée à la prise de recul et les éléments associés ne sont pas visibles côté apprenant
     - Lorsque la prise de recul est désactivée le paramètre d'association de trace l'est également automatiquement.
     - Au clic sur l’action d’enregistrement de l’activité, le paramétrage de la prise de recul est sauvegardé
-- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités, il clique sur "Créer une activité"
     - Au clic sur cette action, une modale s'ouvre, permettant à l'utilisateur de renseigner le titre de l'activité
