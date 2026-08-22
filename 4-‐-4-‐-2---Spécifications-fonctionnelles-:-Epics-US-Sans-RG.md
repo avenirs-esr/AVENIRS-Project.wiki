@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 21/08/2026 à 02:19:13*
+*Généré automatiquement le 22/08/2026 à 02:21:41*
 
 ## 📈 Statistiques
 
@@ -217,7 +217,7 @@
 - [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
-- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (CLOSED)
@@ -227,12 +227,12 @@
 - [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (CLOSED)
 - [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#1512](https://github.com/avenirs-esr/AVENIRS-Project/issues/1512): Publier une activité - *N/A* (OPEN)
-- [#1529](https://github.com/avenirs-esr/AVENIRS-Project/issues/1529): Consulter l'extrait du catalogue - *N/A* (OPEN)
+- [#1529](https://github.com/avenirs-esr/AVENIRS-Project/issues/1529): Consulter l'extrait du catalogue - *N/A* (CLOSED)
 - [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité nationale publiée - *N/A* (OPEN)
 - [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
 - [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un/des document(s) ou lien(s) d'une activité publiée ou non publiée - *N/A* (OPEN)
-- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
-- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (CLOSED)
+- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (CLOSED)
 - [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (OPEN)
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Notifier les apprenants inscrits qu’une activité a été modifiée - *N/A* (OPEN)
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
@@ -316,7 +316,7 @@
 - [#1250](https://github.com/avenirs-esr/AVENIRS-Project/issues/1250): Consulter le header de mon Cofolio STAFF - *À Refiner (à corriger)* (CLOSED)
 - [#1251](https://github.com/avenirs-esr/AVENIRS-Project/issues/1251): Consulter le footer de mon Cofolio STAFF - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1423](https://github.com/avenirs-esr/AVENIRS-Project/issues/1423): Accessibilité - Garantir l'exploitabilité du MVP par tous les utilisateurs - *N/A* (OPEN)
-- [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (OPEN)
+- [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (CLOSED)
 - [#1715](https://github.com/avenirs-esr/AVENIRS-Project/issues/1715): [EVOL] Enlever la flèche de retour arrière à côté du fil d'ariane - *N/A* (OPEN)
 - [#852](https://github.com/avenirs-esr/AVENIRS-Project/issues/852): [FE] Intégration de la carte mentale en VueFlow - *N/A* (CLOSED)
 - [#747](https://github.com/avenirs-esr/AVENIRS-Project/issues/747): PoC VueFlow pour COFOLIO - *N/A* (CLOSED)
@@ -476,7 +476,7 @@
 - [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
-- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1871](https://github.com/avenirs-esr/AVENIRS-Project/issues/1871): [EPIC][V1] Gestion des feedback
 
