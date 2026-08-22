@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 21/08/2026 à 02:18:21*
+*Généré automatiquement le 22/08/2026 à 02:20:51*
 
 ## 📈 Statistiques
 
@@ -766,7 +766,7 @@
     - Si aucun contenu n’est renseigné, la section "Période de réalisation" n’est pas affichée
     - Au clic sur l’action d’enregistrement de l’activité, le contenu du champ est sauvegardé
     - Après enregistrement, la période de réalisation est conservée lors des consultations ultérieures de l’activité
-- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un champ dédié au nombre de traces autorisées est affiché dans le formulaire de création ou d’édition de l’activité
     - Ce champ est visible uniquement si le dépôt de traces est activé pour l’activité
@@ -843,7 +843,7 @@
     - un message de confirmation apparaît "Êtes-vous certain(e) de vouloir publier votre activité ? Cette action la rendra accessible à tous les étudiants de COFOLIO et permettra leur inscription immédiate."
     - au clic sur "confirmer" l'activité est publiée et disponible dans la bibliothèque des activités côté staff et côté apprenant #1450 #959
     - au clic sur "annuler" il reste sur l'entrée sélecteur "préparer la publication"
-- [#1529](https://github.com/avenirs-esr/AVENIRS-Project/issues/1529): Consulter l'extrait du catalogue - *N/A* (OPEN)
+- [#1529](https://github.com/avenirs-esr/AVENIRS-Project/issues/1529): Consulter l'extrait du catalogue - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités nationales, le staff peut sélectionner une activité
     - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
@@ -873,11 +873,11 @@
     - Le bouton "Supprimer" est désactivé si aucune ressource n'est sélectionnée
     - Au clic sur "Annuler", la fenêtre de confirmation se ferme et la ressource est conservée.
     - Au clic sur "Confirmer", la ressource est supprimée définitivement.
-- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (OPEN)
+- [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - La section "Modalités" est supprimée du menu latéral "Renseigner le contenu"
     - La section "Groupe(s) cible(s)" est supprimée du menu latéral "Préparer la publication"
-- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (OPEN)
+- [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les champs obligatoires pour publier une activité sont : Titre, Thématique, Consigne, Extrait et Contexte(s) de réalisation conseillé(s)
     - Un contrôle automatique est effectué au clic sur "Publier"
@@ -1461,7 +1461,7 @@
     - Les composants développés pour le MVP respectent les règles d'accessibilité définies pour le projet.
     - Aucune dette d'accessibilité connue ne nécessite une refonte majeure avant la mise en production des futures versions.
     - Toute nouvelle fonctionnalité est vérifiée au regard des exigences d'accessibilité avant sa validation.
-- [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (OPEN)
+- [#1668](https://github.com/avenirs-esr/AVENIRS-Project/issues/1668): Activer/désactiver les notifications des demandes de feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - par défaut les notifications sont désactivées avec le message "Pour recevoir des notifications, veuillez activer le paramètre ci-dessous." affiché.
     - quand les notifications sont activées le message : "Vous recevrez une notification dans le cas suivant :
@@ -2013,7 +2013,7 @@
     - Au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées]"
     - Lors de la confirmation, les compétences déclarées sélectionnées sont associées à l'expérience déclarée
     - Lors de la confirmation, un toaster affiche le message : "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie « Mes compétences associées »"
-- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L'action "Supprimer..." est disponible lorsque l'expérience déclarée possède au moins un élément associé
     - Au clic sur l'action "Supprimer...", un menu présente les catégories d'associations pouvant être supprimées
@@ -2023,7 +2023,7 @@
     - Les compétences déclarées associées ne sont pas affichées dans cette modale
     - L'ouverture de la modale n'entraîne aucune suppression d'association
     - Seules les traces associées à l'expérience déclarée consultée sont affichées
-    - Les traces associées à d'autres expériences déclarées ne sont pas affichées
+    - Une trace associée à l'expérience déclarée consultée reste affichée même si elle est également associée à une ou plusieurs autres expériences déclarées
     - Chaque trace est identifiable par son intitulé
     - Une même trace n'est affichée qu'une seule fois
     - L'affichage d'une trace dans la modale ne modifie ni son contenu ni ses autres associations
