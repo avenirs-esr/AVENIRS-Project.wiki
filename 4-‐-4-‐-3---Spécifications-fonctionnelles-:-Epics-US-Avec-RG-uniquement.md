@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 24/08/2026 à 02:27:38*
+*Généré automatiquement le 25/08/2026 à 02:30:13*
 
 ## 📈 Statistiques
 
@@ -751,7 +751,7 @@
     - Les consultations répétées du détail de l'activité par un même apprenant n'augmentent pas le nombre de consultations
     - Les consultations effectuées par les staff ne sont pas comptabilisées
     - Le chiffre correspond au nombre d'apprenants actuellement inscrits à l'activité, un apprenant qui s'inscrit puis se désinscrit n'est donc pas comptabilisé #979
-- [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (OPEN)
+- [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le staff accède à la section située après la consigne de l'activité.
     - le titre de la section reprend le nombre total d'éléments présents
