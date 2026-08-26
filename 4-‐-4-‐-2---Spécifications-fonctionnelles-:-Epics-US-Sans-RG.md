@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 25/08/2026 à 02:29:24*
+*Généré automatiquement le 26/08/2026 à 02:31:58*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 309
-- **orphanUserStories:** 179
+- **linkedUserStories:** 310
+- **orphanUserStories:** 178
 
 ## 🚀 Epics et User Stories
 
@@ -453,7 +453,11 @@
 
 ### ✨ Epic [#1867](https://github.com/avenirs-esr/AVENIRS-Project/issues/1867): [EPIC][V1] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
 
 ### ✨ Epic [#1868](https://github.com/avenirs-esr/AVENIRS-Project/issues/1868): [EPIC][V1] Gestion des compétences déclarées
 
@@ -875,7 +879,6 @@
 - [#727](https://github.com/avenirs-esr/AVENIRS-Project/issues/727): Consulter un élément synthétique de Qui je suis - *N/A* (OPEN)
 - [#885](https://github.com/avenirs-esr/AVENIRS-Project/issues/885): Utilisation du endpoint /search d'interopéabilité - *N/A* (OPEN)
 - [#997](https://github.com/avenirs-esr/AVENIRS-Project/issues/997): Gestion du profil en fonction des champs modifiables/non modifiables - *N/A* (OPEN)
-- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
 - [#1357](https://github.com/avenirs-esr/AVENIRS-Project/issues/1357): Compresser une photo sur COFOLIO - *N/A* (OPEN)
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
 - [#1448](https://github.com/avenirs-esr/AVENIRS-Project/issues/1448): Naviguer dans la page de création de la publication d'une activité nationale - *N/A* (OPEN)
