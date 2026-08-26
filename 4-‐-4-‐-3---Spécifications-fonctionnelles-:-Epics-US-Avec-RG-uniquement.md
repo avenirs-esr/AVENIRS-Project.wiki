@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 25/08/2026 à 02:30:13*
+*Généré automatiquement le 26/08/2026 à 02:32:42*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 309
-- **orphanUserStories:** 179
+- **linkedUserStories:** 310
+- **orphanUserStories:** 178
 
 ## 🚀 Epics et User Stories
 
@@ -1737,6 +1737,41 @@
     - Le badge/tag remplace l’affichage de la date de fin
     - Les expériences déclarées restent rangées dans un ordre antéchronologique puis alphabétique conformément à l’US #659
 
+### ✨ Epic [#1867](https://github.com/avenirs-esr/AVENIRS-Project/issues/1867): [EPIC][V1] Eléments communs (plateforme)
+
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La zone d'ajout indique les formats de fichiers autorisés
+    - La zone d'ajout indique la taille maximale autorisée
+    - La zone d'ajout indique les dimensions ou les proportions recommandées pour l'image
+    - Les dimensions ou proportions indiquées sont adaptées à l'emplacement dans lequel l'image sera affichée
+    - Les indications sont visibles avant l'ouverture du sélecteur de fichiers
+    - Une prévisualisation de l'image sélectionnée est affichée
+    - La prévisualisation respecte les proportions de l'emplacement final
+    - L'image n'est pas déformée dans la prévisualisation
+    - L'utilisateur peut sélectionner une autre image avant de valider
+    - L'utilisateur peut annuler l'ajout sans modifier l'image actuellement enregistrée
+    - Une zone de recadrage est affichée sur l'image sélectionnée
+    - La zone de recadrage respecte les proportions attendues pour l'emplacement final
+    - L'utilisateur peut déplacer l'image dans la zone de recadrage
+    - L'utilisateur peut agrandir ou réduire l'image afin d'ajuster le cadrage
+    - La partie de l'image située en dehors de la zone de recadrage n'est pas conservée dans le rendu final
+    - L'utilisateur peut réinitialiser le recadrage avant de valider
+    - Une action "Valider" permet de confirmer le recadrage
+    - Au clic sur "Valider", l'image recadrée remplace la prévisualisation initiale
+    - L'image enregistrée correspond au rendu affiché dans la prévisualisation
+    - L'image enregistrée n'est pas étirée ni déformée
+    - L'enregistrement respecte les règles définies dans l'US d'ajout d'image concernée
+    - Pour l'image descriptive d'une activité nationale, l'enregistrement respecte l'US #1153
+    - Les indications de format, la prévisualisation et le recadrage sont disponibles quel que soit l'emplacement de dépôt de l'image
+    - Les proportions de la zone de recadrage peuvent varier selon l'emplacement d'affichage
+    - La modification d'une image existante permet de sélectionner une nouvelle image et de la recadrer
+    - L'annulation de la modification conserve l'image précédemment enregistrée
+
 ### ✨ Epic [#1868](https://github.com/avenirs-esr/AVENIRS-Project/issues/1868): [EPIC][V1] Gestion des compétences déclarées
 
 **État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
@@ -2300,34 +2335,6 @@
     - elles sont classées par ordre alphabétique
     - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
     - elles sont classées par ordre alphabétique
-- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - La zone d'ajout indique les formats de fichiers autorisés
-    - La zone d'ajout indique la taille maximale autorisée
-    - La zone d'ajout indique les dimensions ou les proportions recommandées pour l'image
-    - Les dimensions ou proportions indiquées sont adaptées à l'emplacement dans lequel l'image sera affichée
-    - Les indications sont visibles avant l'ouverture du sélecteur de fichiers
-    - Une prévisualisation de l'image sélectionnée est affichée
-    - La prévisualisation respecte les proportions de l'emplacement final
-    - L'image n'est pas déformée dans la prévisualisation
-    - L'utilisateur peut sélectionner une autre image avant de valider
-    - L'utilisateur peut annuler l'ajout sans modifier l'image actuellement enregistrée
-    - Une zone de recadrage est affichée sur l'image sélectionnée
-    - La zone de recadrage respecte les proportions attendues pour l'emplacement final
-    - L'utilisateur peut déplacer l'image dans la zone de recadrage
-    - L'utilisateur peut agrandir ou réduire l'image afin d'ajuster le cadrage
-    - La partie de l'image située en dehors de la zone de recadrage n'est pas conservée dans le rendu final
-    - L'utilisateur peut réinitialiser le recadrage avant de valider
-    - Une action "Valider" permet de confirmer le recadrage
-    - Au clic sur "Valider", l'image recadrée remplace la prévisualisation initiale
-    - L'image enregistrée correspond au rendu affiché dans la prévisualisation
-    - L'image enregistrée n'est pas étirée ni déformée
-    - L'enregistrement respecte les règles définies dans l'US d'ajout d'image concernée
-    - Pour l'image descriptive d'une activité nationale, l'enregistrement respecte l'US #1153
-    - Les indications de format, la prévisualisation et le recadrage sont disponibles quel que soit l'emplacement de dépôt de l'image
-    - Les proportions de la zone de recadrage peuvent varier selon l'emplacement d'affichage
-    - La modification d'une image existante permet de sélectionner une nouvelle image et de la recadrer
-    - L'annulation de la modification conserve l'image précédemment enregistrée
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "me connecter" l'utilisateur arrive sur la page d'accueil correspondant à son profil
