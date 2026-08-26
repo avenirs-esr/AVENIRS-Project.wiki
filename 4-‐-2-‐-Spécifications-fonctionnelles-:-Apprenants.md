@@ -624,7 +624,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [[EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719) | Sprint 15 | 📝 |  |
+| Apprenant | [[EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719) | Sprint 15 | ⏳ |  |
 | Apprenant | [Consultation du profil](https://github.com/avenirs-esr/AVENIRS-Project/issues/69) | Sprint 1 | ✅ |  |
 | Apprenant | [Empêcher la modification du nom et prénom de l'utilisateur apprenant dans la bio](https://github.com/avenirs-esr/AVENIRS-Project/issues/1188) | Sprint 11 | ✅ |  |
 | Apprenant | [Modifier ma photo de couverture](https://github.com/avenirs-esr/AVENIRS-Project/issues/123) | Sprint 1 | 🏁 |  |
