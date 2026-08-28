@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 27/08/2026 à 10:46:24*
+*Généré automatiquement le 28/08/2026 à 12:23:44*
 
 ## 📈 Statistiques
 
@@ -86,7 +86,7 @@
 - [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (OPEN)
+- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (CLOSED)
 - [#1643](https://github.com/avenirs-esr/AVENIRS-Project/issues/1643): [Evol#405#406]: Déclarer l'auteur de la trace - *N/A* (OPEN)
 - [#627](https://github.com/avenirs-esr/AVENIRS-Project/issues/627): Agrandissement des cards "traces" - *N/A* (CLOSED)
 
@@ -382,7 +382,7 @@
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (CLOSED)
 - [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (CLOSED)
 - [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 
 ### ✨ Epic [#1350](https://github.com/avenirs-esr/AVENIRS-Project/issues/1350): [EPIC][V1] Gestion des kits
