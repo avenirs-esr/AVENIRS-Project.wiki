@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 27/08/2026 à 10:45:33*
+*Généré automatiquement le 28/08/2026 à 12:23:00*
 
 ## 📈 Statistiques
 
@@ -357,7 +357,7 @@
     - Les informations affichées correspondent aux données enregistrées dans les "journaux techniques" de la plateforme
 - [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (OPEN)
+- [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - l'étudiant ne peut supprimer une trace qui est associée à une activité ayant le statut "Soumise" ou "Terminée"
     - les traces associées à une activité ayant le statut "soumise" ou "terminée" ne sont pas sélectionnables
@@ -1594,7 +1594,7 @@
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Champ texte libre de 4000 caractères espaces compris
-- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le bouton "Supprimer..." donne accès à la liste des catégories d'éléments disponibles à la suppression.
     - Si aucun élément n'est disponible à la suppression dans une catégorie alors le bouton qui donne accès à la catégorie n'est pas actif.
