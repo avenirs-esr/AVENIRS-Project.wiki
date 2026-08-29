@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 28/08/2026 à 12:23:44*
+*Généré automatiquement le 29/08/2026 à 12:26:08*
 
 ## 📈 Statistiques
 
@@ -392,7 +392,7 @@
 #### ⚡️ User Stories
 
 - [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -445,7 +445,7 @@
 
 - [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
 - [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
-- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (OPEN)
+- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (CLOSED)
 
 ### ✨ Epic [#1866](https://github.com/avenirs-esr/AVENIRS-Project/issues/1866): [EPIC][V1] Edition et partage de synthèses
 
@@ -705,8 +705,8 @@
 #### ⚡️ User Stories
 
 - [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (CLOSED)
+- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 
 ## ❓ User Stories sans Epic
 
