@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 28/08/2026 à 12:23:00*
+*Généré automatiquement le 29/08/2026 à 12:25:22*
 
 ## 📈 Statistiques
 
@@ -1635,7 +1635,7 @@
     - Au clic sur "Exporter", l’export est généré avec les paramètres définis
     - Au clic sur "Annuler", l’export est annulé
     - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès."
-- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L’apprenant peut sélectionner l’onglet "Contenu textuel"
     - Les éléments textuels valorisés sont répartis dans différentes sections repliables
@@ -1901,7 +1901,7 @@
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
 - [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
-- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (OPEN)
+- [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Si l’expérience déclarée possède une date de début et une date de fin, la période s’affiche au format "MM/AAAA - MM/AAAA"
     - La période est affichée dans la card de l’expérience déclarée
@@ -2365,8 +2365,8 @@
     - La dévalorisation ne supprime pas les associations existantes de la trace
     - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
     - La trace conserve son état de valorisation précédent
-- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (CLOSED)
+- [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une entrée "Contenu multimédia" est disponible dans le sélecteur de la page
     - Au clic sur "Contenu multimédia", les traces valorisées par l’apprenant sont affichées
