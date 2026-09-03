@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 02/09/2026 à 07:30:01*
+*Généré automatiquement le 03/09/2026 à 05:19:42*
 
 ## 📈 Statistiques
 
@@ -1588,7 +1588,8 @@
   - **🔍️ Règles de gestion:**
     - Dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur)
     - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne
-    - Dans la liste de recherche, l'intitulé de l'activité s'affiche sur une ligne. La deuxième ligne est réservée à l'affichage de la thématique
+    - Dans la liste de recherche, l’intitulé de l’activité s’affiche sur deux lignes maximum
+    - Les informations complémentaires prévues pour l’activité, notamment sa thématique, sont affichées sur une troisième ligne
     - Lorsqu'une activité est sélectionnée dans la liste, cette dernière se range dans la zone de sélection. L'apprenant peut désélectionner une activité à tout moment depuis cette zone
     - L'apprenant peut sélectionner autant d'activités qu'il le souhaite
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -1961,7 +1962,10 @@
     - La liste exhaustive des expériences déclarées #659 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique puis par ordre alphabétique
     - Les expériences les plus récentes, selon le champ "Date de fin" ou la coche "En cours", apparaissent en premier dans la liste
     - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n'afficher que les expériences déclarées dont le libellé contient cette chaîne
-    - Dans la liste de recherche, l'intitulé de l'expérience déclarée s'affiche sur une ligne
+    - Dans la liste de recherche, l'intitulé de l'expérience déclarée s'affiche sur deux lignes maximum
+    - Lorsque des informations complémentaires sont prévues pour l'expérience déclarée, elles sont affichées sur une troisième ligne
+    - Le type de l'expérience déclarée est affiché comme information complémentaire lorsqu'il est renseigné
+    - Lorsque le type de l'expérience déclarée n'est pas renseigné, aucune information relative au type n'est affichée
     - L'apprenant peut sélectionner autant d'expériences déclarées qu'il le souhaite
     - Les expériences déclarées déjà associées à la compétence déclarée sont affichées dans un état désactivé
     - Lorsqu'une expérience déclarée est sélectionnée, elle est ajoutée à la zone de sélection
