@@ -879,7 +879,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077) | Sprint 15 | ⏳ |  |
+| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077) | Sprint 15 | 🏁 |  |
 <!-- US_TABLE_END_1868 -->
 
 <!-- US_TABLE_START_1872 -->
@@ -900,6 +900,6 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [Associer une trace à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/642) | Sprint 16 | 📝 |  |
-| Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 16 | 📝 |  |
-| Apprenant | [Filtrer mes traces non associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/301) | Sprint 16 | 📝 |  |
+| Apprenant | [Filtrer mes traces associées](https://github.com/avenirs-esr/AVENIRS-Project/issues/149) | Sprint 7 | ✅ |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/301) | Sprint 17 | 📝 |  |
 <!-- US_TABLE_END_1873 -->
