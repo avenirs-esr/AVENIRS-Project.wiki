@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 03/09/2026 à 05:21:19*
+*Généré automatiquement le 04/09/2026 à 05:15:49*
 
 ## 📈 Statistiques
 
@@ -741,16 +741,26 @@
     - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
     - Par défaut, l'entrée dans l'activité s'effectue sur le "contenu de l'activité"
     - si l'une des informations n'a pas été complétée, elle rien est affiché.
-- [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité nationale publiée - *N/A* (OPEN)
+- [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité publiée - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le staff accède à un sélecteur avec d'un côté le "Contenu de l'activité", "L'extrait du catalogue" et "Les chiffres clés"
-    - Ces chiffres sont calculés sur une période donnée, il s'agit d'un paramètre, en MVP ces chiffres sont sur l'année universitaire en cours
+    - L'intitulé de chaque activité publiée permet d'accéder au détail de l'activité correspondante
+    - L'intitulé est présenté selon le style visuel d'un lien afin d'indiquer qu'il est cliquable
+    - Au clic sur l'intitulé, le STAFF accède à la page de détail de l'activité sélectionnée
+    - L'activité affichée correspond à celle sélectionnée dans "Toutes les activités publiées"
+    - Un sélecteur propose les entrées "Contenu de l'activité", "L'extrait du catalogue" et "Les chiffres clés"
+    - Par défaut, l'entrée "Contenu de l'activité" est sélectionnée
+    - Au clic sur une entrée du sélecteur, le contenu correspondant à l'activité consultée est affiché
+    - Au clic sur "Les chiffres clés", le STAFF accède au tableau de bord de l'activité consultée
+    - Les chiffres affichés correspondent uniquement à l'activité consultée
+    - Les chiffres sont calculés sur une période donnée
+    - Pour la V1, la période prise en compte correspond à l'année universitaire en cours
     - Le chiffre correspond au nombre d'apprenants distincts ayant chargé au moins une fois le détail de l'activité pendant la période prise en compte
     - Un même apprenant est comptabilisé une seule fois par activité et par période
     - Le rafraîchissement de la page par un apprenant déjà comptabilisé n'augmente pas le nombre de consultations
     - Les consultations répétées du détail de l'activité par un même apprenant n'augmentent pas le nombre de consultations
-    - Les consultations effectuées par les staff ne sont pas comptabilisées
-    - Le chiffre correspond au nombre d'apprenants actuellement inscrits à l'activité, un apprenant qui s'inscrit puis se désinscrit n'est donc pas comptabilisé #979
+    - Les consultations effectuées par les membres du STAFF ne sont pas comptabilisées
+    - Le chiffre correspond au nombre d'apprenants actuellement inscrits à l'activité
+    - Un apprenant qui s'inscrit puis se désinscrit n'est plus comptabilisé dans le nombre d'inscrits #979
 - [#1535](https://github.com/avenirs-esr/AVENIRS-Project/issues/1535): Consulter le(s) document(s) joint(s) depuis la page de présentation de l'activité dans la bibliothèque d'activité staff - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le staff accède à la section située après la consigne de l'activité.
@@ -1705,19 +1715,53 @@
     - Les résultats de recherche respectent les filtres et le tri déjà appliqués, le cas échéant.
     - Le message affiché est : "Aucune activité trouvée".
     - Au vidage du champ de recherche, l’ensemble des activités est de nouveau affiché selon l’ordre et les filtres en cours.
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner les droits de modification de l’activité nationale à un tiers - *À Refiner (à corriger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité à un ou plusieurs membres du STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Un paramètre permet de sélectionner les utilisateurs STAFF autorisés à modifier l’activité
-    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
-    - Les utilisateurs sélectionnés obtiennent les droits de modification de l’activité
-    - Au clic sur l’action d’enregistrement de l’activité, les droits de modification sont sauvegardés
-    - Les tiers autorisés peuvent accéder au formulaire d’édition de l’activité
+    - Une section permet de consulter les utilisateurs disposant actuellement de droits sur l'activité
+    - Le nombre d'utilisateurs disposant de droits est affiché dans l'intitulé de la section
+    - Une section "Donner accès" permet d'ajouter un nouvel utilisateur
+    - La gestion des droits de l'activité est accessible au propriétaire de l'activité
+    - Un champ "Chercher un utilisateur" permet de rechercher les membres du STAFF pouvant recevoir des droits sur l'activité
+    - Pour une activité qui n'est pas nationale, seuls les membres du STAFF appartenant au même établissement que l'activité peuvent être recherchés et sélectionnés
+    - Pour une activité nationale, les membres du STAFF appartenant à d'autres établissements peuvent également être recherchés et sélectionnés
+    - La portée nationale de l'activité est définie selon les règles prévues dans l'US #2456
+    - La sélection d'un utilisateur ne lui attribue aucun droit tant que le paramétrage n'est pas enregistré
+    - Le choix des droits propose les valeurs "Droits de modification", "Droits de feedback" et "Tous les droits"
+    - "Droits de modification" permet à l'utilisateur d'accéder à la modification de l'activité
+    - "Droits de feedback" permet à l'utilisateur de consulter et de répondre aux demandes de feedback associées à l'activité
+    - "Tous les droits" cumule les "Droits de modification" et les "Droits de feedback"
+    - L'attribution des "Droits de modification" n'attribue pas automatiquement les "Droits de feedback"
+    - L'attribution des "Droits de feedback" n'attribue pas automatiquement les "Droits de modification"
+    - Les droits de feedback sont effectifs uniquement lorsque la demande de feedback est activée pour l'activité
+    - Chaque utilisateur disposant de droits sur l'activité est affiché dans la liste des utilisateurs ayant accès
+    - Pour chaque utilisateur, son identité et les droits qui lui sont attribués sont affichés
+    - Le propriétaire de l'activité est identifiable par la mention "Propriétaire"
+    - Le statut de propriétaire n'est pas modifiable depuis la gestion des droits
+    - Les droits actuellement attribués à l'utilisateur sont affichés
+    - Le propriétaire peut remplacer les droits actuels par "Droits de modification", "Droits de feedback" ou "Tous les droits"
+    - La modification des droits d'un utilisateur ne modifie pas les droits attribués aux autres utilisateurs
+    - Une action permet de retirer l'utilisateur de la liste des utilisateurs ayant accès à l'activité
+    - Le retrait de l'accès supprime les droits de cet utilisateur sur l'activité
+    - Le retrait d'un utilisateur ne modifie pas les droits attribués aux autres utilisateurs
+    - Le retrait de l'accès ne supprime pas le compte de l'utilisateur
+    - Le propriétaire de l'activité ne peut pas retirer son propre accès depuis cette gestion
+    - Au clic sur "Enregistrer", les ajouts, modifications et suppressions de droits sont enregistrés
+    - Au clic sur "Annuler", les modifications de droits réalisées depuis le dernier enregistrement ne sont pas conservées
+    - Les droits enregistrés sont appliqués lors des accès ultérieurs à l'activité
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
-    - le staff accède à un sélecteur avec d'un côté le "Contenu de l'activité", " L'extrait du catalogue" et "les chiffres clés".
-    - Ces chiffres sont calculés sur une période donnée (il s'agit d'un paramètre), en MVP ces chiffres sont sur l'année universitaire en cours
-    - le nombre affiché correspond au nombre d'apprenants inscrits à une activité n'ayant pas ouvert l'activité depuis 30 jours ou plus.
-    - au clic sur "voir le détail" le staff peut consulter la liste des nom et prénoms des utilisateurs inactifs avec la date d'inscription
+    - Une card dédiée aux apprenants inactifs est affichée dans le tableau de bord des chiffres clés
+    - Le nombre affiché correspond aux apprenants actuellement inscrits à l'activité qui n'ont pas ouvert l'activité depuis 30 jours ou plus
+    - Un apprenant ayant ouvert l'activité au cours des 30 derniers jours n'est pas comptabilisé
+    - Un apprenant ayant ouvert l'activité il y a 30 jours ou plus est comptabilisé
+    - Pour un apprenant n'ayant jamais ouvert l'activité, la date d'inscription est utilisée pour déterminer son inactivité
+    - Un apprenant inscrit depuis moins de 30 jours et n'ayant jamais ouvert l'activité n'est pas comptabilisé
+    - Le nombre affiché concerne uniquement l'activité actuellement consultée
+    - Une action "Voir le détail" permet d'accéder à la liste des apprenants comptabilisés comme inactifs
+    - La liste contient uniquement les apprenants pris en compte dans le nombre affiché sur la card
+    - Pour chaque apprenant, le nom et le prénom sont affichés
+    - Pour chaque apprenant, la date d'inscription à l'activité est affichée
+    - Lorsque l'apprenant ne répond plus aux conditions d'inactivité, il n'est plus affiché dans la liste
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
 
@@ -1938,7 +1982,7 @@
 
 #### ⚡️ User Stories
 
-- [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Blocked [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - l'étudiant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
     - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
@@ -2236,7 +2280,7 @@
     - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
     - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Donner les droits de feedback à un tiers pour une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): xxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
     - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
@@ -2270,6 +2314,45 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
+- [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs groupes d'apprenants - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le ciblage utilise la structure définie dans l'US #2098
+    - Les groupes disponibles correspondent aux groupes alimentés dans COFOLIO conformément à l'US #2117
+    - Les groupes de type "Formation", "Option de formation" et "Ensemble d'étudiants" peuvent être utilisés pour constituer la population ciblée
+    - Plusieurs groupes peuvent être sélectionnés pour une même activité
+    - La population correspondant aux groupes sélectionnés est déterminée selon les règles de l'US #2098
+    - Un apprenant appartenant à plusieurs groupes sélectionnés n'est comptabilisé qu'une seule fois dans la population ciblée
+    - Les groupes sélectionnés sont enregistrés avec le brouillon de l'activité
+    - L'enregistrement du ciblage ne provoque pas la publication de l'activité
+    - Les apprenants appartenant à la population définie par les groupes sélectionnés peuvent accéder à l'activité publiée
+    - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
+    - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
+- [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs établissements - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le ciblage utilise la structure définie dans l'US #2098
+    - Les établissements principaux et secondaires disponibles dans COFOLIO peuvent être utilisés pour constituer la population ciblée
+    - La sélection d'un établissement principal cible les apprenants de ses établissements secondaires conformément à l'US #2098
+    - La sélection d'un établissement secondaire cible les apprenants rattachés à cet établissement conformément à l'US #2098
+    - Plusieurs établissements peuvent être sélectionnés pour une même activité
+    - Un apprenant présent dans plusieurs éléments sélectionnés n'est comptabilisé qu'une seule fois dans la population ciblée
+    - Les établissements sélectionnés sont enregistrés avec le brouillon de l'activité
+    - L'enregistrement du ciblage ne provoque pas la publication de l'activité
+    - Les apprenants appartenant à la population des établissements sélectionnés peuvent accéder à l'activité publiée
+    - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
+    - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
+- [#1327](https://github.com/avenirs-esr/AVENIRS-Project/issues/1327): Joindre un document à un élément de "Qui je suis" - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Joindre un document" est disponible depuis la section "Documents joints"
+    - Le document ajouté est rattaché à l'élément de "Qui je suis" actuellement consulté
+    - Les formats autorisés sont PDF, DOC, DOCX, ODT, JPG et PNG
+    - La taille maximale autorisée est de 10 Mo par fichier
+    - Un fichier dont le format ou la taille n'est pas autorisé n'est pas ajouté
+    - Une action "Joindre" permet de confirmer l'ajout du document
+    - Une action "Annuler" ferme l'interface d'ajout sans joindre le document
+    - Après confirmation, le document apparaît dans la section "Documents joints" de l'élément concerné
+    - Chaque document affiche son nom
+    - L'affichage respecte la présentation des documents joints définie dans l'US #734
+    - La limite de quatre documents définie dans l'US #734 correspond au nombre de documents affichés simultanément par écran
 - [#557](https://github.com/avenirs-esr/AVENIRS-Project/issues/557): Renseigner mes points forts - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les points forts sont rangés dans l'ordre de modification (les plus récents sont en premier)
