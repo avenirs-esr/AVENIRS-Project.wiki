@@ -869,7 +869,6 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [[EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716) | Sprint 15 | ✅ |  |
-| Apprenant | [Trier mes expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/663) | Sprint 16 | 📝 |  |
 <!-- US_TABLE_END_1865 -->
 
 <!-- US_TABLE_START_1868 -->
