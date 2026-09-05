@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 04/09/2026 à 05:14:07*
+*Généré automatiquement le 05/09/2026 à 05:03:28*
 
 ## 📈 Statistiques
 
@@ -1922,17 +1922,21 @@
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une card dédiée aux apprenants inactifs est affichée dans le tableau de bord des chiffres clés
-    - Le nombre affiché correspond aux apprenants actuellement inscrits à l'activité qui n'ont pas ouvert l'activité depuis 30 jours ou plus
-    - Un apprenant ayant ouvert l'activité au cours des 30 derniers jours n'est pas comptabilisé
-    - Un apprenant ayant ouvert l'activité il y a 30 jours ou plus est comptabilisé
-    - Pour un apprenant n'ayant jamais ouvert l'activité, la date d'inscription est utilisée pour déterminer son inactivité
-    - Un apprenant inscrit depuis moins de 30 jours et n'ayant jamais ouvert l'activité n'est pas comptabilisé
-    - Le nombre affiché concerne uniquement l'activité actuellement consultée
-    - Une action "Voir le détail" permet d'accéder à la liste des apprenants comptabilisés comme inactifs
-    - La liste contient uniquement les apprenants pris en compte dans le nombre affiché sur la card
-    - Pour chaque apprenant, le nom et le prénom sont affichés
+    - La card concerne uniquement l'activité actuellement consultée
+    - Le nombre affiché correspond aux apprenants actuellement inscrits à l'activité qui ne l'ont pas ouverte depuis 30 jours ou plus
+    - Un apprenant ayant ouvert l'activité au cours des 30 derniers jours n'est pas comptabilisé comme inactif
+    - Un apprenant dont la dernière ouverture de l'activité date de 30 jours ou plus est comptabilisé comme inactif
+    - Pour un apprenant n'ayant jamais ouvert l'activité, la date d'inscription à l'activité est utilisée comme point de départ
+    - Un apprenant inscrit depuis moins de 30 jours et n'ayant jamais ouvert l'activité n'est pas comptabilisé comme inactif
+    - Un apprenant inscrit depuis 30 jours ou plus et n'ayant jamais ouvert l'activité est comptabilisé comme inactif
+    - Lorsqu'un apprenant précédemment inactif ouvre de nouveau l'activité, il n'est plus comptabilisé comme inactif
+    - Une action "Voir le détail" est disponible depuis la card des apprenants inactifs
+    - Au clic sur "Voir le détail", le STAFF accède à la liste des apprenants comptabilisés dans l'indicateur
+    - La liste contient uniquement les apprenants actuellement considérés comme inactifs pour l'activité consultée
+    - Pour chaque apprenant, le prénom et le nom sont affichés
     - Pour chaque apprenant, la date d'inscription à l'activité est affichée
-    - Lorsque l'apprenant ne répond plus aux conditions d'inactivité, il n'est plus affiché dans la liste
+    - Lorsqu'un apprenant n'est plus considéré comme inactif, il n'apparaît plus dans cette liste
+    - La consultation du détail ne modifie pas le statut ou les données de l'apprenant
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
 
@@ -1946,6 +1950,18 @@
     - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
     - Les compétences déclarées sont classées par ordre alphabétique
 - [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une action "Trier :" est affichée au-dessus de la liste des expériences déclarées
+    - Au clic sur "Trier :", une fenêtre affiche les critères de tri disponibles
+    - Les critères proposés permettent de trier les expériences par ordre alphabétique ou chronologique
+    - Au clic sur "Trier de A à Z", les expériences sont classées par ordre alphabétique croissant selon leur intitulé
+    - Au clic sur "Trier de Z à A", les expériences sont classées par ordre alphabétique décroissant selon leur intitulé
+    - Au clic sur "Trier du plus récent au plus ancien", les expériences sont classées par ordre antéchronologique selon leur date de début
+    - Au clic sur "Trier du plus ancien au plus récent", les expériences sont classées par ordre chronologique selon leur date de début
+    - Par défaut, le tri appliqué est "Trier du plus récent au plus ancien"
+    - Un seul critère de tri peut être sélectionné simultanément
+    - La sélection d'un nouveau critère de tri remplace le critère précédemment sélectionné
+    - Après la sélection d'un critère, la liste est actualisée selon le nouvel ordre choisi
 - [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Si l’expérience déclarée possède une date de début et une date de fin, la période s’affiche au format "MM/AAAA - MM/AAAA"
@@ -2171,10 +2187,24 @@
 - [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): xxxx - *Backlog (à relire)* (OPEN)
 - [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - Si l'apprenant n'a aucune trace correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - L'étudiant peut sélectionner plusieurs traces à associer
-    - Les traces sont classées par section (mes traces non associées et mes traces associées) et par ordre alphabétique
+    - Le bouton "Associer..." donne accès à l'association d'une trace
+    - Au clic sur l'association d'une trace, une modale s'ouvre permettant à l'apprenant de sélectionner les traces à associer
+    - L'apprenant peut choisir entre la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223
+    - Par défaut, la liste exhaustive des traces non associées est sélectionnée
+    - Les traces s'affichent par ordre antéchronologique en fonction de leur date de dernière modification ou de création
+    - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste est filtrée dynamiquement pour n'afficher que les traces dont le libellé contient cette chaîne
+    - Dans la liste de recherche, l'intitulé de la trace s'affiche sur deux lignes maximum
+    - L'apprenant peut sélectionner autant de traces qu'il le souhaite dans les deux listes
+    - Les traces déjà associées à la formation déclarée sont affichées dans un état désactivé
+    - Lorsqu'une trace est sélectionnée, elle est ajoutée à la zone de sélection
+    - L'apprenant peut désélectionner une trace à tout moment depuis la zone de sélection
+    - Au clic sur "Annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l'association de traces ?"
+    - Lors de la confirmation de l'abandon, aucune trace n'est associée
+    - Lors de la confirmation de l'abandon, l'apprenant revient sur le détail de la formation déclarée
+    - Le bouton de confirmation affiche le nombre de traces sélectionnées sous la forme "Associer les traces sélectionnées (n)"
+    - Au clic sur "Associer les traces sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? [liste des traces sélectionnées]"
+    - Lors de la confirmation, les traces sélectionnées sont associées à la formation déclarée
+    - Lors de la confirmation, un toaster affiche le message : "Vous avez associé [x] traces à votre formation déclarée"
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
