@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 07/09/2026 à 05:26:22*
+*Généré automatiquement le 08/09/2026 à 05:27:00*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 310
-- **orphanUserStories:** 178
+- **linkedUserStories:** 311
+- **orphanUserStories:** 177
 
 ## 🚀 Epics et User Stories
 
@@ -1946,9 +1946,23 @@
 
 - [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Si l'apprenant n'a aucune compétences déclarée correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - L'étudiant peut sélectionner plusieurs compétences déclarées à associer
-    - Les compétences déclarées sont classées par ordre alphabétique
+    - Le bouton "Associer..." donne accès aux types d'éléments pouvant être associés à la formation déclarée
+    - Au clic sur "Associer une compétence déclarée", une modale s'ouvre permettant à l'apprenant de sélectionner les compétences déclarées à associer
+    - La liste exhaustive des compétences déclarées #84 s'affiche par ordre alphabétique en fonction de leur intitulé
+    - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste est filtrée dynamiquement pour n'afficher que les compétences déclarées dont le libellé contient cette chaîne
+    - Dans la liste de recherche, l'intitulé de la compétence déclarée s'affiche sur une ligne
+    - La deuxième ligne est réservée à l'affichage du référentiel
+    - L'apprenant peut sélectionner autant de compétences déclarées qu'il le souhaite
+    - Les compétences déclarées déjà associées à la formation déclarée sont affichées dans un état désactivé
+    - Lorsqu'une compétence déclarée est sélectionnée, elle est ajoutée à la zone de sélection
+    - L'apprenant peut désélectionner une compétence déclarée à tout moment depuis la zone de sélection
+    - Au clic sur "Annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l'association de compétences ?"
+    - Lors de la confirmation de l'abandon, aucune compétence déclarée n'est associée
+    - Lors de la confirmation de l'abandon, l'apprenant revient sur le détail de la formation déclarée
+    - Le bouton de confirmation affiche le nombre de compétences déclarées sélectionnées sous la forme "Associer les compétences sélectionnées (${nombre de compétences sélectionnées})"
+    - Au clic sur "Associer les compétences sélectionnées (${nombre de compétences sélectionnées})", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? ${liste des compétences sélectionnées}"
+    - Lors de la confirmation, les compétences déclarées sélectionnées sont associées à la formation déclarée
+    - Lors de la confirmation, un toaster affiche le message : "Vous avez associé ${nombre de compétences sélectionnées} compétences à votre formation déclarée"
 - [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une action "Trier :" est affichée au-dessus de la liste des expériences déclarées
@@ -2161,34 +2175,14 @@
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Si l'apprenant n'a aucune expérience correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - Si l'apprenant n'a aucune expérience correspondant à sa recherche un message apparait "Aucun élément de votre portfolio ne correspond à cette recherche"
-    - L'étudiant peut sélectionner plusieurs expériences à associer
-    - Les expériences sont classées par section (mes expérience vérifiées et mes expériences déclarées) et par ordre alphabétique
-
-### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
-
-**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Done* (CLOSED)
-  - **🔍️ Règles de gestion:**
-    - l'étudiant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
-    - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
-    - la liste des propositions de cette liste déroulante se compose de la liste exhaustive des compétences visées par mes formations actuelles et passées #83 et de la liste exhaustive de mes compétences complémentaires #84
-    - au sein de cette liste, les compétences sont classées par ordre alphabétique.
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): xxxx - *Backlog (à relire)* (OPEN)
 - [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le bouton "Associer..." donne accès à l'association d'une trace
-    - Au clic sur l'association d'une trace, une modale s'ouvre permettant à l'apprenant de sélectionner les traces à associer
+    - Le bouton "Associer..." donne accès aux types d'éléments pouvant être associés à la formation déclarée
+    - Au clic sur "Associer une trace", une modale s'ouvre permettant à l'apprenant de sélectionner les traces à associer
     - L'apprenant peut choisir entre la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223
     - Par défaut, la liste exhaustive des traces non associées est sélectionnée
     - Les traces s'affichent par ordre antéchronologique en fonction de leur date de dernière modification ou de création
@@ -2201,10 +2195,44 @@
     - Au clic sur "Annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l'association de traces ?"
     - Lors de la confirmation de l'abandon, aucune trace n'est associée
     - Lors de la confirmation de l'abandon, l'apprenant revient sur le détail de la formation déclarée
-    - Le bouton de confirmation affiche le nombre de traces sélectionnées sous la forme "Associer les traces sélectionnées (n)"
-    - Au clic sur "Associer les traces sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? [liste des traces sélectionnées]"
+    - Le bouton de confirmation affiche le nombre de traces sélectionnées sous la forme "Associer les traces sélectionnées (${nombre de traces sélectionnées})"
+    - Au clic sur "Associer les traces sélectionnées (${nombre de traces sélectionnées})", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? ${liste des traces sélectionnées}"
     - Lors de la confirmation, les traces sélectionnées sont associées à la formation déclarée
-    - Lors de la confirmation, un toaster affiche le message : "Vous avez associé [x] traces à votre formation déclarée"
+    - Lors de la confirmation, un toaster affiche le message : "Vous avez associé ${nombre de traces sélectionnées} traces à votre formation déclarée"
+- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le bouton "Associer..." donne accès aux types d'éléments pouvant être associés à la formation déclarée
+    - Au clic sur "Associer une expérience déclarée", une modale s'ouvre permettant à l'apprenant de sélectionner les expériences déclarées à associer
+    - La liste exhaustive des expériences déclarées #659 s'affiche selon son ordre d'affichage par défaut
+    - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste est filtrée dynamiquement pour n'afficher que les expériences déclarées dont le libellé contient cette chaîne
+    - Dans la liste de recherche, l'intitulé de l'expérience déclarée s'affiche sur deux lignes maximum
+    - Lorsque des informations complémentaires sont prévues pour l'expérience déclarée, elles sont affichées sur une troisième ligne
+    - Le type de l'expérience déclarée est affiché comme information complémentaire lorsqu'il est renseigné
+    - Lorsque le type de l'expérience déclarée n'est pas renseigné, aucune information relative au type n'est affichée
+    - L'apprenant peut sélectionner autant d'expériences déclarées qu'il le souhaite
+    - Les expériences déclarées déjà associées à la formation déclarée sont affichées dans un état désactivé
+    - Lorsqu'une expérience déclarée est sélectionnée, elle est ajoutée à la zone de sélection
+    - L'apprenant peut désélectionner une expérience déclarée à tout moment depuis la zone de sélection
+    - Au clic sur "Annuler", un message s'affiche : "Êtes-vous certain(e) de vouloir abandonner l'association d'expériences ?"
+    - Lors de la confirmation de l'abandon, aucune expérience déclarée n'est associée
+    - Lors de la confirmation de l'abandon, l'apprenant revient sur le détail de la formation déclarée
+    - Le bouton de confirmation affiche le nombre d'expériences déclarées sélectionnées sous la forme "Associer les expériences sélectionnées (${nombre d'expériences sélectionnées})"
+    - Au clic sur "Associer les expériences sélectionnées (${nombre d'expériences sélectionnées})", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces expériences ? ${liste des expériences sélectionnées}"
+    - Lors de la confirmation, les expériences déclarées sélectionnées sont associées à la formation déclarée
+    - Lors de la confirmation, un toaster affiche le message : "Vous avez associé ${nombre d'expériences sélectionnées} expériences à votre formation déclarée"
+
+### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
+
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Done* (CLOSED)
+  - **🔍️ Règles de gestion:**
+    - l'étudiant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
+    - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
+    - la liste des propositions de cette liste déroulante se compose de la liste exhaustive des compétences visées par mes formations actuelles et passées #83 et de la liste exhaustive de mes compétences complémentaires #84
+    - au sein de cette liste, les compétences sont classées par ordre alphabétique.
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
@@ -2254,7 +2282,20 @@
 
 ### ✨ Epic [#1878](https://github.com/avenirs-esr/AVENIRS-Project/issues/1878): [EPIC][V2] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'espace STAFF - *Backlog (à relire)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les fonctionnalités d'administration sont accessibles depuis l'interface STAFF existante
+    - L'accès aux fonctionnalités d'administration est affiché uniquement lorsque l'utilisateur dispose des droits correspondants
+    - L'accès aux fonctionnalités d'administration ne nécessite pas l'ouverture d'une interface distincte
+    - Un utilisateur STAFF disposant également de droits d'administration conserve l'accès à ses fonctionnalités STAFF
+    - Les fonctionnalités d'administration sont ajoutées aux fonctionnalités déjà disponibles pour l'utilisateur
+    - L'utilisateur n'a pas besoin de changer manuellement de profil ou d'espace pour accéder aux fonctionnalités correspondant à ses différents rôles
+    - Les données accessibles dans les fonctionnalités d'administration sont limitées au périmètre de l'établissement administré
+    - Les fonctionnalités accessibles dépendent des droits détenus par l'utilisateur
 
 ### ✨ Epic [#1879](https://github.com/avenirs-esr/AVENIRS-Project/issues/1879): [EPIC][V2] Gestion des compétences déclarées
 
@@ -2274,7 +2315,25 @@
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter le référentiel de compétences d'une formation - *Backlog (à relire)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Le référentiel consulté correspond à la formation sélectionnée
+    - Le STAFF peut uniquement consulter le référentiel d'une formation à laquelle il a accès
+    - Les compétences appartenant uniquement au référentiel d'une autre formation ne sont pas affichées
+    - L'ensemble des compétences présentes dans le référentiel de la formation est affiché
+    - Une même compétence n'est affichée qu'une seule fois dans le référentiel
+    - Pour chaque compétence, les informations permettant de l'identifier sont affichées
+    - La consultation du référentiel n'entraîne aucune modification des compétences
+    - Au clic sur une compétence, le détail de la compétence sélectionnée est affiché
+    - Les informations affichées correspondent à celles enregistrées dans le référentiel de la formation
+    - Les actions de gestion proposées depuis le détail dépendent des droits du STAFF
+    - Le référentiel reste accessible lorsqu'il ne contient aucune compétence
+    - Un message indique qu'aucune compétence n'est actuellement présente dans le référentiel de cette formation
+    - Lorsque le STAFF dispose du droit d'ajout, l'action permettant d'ajouter une compétence reste accessible
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
@@ -2782,14 +2841,6 @@
     - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
     - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
     - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): xxx - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Ce paramétrage est accessible uniquement si la demande de feedback est activée pour l’activité
-    - Un paramètre permet de sélectionner les tiers autorisés à répondre aux feedbacks
-    - Un ou plusieurs utilisateurs STAFF peuvent être sélectionnés
-    - Les utilisateurs sélectionnés sont enregistrés comme destinataires des demandes de feedback pour l’activité
-    - Au clic sur l’action d’enregistrement de l’activité, les destinataires du feedback sont sauvegardés
-    - Les utilisateurs STAFF sélectionnés peuvent consulter et répondre aux demandes de feedback associées à cette activité
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
