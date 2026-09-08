@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 07/09/2026 à 05:27:07*
+*Généré automatiquement le 08/09/2026 à 05:27:44*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 310
-- **orphanUserStories:** 178
+- **linkedUserStories:** 311
+- **orphanUserStories:** 177
 
 ## 🚀 Epics et User Stories
 
@@ -492,21 +492,20 @@
 
 ### ✨ Epic [#1872](https://github.com/avenirs-esr/AVENIRS-Project/issues/1872): [EPIC][V1] Gestion des formations
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 4 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#149](https://github.com/avenirs-esr/AVENIRS-Project/issues/149): Filtrer mes traces associées - *Done* (CLOSED)
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): xxxx - *Backlog (à relire)* (OPEN)
-- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1874](https://github.com/avenirs-esr/AVENIRS-Project/issues/1874): [EPIC][V1] Gestion du profil
@@ -532,7 +531,11 @@
 
 ### ✨ Epic [#1878](https://github.com/avenirs-esr/AVENIRS-Project/issues/1878): [EPIC][V2] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'espace STAFF - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1879](https://github.com/avenirs-esr/AVENIRS-Project/issues/1879): [EPIC][V2] Gestion des compétences déclarées
 
@@ -552,7 +555,11 @@
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter le référentiel de compétences d'une formation - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
@@ -847,7 +854,6 @@
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): xxx - *À Refiner (à corriger)* (OPEN)
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
 - [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
