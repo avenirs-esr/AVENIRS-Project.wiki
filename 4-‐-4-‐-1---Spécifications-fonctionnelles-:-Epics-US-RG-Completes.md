@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 08/09/2026 à 05:27:00*
+*Généré automatiquement le 09/09/2026 à 05:31:30*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 311
-- **orphanUserStories:** 177
+- **linkedUserStories:** 312
+- **orphanUserStories:** 176
 
 ## 🚀 Epics et User Stories
 
@@ -1501,7 +1501,45 @@
 
 ### ✨ Epic [#42](https://github.com/avenirs-esr/AVENIRS-Project/issues/42): [EPIC][V2] Gestion des évaluations
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'appréciation d'une activité (évaluation simplifiée) - *Backlog (à relire)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Une modalité intitulée "Appréciation de l'activité" est disponible dans la section "Modalités"
+    - Le STAFF peut sélectionner "Oui" ou "Non"
+    - Lorsque "Non" est sélectionné, aucun paramètre relatif au contenu de l'appréciation n'est affiché
+    - Lorsque "Oui" est sélectionné, les paramètres permettant de définir le contenu de l'appréciation sont affichés
+    - Lorsque "Non" est sélectionné, aucune appréciation n'est attendue dans le parcours d'évaluation de cette activité
+    - Une option "Commentaire" est proposée dans le paramétrage de l'appréciation
+    - Le STAFF peut sélectionner ou désélectionner l'option "Commentaire"
+    - Lorsque l'option "Commentaire" est sélectionnée, un champ permettant de rédiger un commentaire est proposé lors de la rédaction de l'appréciation
+    - Lorsque l'option "Commentaire" est sélectionnée, la saisie du commentaire est obligatoire lors de la rédaction de l'appréciation
+    - Lorsque l'option "Commentaire" n'est pas sélectionnée, aucun champ de commentaire n'est proposé lors de la rédaction de l'appréciation
+    - Le commentaire porte sur la réalisation globale de l'activité
+    - Une option "Évaluation simple" est proposée dans le paramétrage de l'appréciation
+    - Le STAFF peut sélectionner ou désélectionner l'option "Évaluation simple"
+    - Lorsque l'option "Évaluation simple" est sélectionnée, un champ permettant de saisir une note est proposé lors de la rédaction de l'appréciation
+    - Lorsque l'option "Évaluation simple" est sélectionnée, la saisie de la note est obligatoire lors de la rédaction de l'appréciation
+    - Lorsque l'option "Évaluation simple" n'est pas sélectionnée, aucun champ de note n'est proposé lors de la rédaction de l'appréciation
+    - L'évaluation simple utilise un barème fixe sur 20
+    - Aucun paramétrage du barème n'est proposé au STAFF
+    - La note porte sur la réalisation globale de l'activité
+    - L'option "Évaluation simple" peut être utilisée seule ou conjointement avec l'option "Commentaire"
+    - Au moins une des options "Commentaire" ou "Évaluation simple" doit être sélectionnée
+    - Aucune des deux options n'est individuellement obligatoire dans le paramétrage
+    - Les options "Commentaire" et "Évaluation simple" peuvent être sélectionnées simultanément
+    - Si aucune des deux options n'est sélectionnée, l'activité ne peut pas être créée ou enregistrée avec l'appréciation activée
+    - Le message "Sélectionnez au moins un mode d'appréciation." est affiché à proximité des options concernées
+    - Le choix "Oui" ou "Non" pour l'appréciation de l'activité est enregistré avec l'activité
+    - Lorsque l'appréciation est activée, les options "Commentaire" et "Évaluation simple" sélectionnées sont enregistrées
+    - Lors d'une nouvelle consultation ou modification de l'activité, le paramétrage précédemment enregistré est restitué
+    - Les modifications apportées au paramétrage de l'appréciation sont enregistrées avec les autres modifications de l'activité
+    - Lorsque seule l'option "Commentaire" est sélectionnée, le commentaire est obligatoire lors de la rédaction de l'appréciation
+    - Lorsque seule l'option "Évaluation simple" est sélectionnée, la note est obligatoire lors de la rédaction de l'appréciation
+    - Lorsque les options "Commentaire" et "Évaluation simple" sont sélectionnées, le commentaire et la note sont obligatoires lors de la rédaction de l'appréciation
+    - Lorsque l'option "Évaluation simple" est sélectionnée, la note est saisie sur 20
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
@@ -1645,7 +1683,7 @@
     - Seuls les éléments valorisés dans le kit sont inclus dans l’export
     - Au clic sur "Exporter", l’export est généré avec les paramètres définis
     - Au clic sur "Annuler", l’export est annulé
-    - Un message de confirmation s’affiche après export : "Votre kit a bien été exporté avec succès."
+    - En cas d'échec de la génération ou du téléchargement, un message d'erreur est affiché : "Une erreur est survenue lors de l'export de votre kit. Veuillez réessayer."
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L’apprenant peut sélectionner l’onglet "Contenu textuel"
@@ -2893,7 +2931,6 @@
     - Les apprenants appartenant à la population des établissements sélectionnés peuvent accéder à l'activité publiée
     - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
     - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
-- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Consulter le contenu mis en valeur - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1321](https://github.com/avenirs-esr/AVENIRS-Project/issues/1321): Visualiser sous forme de carte mentale les éléments PDV - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1322](https://github.com/avenirs-esr/AVENIRS-Project/issues/1322): Créer la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
