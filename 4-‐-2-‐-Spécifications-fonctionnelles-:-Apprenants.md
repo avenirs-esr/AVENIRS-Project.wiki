@@ -869,6 +869,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [[EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716) | Sprint 15 | ✅ |  |
+| Apprenant | [Associer une compétence déclarées à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/644) | Sprint 16 | 📝 |  |
 <!-- US_TABLE_END_1865 -->
 
 <!-- US_TABLE_START_1868 -->
@@ -888,6 +889,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
+| Apprenant | [Associer une expérience déclarée à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/643) | Sprint 16 | 📝 |  |
 | Apprenant | [Associer une trace à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/642) | Sprint 16 | 📝 |  |
 <!-- US_TABLE_END_1872 -->
 
