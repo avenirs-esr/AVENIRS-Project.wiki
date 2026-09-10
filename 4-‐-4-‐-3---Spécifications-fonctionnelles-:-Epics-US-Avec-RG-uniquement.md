@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 09/09/2026 à 05:33:07*
+*Généré automatiquement le 10/09/2026 à 05:29:12*
 
 ## 📈 Statistiques
 
@@ -1863,20 +1863,17 @@
 
 - [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
-    - La zone d'ajout indique les formats de fichiers autorisés
-    - La zone d'ajout indique la taille maximale autorisée
-    - La zone d'ajout indique les dimensions ou les proportions recommandées pour l'image
-    - Les dimensions ou proportions indiquées sont adaptées à l'emplacement dans lequel l'image sera affichée
-    - Les indications sont visibles avant l'ouverture du sélecteur de fichiers
-    - Une prévisualisation de l'image sélectionnée est affichée
-    - La prévisualisation respecte les proportions de l'emplacement final
-    - L'image n'est pas déformée dans la prévisualisation
-    - L'utilisateur peut sélectionner une autre image avant de valider
-    - L'utilisateur peut annuler l'ajout sans modifier l'image actuellement enregistrée
+    - Les formats autorisés sont indiqués à proximité de la zone de dépôt
+    - Après la sélection d'une image valide, celle-ci est affichée dans une zone de prévisualisation
+    - Les règles de format et de taille définies dans l'US d'ajout d'image concernée restent applicables
+    - La prévisualisation affiche l'image sélectionnée
+    - La prévisualisation utilise les proportions prévues pour l'emplacement final
+    - L'image n'est pas enregistrée tant que l'utilisateur n'a pas validé le recadrage
     - Une zone de recadrage est affichée sur l'image sélectionnée
-    - La zone de recadrage respecte les proportions attendues pour l'emplacement final
+    - La zone de recadrage utilise le ratio défini pour l'emplacement de l'image
     - L'utilisateur peut déplacer l'image dans la zone de recadrage
     - L'utilisateur peut agrandir ou réduire l'image afin d'ajuster le cadrage
+    - Le ratio de la zone de recadrage reste fixe pendant les manipulations
     - La partie de l'image située en dehors de la zone de recadrage n'est pas conservée dans le rendu final
     - L'utilisateur peut réinitialiser le recadrage avant de valider
     - Une action "Valider" permet de confirmer le recadrage
@@ -1885,8 +1882,11 @@
     - L'image enregistrée n'est pas étirée ni déformée
     - L'enregistrement respecte les règles définies dans l'US d'ajout d'image concernée
     - Pour l'image descriptive d'une activité nationale, l'enregistrement respecte l'US #1153
-    - Les indications de format, la prévisualisation et le recadrage sont disponibles quel que soit l'emplacement de dépôt de l'image
-    - Les proportions de la zone de recadrage peuvent varier selon l'emplacement d'affichage
+    - La photo de profil utilise un ratio fixe 1:1
+    - La photo de couverture utilise un ratio fixe 4:1
+    - L'utilisateur ne peut pas modifier manuellement le ratio de la zone de recadrage
+    - La prévisualisation reprend le ratio correspondant à l'emplacement final
+    - Pour les autres emplacements, le ratio est défini dans l'US fonctionnelle concernée
     - La modification d'une image existante permet de sélectionner une nouvelle image et de la recadrer
     - L'annulation de la modification conserve l'image précédemment enregistrée
 
@@ -2447,19 +2447,6 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs groupes d'apprenants - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le ciblage utilise la structure définie dans l'US #2098
-    - Les groupes disponibles correspondent aux groupes alimentés dans COFOLIO conformément à l'US #2117
-    - Les groupes de type "Formation", "Option de formation" et "Ensemble d'étudiants" peuvent être utilisés pour constituer la population ciblée
-    - Plusieurs groupes peuvent être sélectionnés pour une même activité
-    - La population correspondant aux groupes sélectionnés est déterminée selon les règles de l'US #2098
-    - Un apprenant appartenant à plusieurs groupes sélectionnés n'est comptabilisé qu'une seule fois dans la population ciblée
-    - Les groupes sélectionnés sont enregistrés avec le brouillon de l'activité
-    - L'enregistrement du ciblage ne provoque pas la publication de l'activité
-    - Les apprenants appartenant à la population définie par les groupes sélectionnés peuvent accéder à l'activité publiée
-    - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
-    - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs établissements - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le ciblage utilise la structure définie dans l'US #2098
