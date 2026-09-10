@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 09/09/2026 à 05:32:15*
+*Généré automatiquement le 10/09/2026 à 05:28:25*
 
 ## 📈 Statistiques
 
@@ -862,7 +862,7 @@
 - [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
 - [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Annulée* (OPEN)
-- [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs groupes d'apprenants - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1311](https://github.com/avenirs-esr/AVENIRS-Project/issues/1311): xxxx - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs établissements - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1321](https://github.com/avenirs-esr/AVENIRS-Project/issues/1321): Visualiser sous forme de carte mentale les éléments PDV - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1322](https://github.com/avenirs-esr/AVENIRS-Project/issues/1322): Créer la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
