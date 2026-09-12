@@ -264,7 +264,7 @@ _A rédiger_
 | Apprenant | [Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/961) | — | 📝 |  |
 | Apprenant | [Consulter le détail du suivi d’activité par compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/204) | — | 📝 |  |
 | Apprenant | [Consulter le niveau de compétence associé à une AMS ](https://github.com/avenirs-esr/AVENIRS-Project/issues/22) | — | 📝 |  |
-| Apprenant | [Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607) | Sprint 14 | 📝 |  |
+| Apprenant | [Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607) | Sprint 14 | ✅ |  |
 | Apprenant | [Consulter les compétences visées dans le cadre d'une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/357) | — | 📝 |  |
 | Apprenant | [Consulter les éléments associés à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/975) | Sprint 10 | ✅ |  |
 | Apprenant | [Consulter mes prochains rendus depuis le planning de mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/197) | — | 📝 |  |
@@ -832,10 +832,10 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090) | Sprint 15 | 🏁 |  |
-| Apprenant | [Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/365) | Sprint 15 | 🏁 |  |
-| Apprenant | [Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089) | Sprint 15 | 🏁 |  |
-| Apprenant | [Supprimer une ou plusieurs traces associées à une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091) | Sprint 15 | 🏁 |  |
+| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090) | Sprint 15 | ✅ |  |
+| Apprenant | [Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/365) | Sprint 15 | ✅ |  |
+| Apprenant | [Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089) | Sprint 15 | ✅ |  |
+| Apprenant | [Supprimer une ou plusieurs traces associées à une expérience déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091) | Sprint 15 | ✅ |  |
 <!-- US_TABLE_END_1870 -->
 
 <!-- US_TABLE_START_1874 -->
@@ -879,7 +879,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077) | Sprint 15 | 🏁 |  |
+| Apprenant | [Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077) | Sprint 15 | ✅ |  |
 <!-- US_TABLE_END_1868 -->
 
 <!-- US_TABLE_START_1872 -->
