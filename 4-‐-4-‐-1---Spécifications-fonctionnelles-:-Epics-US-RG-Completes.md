@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 11/09/2026 à 05:24:41*
+*Généré automatiquement le 12/09/2026 à 05:15:11*
 
 ## 📈 Statistiques
 
@@ -709,7 +709,7 @@
     - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
     - Les éléments sont affichés côté apprenant dans l’ordre défini
     - Les sous-activités générées sont visibles dans le détail de l’activité
-- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
     - Un bouton "Ajouter un document" permet d’ouvrir un sélecteur de fichiers
@@ -827,7 +827,7 @@
     - Au clic sur "Confirmer", l’activité nationale est supprimée
     - L’activité n’est plus visible dans la bibliothèque des activités nationales
     - Un message s’affiche indiquant que l’activité nationale a été supprimée avec succès
-- [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L'information s'affiche comme suit : "[nombre maximum d'association renseigné par le staff] traces"
     - Le nombre d'association va de 1 à 10
@@ -1675,11 +1675,13 @@
   - **🔍️ Règles de gestion:**
     - Un bouton "Exporter mon kit" est disponible dans ces pages
     - Au clic sur ce bouton, une modale de paramétrage de l’export s’affiche
-    - Deux options à sélectionner sont proposées : contenu argumentaire, contenu multimédia
-    - Une option est sélectionnée par défaut
-    - Un champ à remplir "Nom du kit" est affiché (limité à 80 caractères maximum)
-    - Le champ est obligatoire
-    - Si le champ est vide, l’export est impossible
+    - Deux options sont proposées : "Contenu argumentaire" et "Contenu multimédia"
+    - Aucune option n'est sélectionnée par défaut
+    - L'apprenant peut sélectionner une ou les deux options
+    - Au moins une option doit être sélectionnée pour pouvoir exporter le kit
+    - Un champ "Nom du kit" est affiché et limité à 80 caractères maximum
+    - Le champ "Nom du kit" est obligatoire
+    - Si aucune option n'est sélectionnée ou si le nom du kit n'est pas renseigné, l'export est impossible
     - Seuls les éléments valorisés dans le kit sont inclus dans l’export
     - Au clic sur "Exporter", l’export est généré avec les paramètres définis
     - Au clic sur "Annuler", l’export est annulé
@@ -2063,11 +2065,11 @@
 
 ### ✨ Epic [#1868](https://github.com/avenirs-esr/AVENIRS-Project/issues/1868): [EPIC][V1] Gestion des compétences déclarées
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+**État:** CLOSED | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1077](https://github.com/avenirs-esr/AVENIRS-Project/issues/1077): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une compétence déclarée - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux associations possibles avec une activité ou une expérience déclarée
     - Au clic sur l'association d'une expérience déclarée, une modale s'ouvre permettant à l'apprenant de sélectionner les expériences déclarées à associer
@@ -2100,7 +2102,7 @@
 
 #### ⚡️ User Stories
 
-- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#365](https://github.com/avenirs-esr/AVENIRS-Project/issues/365): Associer une/des compétences déclarées et une/des traces à une expérience déclarée lors de son ajout - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un drawer s'ouvre permettant à l'apprenant de choisir les contenus à associer
     - Les catégories proposées sont "Mes compétences déclarées" et "Mes traces"
@@ -2122,7 +2124,7 @@
     - Les associations sont bidirectionnelles et sont également visibles depuis le détail des compétences déclarées et des traces associées
     - Au clic sur "Annuler" dans le drawer, les associations sélectionnées depuis son ouverture ne sont pas conservées et l'apprenant revient au formulaire d'ajout de l'expérience déclarée
     - Au clic sur "Annuler" depuis le formulaire d'ajout, la création de l'expérience déclarée et les associations sélectionnées ne sont pas enregistrées
-- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1089](https://github.com/avenirs-esr/AVENIRS-Project/issues/1089): Associer une/des traces à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux associations possibles avec une compétence déclarée ou une trace
     - Au clic sur l'association d'une trace, une modale s'ouvre permettant à l'apprenant de sélectionner les traces à associer
@@ -2142,7 +2144,7 @@
     - Au clic sur "Associer les traces sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? [liste des traces sélectionnées]"
     - Lors de la confirmation, les traces sélectionnées sont associées à l'expérience déclarée
     - Lors de la confirmation, un toaster affiche le message : "Vous avez associé [x] traces. Retrouvez-les dans la catégorie « Mes traces associées »"
-- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (OPEN)
+- [#1090](https://github.com/avenirs-esr/AVENIRS-Project/issues/1090): Associer une compétence déclarée à une expérience déclarée depuis le détail d’une expérience déclarée - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux associations possibles avec une compétence déclarée ou une trace
     - Au clic sur l'association d'une compétence déclarée, une modale s'ouvre permettant à l'apprenant de sélectionner les compétences déclarées à associer
@@ -2160,7 +2162,7 @@
     - Au clic sur "Associer les compétences sélectionnées (n)", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? [liste des compétences sélectionnées]"
     - Lors de la confirmation, les compétences déclarées sélectionnées sont associées à l'expérience déclarée
     - Lors de la confirmation, un toaster affiche le message : "Vous avez associé [x] compétences. Retrouvez-les dans la catégorie « Mes compétences associées »"
-- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1091](https://github.com/avenirs-esr/AVENIRS-Project/issues/1091): Supprimer une ou plusieurs traces associées à une expérience déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L'action "Supprimer..." est disponible lorsque l'expérience déclarée possède au moins un élément associé
     - Au clic sur l'action "Supprimer...", un menu présente les catégories d'associations pouvant être supprimées
