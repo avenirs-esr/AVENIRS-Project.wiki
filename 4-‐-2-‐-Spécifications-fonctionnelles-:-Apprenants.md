@@ -858,7 +858,7 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Consulter la page Mon "kit prêt à l'emploi"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | Sprint 14 | ✅ |  |
 | Apprenant | [Consulter le contenu multimédia composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | Sprint 14 | ✅ |  |
-| Apprenant | [Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | 📝 |  |
+| Apprenant | [Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | ⏳ |  |
 <!-- US_TABLE_END_1968 -->
 
 <!-- US_TABLE_START_1865 -->
