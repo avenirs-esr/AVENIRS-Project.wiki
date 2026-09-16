@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 15/09/2026 à 05:35:54*
+*Généré automatiquement le 16/09/2026 à 05:28:57*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 312
-- **orphanUserStories:** 176
+- **linkedUserStories:** 310
+- **orphanUserStories:** 178
 
 ## 🚀 Epics et User Stories
 
@@ -514,12 +514,7 @@
 
 ### ✨ Epic [#1874](https://github.com/avenirs-esr/AVENIRS-Project/issues/1874): [EPIC][V1] Gestion du profil
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1875](https://github.com/avenirs-esr/AVENIRS-Project/issues/1875): [EPIC][V1] Réalisation de bilans
 
@@ -857,6 +852,8 @@
 - [#1079](https://github.com/avenirs-esr/AVENIRS-Project/issues/1079): Supprimer une ou plusieurs traces ou expériences déclarées associées à une compétence déclarée - *À Refiner (à corriger)* (OPEN)
 - [#1087](https://github.com/avenirs-esr/AVENIRS-Project/issues/1087): Télécharger un document joint à une formation déclarée - *N/A* (OPEN)
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
+- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
 - [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
