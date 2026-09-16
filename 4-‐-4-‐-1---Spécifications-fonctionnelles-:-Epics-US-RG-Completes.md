@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 15/09/2026 à 05:35:08*
+*Généré automatiquement le 16/09/2026 à 05:28:07*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
 - **totalUserStories:** 488
-- **linkedUserStories:** 312
-- **orphanUserStories:** 176
+- **linkedUserStories:** 310
+- **orphanUserStories:** 178
 
 ## 🚀 Epics et User Stories
 
@@ -2286,27 +2286,7 @@
 
 ### ✨ Epic [#1874](https://github.com/avenirs-esr/AVENIRS-Project/issues/1874): [EPIC][V1] Gestion du profil
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une entrée "Conditions Générales d’Utilisation" est disponible dans le profil
-    - Au clic sur cette entrée, la version en vigueur des CGU s’affiche
-    - Les CGU sont affichées dans leur version complète et non modifiable
-    - Le numéro de version des CGU est affiché
-    - La mention suivante est affichée : "CGU version x.x acceptées le JJ/MM/AAAA à HH:MM"
-- [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les CGU s’affichent automatiquement après authentification
-    - Tant que les CGU en vigueur ne sont pas acceptées, l’utilisateur est redirigé vers cet écran à chaque nouvelle connexion
-    - Deux actions sont proposées : "Accepter" ou "Refuser" en bas de page
-    - Au clic sur "Refuser", l’utilisateur est déconnecté
-    - L’utilisateur devra accepter les CGU pour accéder à la plateforme lors d’une prochaine connexion
-    - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
-    - Après acceptation, l’utilisateur accède normalement à la plateforme
-    - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1875](https://github.com/avenirs-esr/AVENIRS-Project/issues/1875): [EPIC][V1] Réalisation de bilans
 
@@ -2871,6 +2851,20 @@
     - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Un compteur de caractères restants est affiché
     - Si la limite est dépassée, un message d’erreur s'affiche  "Veuillez limiter votre saisie à 400 caractères" et l’enregistrement est bloqué
+- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les CGU sont affichées dans leur version complète et non modifiable
+    - Le numéro de version des CGU est affiché
+- [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les CGU s’affichent automatiquement après authentification grâce à une page en objet
+    - Tant que les CGU en vigueur ne sont pas acceptées, l’utilisateur est redirigé vers cet écran à chaque nouvelle connexion
+    - Deux actions sont proposées : "Accepter" ou "Refuser" en bas de page
+    - Au clic sur "Refuser", l’utilisateur est déconnecté
+    - L’utilisateur devra accepter les CGU pour accéder à la plateforme lors d’une prochaine connexion
+    - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
+    - Après acceptation, l’utilisateur accède normalement à la plateforme
+    - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
 - [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition d’une activité nationale
