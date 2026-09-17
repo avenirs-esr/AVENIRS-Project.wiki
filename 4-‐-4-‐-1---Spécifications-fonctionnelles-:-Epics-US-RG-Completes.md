@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 16/09/2026 à 05:28:07*
+*Généré automatiquement le 17/09/2026 à 05:36:28*
 
 ## 📈 Statistiques
 
@@ -1632,7 +1632,7 @@
     - L'intitulé de la compétence, le référentiel ainsi que le chemin d'accès à la compétence ne sont pas modifiables.
     - A la suite de l'enregistrement des modifications un pop-up apparaît avec le message : "Compétence déclarée mise à jour"
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (CLOSED)
-- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Dans le drawer, la liste exhaustive de "Ma bibliothèque des activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur)
     - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste des propositions est filtrée dynamiquement pour n’afficher que les activités dont le libellé contient cette chaîne
@@ -1715,7 +1715,7 @@
     - Pour la section "Centres d’intérêts (n)", l’apprenant accède aux éléments de la catégorie "Centres d’intérêt" de la section "Qui je suis"
     - Pour la section "Autres informations (n)", l’apprenant accède au début de la page "Qui je suis"
     - L’action permettant d’accéder à la liste exhaustive est disponible lorsque la section est repliée ou dépliée
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de la compétence déclarée
     - Le bouton "Oui" est disponible depuis la page de modification de la compétence déclarée
@@ -2505,7 +2505,7 @@
 
 #### ⚡️ User Stories
 
-- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Depuis le menu "Plus d'actions", l'apprenant peut cliquer sur "Modifier ma trace"
     - Un badge "Valorisée dans mon kit" est affiché depuis la page de consultation de la trace
