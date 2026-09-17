@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 16/09/2026 à 05:28:57*
+*Généré automatiquement le 17/09/2026 à 05:37:11*
 
 ## 📈 Statistiques
 
@@ -384,7 +384,7 @@
 
 - [#702](https://github.com/avenirs-esr/AVENIRS-Project/issues/702): Modifier une compétence déclarée - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#586](https://github.com/avenirs-esr/AVENIRS-Project/issues/586): Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées" - *Done* (CLOSED)
-- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (OPEN)
+- [#366](https://github.com/avenirs-esr/AVENIRS-Project/issues/366): Associer une activité à une compétence déclarée lors de son ajout - *À Refiner (à corriger)* (CLOSED)
 - [#887](https://github.com/avenirs-esr/AVENIRS-Project/issues/887): Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1179](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179): Supprimer une/des activité(s) associée(s) à une compétence déclarée - *À Refiner (à corriger)* (CLOSED)
 - [#1341](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341): Consulter les compétences associées à une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -397,7 +397,7 @@
 
 - [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
-- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -710,7 +710,7 @@
 
 #### ⚡️ User Stories
 
-- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1303](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303): Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1305](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305): Consulter la page Mon "kit prêt à l'emploi" - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1309](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309): Consulter le contenu multimédia composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 
