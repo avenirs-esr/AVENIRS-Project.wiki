@@ -761,7 +761,7 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Ajout d'une compétence du XXIe s en dur dans la liste "mes compétences délcarées"](https://github.com/avenirs-esr/AVENIRS-Project/issues/586) | Sprint 5 | ✅ |  |
 | Apprenant | [Ajouter un champ bilan réflexif lors de l'ajout d'une compétence déclarée/complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/887) | Sprint 11 | ✅ |  |
-| Apprenant | [Associer une activité à une compétence déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/366) | Sprint 14 | ⏳ |  |
+| Apprenant | [Associer une activité à une compétence déclarée lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/366) | Sprint 14 | ✅ |  |
 | Apprenant | [Consulter les compétences associées à une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1341) | Sprint 11 | ✅ |  |
 | Apprenant | [Modifier une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/702) | Sprint 6 | ✅ |  |
 | Apprenant | [Supprimer une/des activité(s) associée(s) à une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1179) | Sprint 14 | ✅ |  |
@@ -786,10 +786,10 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Consulter le contenu textuel composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304) | Sprint 15 | ✅ |  |
 | Apprenant | [Exporter mon kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301) | Sprint 15 | 🏁 |  |
-| Apprenant | [Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | 🏁 |  |
+| Apprenant | [Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307) | Sprint 15 | ✅ |  |
 | Apprenant | [Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314) | Sprint 15 | 🏁 |  |
-| Apprenant | [Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 🏁 |  |
-| Apprenant | [Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 🏁 |  |
+| Apprenant | [Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308) | Sprint 15 | 📝 |  |
+| Apprenant | [Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310) | Sprint 15 | 📝 |  |
 <!-- US_TABLE_END_1350 -->
 
 <!-- US_TABLE_START_7 -->
@@ -858,7 +858,7 @@ Attributs d'une activités créée par utilisateur "student"
 |---|---|:--:|:--:|---|
 | Apprenant | [Consulter la page Mon "kit prêt à l'emploi"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1305) | Sprint 14 | ✅ |  |
 | Apprenant | [Consulter le contenu multimédia composant le kit](https://github.com/avenirs-esr/AVENIRS-Project/issues/1309) | Sprint 14 | ✅ |  |
-| Apprenant | [Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | 🏁 |  |
+| Apprenant | [Valoriser / dévaloriser une trace dans un kit depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1303) | Sprint 14 | ✅ |  |
 <!-- US_TABLE_END_1968 -->
 
 <!-- US_TABLE_START_1865 -->
