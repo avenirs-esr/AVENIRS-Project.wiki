@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 17/09/2026 à 05:36:28*
+*Généré automatiquement le 18/09/2026 à 05:24:15*
 
 ## 📈 Statistiques
 
@@ -76,7 +76,7 @@
     - Au clic sur "Annuler", la photo est conservée
     - Au clic sur "Enregistrer", les modifications sont enregistrées et répercutées sur la page d'accueil. Un toaster affiche le message " Vos modifications ont bien été prises en compte."
     - Au clic sur "Quitter", un message s'affiche "Souhaitez-vous abandonner la modification de votre profil ?". Au clic sur "Confirmer", le STAFF revient sur la page d'accueil, au clic sur "annuler", il reste dans le drawer de modification.
-- [#1719](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719): [EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître" - *N/A* (OPEN)
+- [#1719](https://github.com/avenirs-esr/AVENIRS-Project/issues/1719): [EVOL] Modifier le bouton "Modifier" en "Modifier mon profil" dans "Me connaître" - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Modifier ma bio" est renommé "Modifier mon profil"
     - Le bouton conserve le même comportement fonctionnel que précédemment
@@ -228,7 +228,7 @@
     - Au clic sur "Confirmer", le document est définitivement supprimé
     - Le document disparaît immédiatement de la section "Documents joints"
     - Un message de confirmation (toaster) s’affiche indiquant : "Votre document a bien été supprimé"
-- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1080](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080): Ajouter une trace de type lien - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Depuis la liste exhaustive de mes traces (#224), un bouton "Ajouter une trace dans ma bibliothèque" est disponible
     - Au clic sur ce bouton, le drawer d’ajout d’une trace s’ouvre
@@ -243,7 +243,7 @@
     - Au clic sur "Enregistrer", la trace est ajoutée à la bibliothèque de traces
     - La trace apparaît dans la liste exhaustive des traces (#224)
     - Au clic sur "Annuler", la fenêtre d’ajout se ferme sans enregistrer la trace
-- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1081](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081): Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à l'association à une activité
     - dans la modale, la liste exhaustive de "ma bibliothèque d'activités" #1066 s'affiche dans l'ordre d'affichage par défaut : ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
@@ -334,7 +334,7 @@
     - Au clic sur “Confirmer”, les associations sélectionnées sont définitivement supprimées de la catégorie (et donc retirées de la page)
     - Au clic sur “Annuler”, la suppression est annulée et la fenêtre se ferme sans modification
     - Un message de confirmation s’affiche : “Les associations sélectionnées ont été supprimées avec succès.”
-- [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace (de type fichier ou lien) - *À Refiner (à corriger)* (OPEN)
+- [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace (de type fichier ou lien) - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - au clic sur annuler, l'apprenant reste sur la page du détail de la trace
     - au clic sur valider, l'apprenant accède à la modification de la trace
@@ -361,7 +361,7 @@
   - **🔍️ Règles de gestion:**
     - l'étudiant ne peut supprimer une trace qui est associée à une activité ayant le statut "Soumise" ou "Terminée"
     - les traces associées à une activité ayant le statut "soumise" ou "terminée" ne sont pas sélectionnables
-- [#1643](https://github.com/avenirs-esr/AVENIRS-Project/issues/1643): [Evol#405#406]: Déclarer l'auteur de la trace - *N/A* (OPEN)
+- [#1643](https://github.com/avenirs-esr/AVENIRS-Project/issues/1643): [Evol#405#406]: Déclarer l'auteur de la trace - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L'utilisateur peut accéder à la déclaration avec 3 options : "Cette trace est issue d'une production : personnelle / collective (j'y ai contribué) / d'un tiers (témoignage, recommandation, etc.)"
     - Les options sont exclusives (une seule des trois peut être choisie à la fois)
@@ -584,7 +584,7 @@
     - la section des "nouveautés" ne s'affiche que s'il y a du contenu dedans.
     - cette navigation ne tient pas compte des thématiques
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière de publication.
-- [#981](https://github.com/avenirs-esr/AVENIRS-Project/issues/981): Renseigner ma prise de recul de mon activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#981](https://github.com/avenirs-esr/AVENIRS-Project/issues/981): Renseigner ma prise de recul de mon activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - champ texte limité à 4000 caractères espaces inclus
     - la rédaction de la prise de recul a pour effet de passer le statut de l'activité en "en cours"
@@ -635,7 +635,7 @@
     - le statut de l'activité passe à "Terminée" côté apprenant
     - La prise de recul n'est plus modifiable
     - les dates de réalisations personnelles ne sont plus modifiables
-- [#1066](https://github.com/avenirs-esr/AVENIRS-Project/issues/1066): Consulter la liste exhaustive de "Ma bibliothèque d'activité" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1066](https://github.com/avenirs-esr/AVENIRS-Project/issues/1066): Consulter la liste exhaustive de "Ma bibliothèque d'activité" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le sélecteur est par défaut sur "Toutes les activités disponibles"
     - elles sont rangées par ordre antéchronologique en fonction de la date de dernière modification (inscription ou activité de l'utilisateur.)
@@ -849,7 +849,7 @@
     - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
     - Par défaut, l'entrée dans l'activité s'effectue sur le "contenu de l'activité"
     - si l'une des informations n'a pas été complétée, elle rien est affiché.
-- [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité publiée - *N/A* (OPEN)
+- [#1530](https://github.com/avenirs-esr/AVENIRS-Project/issues/1530): Consulter les chiffres clés d'une activité publiée - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - L'intitulé de chaque activité publiée permet d'accéder au détail de l'activité correspondante
     - L'intitulé est présenté selon le style visuel d'un lien afin d'indiquer qu'il est cliquable
@@ -2205,7 +2205,7 @@
 
 #### ⚡️ User Stories
 
-- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter et supprimer un/des documents joint à un feedback - *N/A* (OPEN)
+- [#1671](https://github.com/avenirs-esr/AVENIRS-Project/issues/1671): Ajouter et supprimer un/des documents joint à un feedback - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Au clic sur le bouton "Joindre un/des documents" les STAFF peut ajouter des documents
     - Les formats autorisés pour les documents sont : PDF, DOC, DOCX, ODT, JPG, PNG
