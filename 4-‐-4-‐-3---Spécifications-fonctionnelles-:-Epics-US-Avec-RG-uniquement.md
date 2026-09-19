@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 18/09/2026 à 05:25:51*
+*Généré automatiquement le 19/09/2026 à 05:18:29*
 
 ## 📈 Statistiques
 
@@ -101,14 +101,14 @@
 - [#406](https://github.com/avenirs-esr/AVENIRS-Project/issues/406): Déclarer une production de groupe - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - par défaut, la case "je soumets une production de groupe" est désélectionnée.
-- [#407](https://github.com/avenirs-esr/AVENIRS-Project/issues/407): Déclarer l'usage de l'IA - *Done* (OPEN)
+- [#407](https://github.com/avenirs-esr/AVENIRS-Project/issues/407): Déclarer l'usage de l'IA - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - par défaut, la case "Je soumets une production réalisée avec IA" est désélectionnée.
     - si la case "Je soumets une production réalisée avec IA" est désélectionnée alors la zone texte dédiée à la justification n'apparait pas.
     - la justification est limitée à 200 caractères espaces inclus. Au-delà de 200 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 200 caractères”.
     - l'enseignant a accès à cette zone de texte
     - le champ doit être non vide pour valider le formulaire
-- [#404](https://github.com/avenirs-esr/AVENIRS-Project/issues/404): Rédiger un commentaire de trace dans une zone de texte dédiée - *Done* (OPEN)
+- [#404](https://github.com/avenirs-esr/AVENIRS-Project/issues/404): Rédiger un commentaire de trace dans une zone de texte dédiée - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le commentaire "note personnelle" est limité à 200 caractères espaces inclus. Au-delà de 200 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 200 caractères”.
     - : seul l'utilisateur peut visualiser la note personnelle
@@ -121,7 +121,7 @@
     - au clic sur “Trier par tag”, les traces de la liste se regroupent par tag et ces tags se classent par ordre alphabétique en fonction de leur intitulé.
     - au clic sur “Trier par statut”, les traces de la liste se regroupent en fonction de leur statut et ces groupements se classent dans l’ordre suivant : les traces avec le statut “Associée à une AMS ou compétence non évaluée”, ensuite les traces avec le statut “Associée à une AMS ou compétence en cours d’évaluation” et, pour finir, les traces ayant le statut “Associée à une AMS ou compétence évaluée”.
     - L’étudiant ne peut sélectionner qu’un seul critère de tri à la fois. La sélection d’un nouveau critère désactive le précédent.
-- [#224](https://github.com/avenirs-esr/AVENIRS-Project/issues/224): Consulter la liste exhaustive de mes traces non associées - *Done* (OPEN)
+- [#224](https://github.com/avenirs-esr/AVENIRS-Project/issues/224): Consulter la liste exhaustive de mes traces non associées - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le titre de l'onglet est dynamique "Mes traces non associées (nombre de traces)"
     - Avec X comme étant le nombre de traces dont la date de suppression est au moins inférieure ou égale à 5 jours à compter de la date du jour réel.
@@ -398,7 +398,7 @@
     - Au clic sur "annuler", un message s'affiche "Êtes-vous certain(e) de vouloir abandonner l’inscription à l’activité ?"
     - Au clic sur "confirmer", aucune redirection ne s'applique, l'apprenant reste sur la page de présentation de l'activité. Un message s'affiche "Vous êtes inscrit.e avec succès. Retrouvez cette activité dans votre bibliothèque d’activités."
     - Lorsque l'apprenant est inscrit : un badge "inscrit.e" s'ajoute à la présentation de l'activité
-- [#1036](https://github.com/avenirs-esr/AVENIRS-Project/issues/1036): Ajouter une période de réalisation personnelle lors de l'inscription à une activité dans Construire mon projet de vie - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1036](https://github.com/avenirs-esr/AVENIRS-Project/issues/1036): Ajouter une période de réalisation personnelle lors de l'inscription à une activité dans Construire mon projet de vie - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Cette période comprend une date de début et une date de fin sous le format : jj/mm/aaaa
     - Ce champ est optionnel
@@ -465,7 +465,7 @@
     - Le menu latéral liste les sous-sections disponibles dans la  section "prise de recul" en fonction de son paramétrage
     - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
     - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
-- [#978](https://github.com/avenirs-esr/AVENIRS-Project/issues/978): Modifier les dates de début et fin d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#978](https://github.com/avenirs-esr/AVENIRS-Project/issues/978): Modifier les dates de début et fin d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - La date de début et la date de fin deviennent modifiables.
     - La date de fin ne peut pas être antérieure à la date de début.
@@ -535,7 +535,7 @@
     - toutes les activités terminées sont rangées après les autres, toujours par ordre antéchronologique.
     - si l'apprenant n'est inscrit à aucune activité le message suivant est affiché "Aucune inscription en cours ou terminée, allez explorer toutes les activités disponibles"
     - si le texte dépasse les deux lignes, il est terminé par des points de suspension
-- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#1099](https://github.com/avenirs-esr/AVENIRS-Project/issues/1099): Associer une trace à mon activité de "Construire mon projet de vie" depuis le détail de l'activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - le bouton "Associer..." donne accès à une liste d'associations possibles : trace
     - dans la modale, l'étudiant peut choisir entre ses deux bibliothèques de traces ou toutes les traces, la liste exhaustive des traces non associées #224 et la liste exhaustive des traces associées #223. Par défaut, la liste sélectionnée est la liste exhaustive des traces non associées.
