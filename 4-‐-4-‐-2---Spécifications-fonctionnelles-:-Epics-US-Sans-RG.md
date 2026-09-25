@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 24/09/2026 à 05:40:08*
+*Généré automatiquement le 25/09/2026 à 05:36:46*
 
 ## 📈 Statistiques
 
@@ -42,7 +42,7 @@
 
 #### ⚡️ User Stories
 
-- [#15](https://github.com/avenirs-esr/AVENIRS-Project/issues/15): Modifier une trace - *Blocked [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#15](https://github.com/avenirs-esr/AVENIRS-Project/issues/15): Modifier une trace - *Blocked [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#40](https://github.com/avenirs-esr/AVENIRS-Project/issues/40): Consulter le détail de la trace - *Blocked [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#223](https://github.com/avenirs-esr/AVENIRS-Project/issues/223): Consulter la liste exhaustive de mes traces associées - *Done* (CLOSED)
 - [#212](https://github.com/avenirs-esr/AVENIRS-Project/issues/212): Associer une trace à un niveau de compétence depuis la bibliothèque de traces - *Done* (CLOSED)
