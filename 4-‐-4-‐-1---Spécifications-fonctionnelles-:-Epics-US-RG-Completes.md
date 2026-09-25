@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 24/09/2026 à 05:39:14*
+*Généré automatiquement le 25/09/2026 à 05:35:54*
 
 ## 📈 Statistiques
 
@@ -90,7 +90,7 @@
 
 #### ⚡️ User Stories
 
-- [#15](https://github.com/avenirs-esr/AVENIRS-Project/issues/15): Modifier une trace - *Blocked [A suivre dans le kanban COFOLIO]* (OPEN)
+- [#15](https://github.com/avenirs-esr/AVENIRS-Project/issues/15): Modifier une trace - *Blocked [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Si la trace est associée à un élément (AMS ou niveau de compétence) en cours d'évaluation ou évalué alors l'association (version) est présente et grisée pour indiquer qu'elle n'est pas affectée par la modification
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
