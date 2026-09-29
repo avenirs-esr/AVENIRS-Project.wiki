@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 28/09/2026 à 06:08:05*
+*Généré automatiquement le 29/09/2026 à 06:26:44*
 
 ## 📈 Statistiques
 
@@ -630,7 +630,7 @@
     - Si aucun contact référent n’est renseigné, aucun affichage n’est présenté
     - Au clic sur l’action d’enregistrement de l’activité, le contact référent est sauvegardé
     - Après enregistrement, l’information est conservée lors des consultations ultérieures de l’activité
-- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une zone dédiée à l’ajout d’une image est affichée dans le formulaire de l’activité
     - Cette zone permet de sélectionner un fichier depuis l’appareil de l’utilisateur
@@ -702,7 +702,7 @@
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Toute modification effectuée dans le formulaire remplace les informations précédemment enregistrées
-- [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Depuis la bibliothèque des activités nationales, le staff peut sélectionner une activité
     - Au clic sur une activité, la page de détail de l’activité nationale s’affiche
@@ -1694,7 +1694,7 @@
 - [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Par défaut, les demandes de feedbacks sont classées par ordre chronologique selon la date de demande de feedback. Puis un deuxième tri permet de classer les demandes ayant reçu un retour à la suite de celles en attente d'un retour (nouvelle et non traitée)
-- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
+- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les demandes de feedbacks sont classées par ordre chronologique : les plus anciennes sont en premier.
     - les demandes sont également triées grâce à des filtres prédéfinis : "Toutes", "Nouvelles", Non traitées", "Envoyées"
@@ -1702,7 +1702,7 @@
     - les "Non traitées" constituent des demandes ouvertes mais non "envoyées"
     - la liste présente les 20 premières demandes, au delà une pagination est disponible.
     - Elles sont rangées par ordre antéchronologique selon leur date de publication / mise à jour.
-- [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (OPEN)
+- [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - la section se nomme "Récapitulatif de l'activité [Titre de l'activité]"
 - [#1652](https://github.com/avenirs-esr/AVENIRS-Project/issues/1652): Être notifié en cas de demande de feedback - *N/A* (OPEN)
