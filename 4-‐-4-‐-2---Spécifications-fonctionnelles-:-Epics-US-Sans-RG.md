@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 28/09/2026 à 06:07:15*
+*Généré automatiquement le 29/09/2026 à 06:25:47*
 
 ## 📈 Statistiques
 
@@ -214,7 +214,7 @@
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
-- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
 - [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
@@ -223,7 +223,7 @@
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (CLOSED)
 - [#1253](https://github.com/avenirs-esr/AVENIRS-Project/issues/1253): Ajouter une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1254](https://github.com/avenirs-esr/AVENIRS-Project/issues/1254): Modifier une activité nationale non publiée - *Backlog (à relire)* (CLOSED)
-- [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (OPEN)
+- [#1255](https://github.com/avenirs-esr/AVENIRS-Project/issues/1255): Consulter le détail d'une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1256](https://github.com/avenirs-esr/AVENIRS-Project/issues/1256): Supprimer une activité nationale non publiée - *À Refiner (à corriger)* (CLOSED)
 - [#1607](https://github.com/avenirs-esr/AVENIRS-Project/issues/1607): Consulter le nombre de traces associées possible dans une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (CLOSED)
 - [#1512](https://github.com/avenirs-esr/AVENIRS-Project/issues/1512): Publier une activité - *N/A* (OPEN)
@@ -414,8 +414,8 @@
 - [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
 - [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (CLOSED)
 - [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (CLOSED)
-- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (OPEN)
-- [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (OPEN)
+- [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (CLOSED)
+- [#1650](https://github.com/avenirs-esr/AVENIRS-Project/issues/1650): Consulter le tableau de bord des feedbacks - *N/A* (CLOSED)
 - [#1652](https://github.com/avenirs-esr/AVENIRS-Project/issues/1652): Être notifié en cas de demande de feedback - *N/A* (OPEN)
 - [#1654](https://github.com/avenirs-esr/AVENIRS-Project/issues/1654): Envoyer un feedback - *N/A* (OPEN)
 - [#1655](https://github.com/avenirs-esr/AVENIRS-Project/issues/1655): Consulter la consigne de l'activité dans la page de gestion des feedbacks - *N/A* (CLOSED)
@@ -866,7 +866,7 @@
 - [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1326](https://github.com/avenirs-esr/AVENIRS-Project/issues/1326): Consulter la rubrique aide "comment construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1326](https://github.com/avenirs-esr/AVENIRS-Project/issues/1326): Page aide - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1327](https://github.com/avenirs-esr/AVENIRS-Project/issues/1327): Joindre un document à un élément de "Qui je suis" - *À Refiner (à corriger)* (OPEN)
 - [#1328](https://github.com/avenirs-esr/AVENIRS-Project/issues/1328): Ajouter une activité à mon agenda COFOLIO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
