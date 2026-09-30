@@ -799,7 +799,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Supprimer une page libre](https://github.com/avenirs-esr/AVENIRS-Project/issues/626) | — | 📝 |  |
+| Apprenant | [Supprimer une page libre](https://github.com/avenirs-esr/AVENIRS-Project/issues/626) | Sprint 18 | 📝 |  |
 <!-- US_TABLE_END_7 -->
 
 <!-- US_TABLE_START_1855 -->
