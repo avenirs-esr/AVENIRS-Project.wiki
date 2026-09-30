@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 29/09/2026 à 06:26:44*
+*Généré automatiquement le 30/09/2026 à 06:11:06*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 488
+- **totalUserStories:** 486
 - **linkedUserStories:** 310
-- **orphanUserStories:** 178
+- **orphanUserStories:** 176
 
 ## 🚀 Epics et User Stories
 
@@ -318,7 +318,7 @@
     - l'apprenant ne peut pas cliquer sur le détail de ses associations
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentés en début de process de modification (critère 1)
-- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): Consulter l’historique des traces (v1 back-office) - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): xxxx - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section "Historique des traces" est accessible dans le back-office
     - Cette section est accessible uniquement aux profils administrateurs autorisés
@@ -1359,41 +1359,21 @@
 
 #### ⚡️ User Stories
 
-- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'appréciation d'une activité (évaluation simplifiée) - *Backlog (à relire)* (OPEN)
+- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'appréciation d'une activité - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Une modalité intitulée "Appréciation de l'activité" est disponible dans la section "Modalités"
-    - Le STAFF peut sélectionner "Oui" ou "Non"
-    - Lorsque "Non" est sélectionné, aucun paramètre relatif au contenu de l'appréciation n'est affiché
-    - Lorsque "Oui" est sélectionné, les paramètres permettant de définir le contenu de l'appréciation sont affichés
-    - Lorsque "Non" est sélectionné, aucune appréciation n'est attendue dans le parcours d'évaluation de cette activité
-    - Une option "Commentaire" est proposée dans le paramétrage de l'appréciation
-    - Le STAFF peut sélectionner ou désélectionner l'option "Commentaire"
-    - Lorsque l'option "Commentaire" est sélectionnée, un champ permettant de rédiger un commentaire est proposé lors de la rédaction de l'appréciation
-    - Lorsque l'option "Commentaire" est sélectionnée, la saisie du commentaire est obligatoire lors de la rédaction de l'appréciation
-    - Lorsque l'option "Commentaire" n'est pas sélectionnée, aucun champ de commentaire n'est proposé lors de la rédaction de l'appréciation
-    - Le commentaire porte sur la réalisation globale de l'activité
-    - Une option "Évaluation simple" est proposée dans le paramétrage de l'appréciation
-    - Le STAFF peut sélectionner ou désélectionner l'option "Évaluation simple"
-    - Lorsque l'option "Évaluation simple" est sélectionnée, un champ permettant de saisir une note est proposé lors de la rédaction de l'appréciation
-    - Lorsque l'option "Évaluation simple" est sélectionnée, la saisie de la note est obligatoire lors de la rédaction de l'appréciation
-    - Lorsque l'option "Évaluation simple" n'est pas sélectionnée, aucun champ de note n'est proposé lors de la rédaction de l'appréciation
-    - L'évaluation simple utilise un barème fixe sur 20
-    - Aucun paramétrage du barème n'est proposé au STAFF
-    - La note porte sur la réalisation globale de l'activité
-    - L'option "Évaluation simple" peut être utilisée seule ou conjointement avec l'option "Commentaire"
+    - Une modalité "Appréciation de l'activité" permet de sélectionner "Oui" ou "Non"
+    - Lorsque "Oui" est sélectionné, les options permettant de paramétrer l'appréciation sont affichées
+    - Lorsque "Non" est sélectionné, aucune appréciation n'est attendue lors de la réalisation de l'activité
+    - Une option "Commentaire" peut être sélectionnée
+    - Lorsque cette option est sélectionnée, un champ "Commentaire" est proposé au STAFF lors de la rédaction de l'appréciation #2527
+    - Les règles de saisie du commentaire sont définies dans l'US #2527
+    - Une option "Évaluation simple" peut être sélectionnée
+    - Lorsque cette option est sélectionnée, le STAFF définit le barème maximal de l'évaluation
+    - Le barème maximal est un nombre entier compris entre 1 et 20
+    - Lors de la rédaction de l'appréciation #2527, la note est obligatoire et ne peut pas dépasser le barème défini
     - Au moins une des options "Commentaire" ou "Évaluation simple" doit être sélectionnée
-    - Aucune des deux options n'est individuellement obligatoire dans le paramétrage
-    - Les options "Commentaire" et "Évaluation simple" peuvent être sélectionnées simultanément
-    - Si aucune des deux options n'est sélectionnée, l'activité ne peut pas être créée ou enregistrée avec l'appréciation activée
-    - Le message "Sélectionnez au moins un mode d'appréciation." est affiché à proximité des options concernées
-    - Le choix "Oui" ou "Non" pour l'appréciation de l'activité est enregistré avec l'activité
-    - Lorsque l'appréciation est activée, les options "Commentaire" et "Évaluation simple" sélectionnées sont enregistrées
-    - Lors d'une nouvelle consultation ou modification de l'activité, le paramétrage précédemment enregistré est restitué
-    - Les modifications apportées au paramétrage de l'appréciation sont enregistrées avec les autres modifications de l'activité
-    - Lorsque seule l'option "Commentaire" est sélectionnée, le commentaire est obligatoire lors de la rédaction de l'appréciation
-    - Lorsque seule l'option "Évaluation simple" est sélectionnée, la note est obligatoire lors de la rédaction de l'appréciation
-    - Lorsque les options "Commentaire" et "Évaluation simple" sont sélectionnées, le commentaire et la note sont obligatoires lors de la rédaction de l'appréciation
-    - Lorsque l'option "Évaluation simple" est sélectionnée, la note est saisie sur 20
+    - Les deux options peuvent être sélectionnées simultanément
+    - Le paramétrage enregistré est restitué lors de la consultation ou de la modification de l'activité
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
@@ -1750,26 +1730,29 @@
 
 #### ⚡️ User Stories
 
-- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
+- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le champ de recherche est intitulé "Chercher une activité".
-    - Lors de la saisie de texte, la liste des activités est mise à jour dynamiquement en fonction de la saisie.
-    - La recherche s’effectue en temps réel sans rechargement complet de la page.
-    - La recherche s’effectue sur les données suivantes :
-    - Les résultats de recherche respectent les filtres et le tri déjà appliqués, le cas échéant.
-    - Le message affiché est : "Aucune activité trouvée".
-    - Au vidage du champ de recherche, l’ensemble des activités est de nouveau affiché selon l’ordre et les filtres en cours.
+    - Un champ intitulé "Chercher une activité" est affiché au-dessus de la liste des activités
+    - Le champ de recherche est affiché dans la même barre d'outils que les filtres et le tri
+    - Lors de la saisie, la liste des activités est mise à jour dynamiquement sans rechargement complet de la page
+    - La recherche porte sur l'intitulé des activités présentes dans "Ma bibliothèque d'activités"
+    - La recherche s'applique uniquement aux activités accessibles dans cette bibliothèque conformément à l'US #1066
+    - Les résultats respectent les filtres et le tri appliqués dans la bibliothèque
+    - La recherche peut être combinée avec les filtres "Type", "Catégorie" et "Statut" ainsi qu'avec le tri définis dans l'US #962
+    - Le message "Aucune activité trouvée" est affiché
+    - Lorsque le champ de recherche est vidé, la liste est de nouveau affichée selon les filtres et le tri en cours
+    - La réinitialisation de la recherche ne réinitialise pas les filtres ou le tri appliqués
 - [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité à un ou plusieurs membres du STAFF - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section permet de consulter les utilisateurs disposant actuellement de droits sur l'activité
     - Le nombre d'utilisateurs disposant de droits est affiché dans l'intitulé de la section
     - Une section "Donner accès" permet d'ajouter un nouvel utilisateur
     - La gestion des droits de l'activité est accessible au propriétaire de l'activité
-    - Un champ "Chercher un utilisateur" permet de rechercher les membres du STAFF pouvant recevoir des droits sur l'activité
+    - Un champ "Chercher un utilisateur" permet de rechercher les membres du STAFF pouvant intervenir sur l'activité
     - Pour une activité qui n'est pas nationale, seuls les membres du STAFF appartenant au même établissement que l'activité peuvent être recherchés et sélectionnés
     - Pour une activité nationale, les membres du STAFF appartenant à d'autres établissements peuvent également être recherchés et sélectionnés
     - La portée nationale de l'activité est définie selon les règles prévues dans l'US #2456
-    - La sélection d'un utilisateur ne lui attribue aucun droit tant que le paramétrage n'est pas enregistré
+    - La sélection d'un utilisateur ne lui attribue aucun droit et ne le désigne pas comme évaluateur tant que le paramétrage n'est pas enregistré
     - Le choix des droits propose les valeurs "Droits de modification", "Droits de feedback" et "Tous les droits"
     - "Droits de modification" permet à l'utilisateur d'accéder à la modification de l'activité
     - "Droits de feedback" permet à l'utilisateur de consulter et de répondre aux demandes de feedback associées à l'activité
@@ -1777,21 +1760,39 @@
     - L'attribution des "Droits de modification" n'attribue pas automatiquement les "Droits de feedback"
     - L'attribution des "Droits de feedback" n'attribue pas automatiquement les "Droits de modification"
     - Les droits de feedback sont effectifs uniquement lorsque la demande de feedback est activée pour l'activité
+    - La désignation des évaluateurs est disponible lorsque "Appréciation de l'activité" est activée conformément à l'US #1313
+    - Le propriétaire de l'activité est désigné par défaut comme évaluateur
+    - Le propriétaire peut désigner un ou plusieurs autres membres du STAFF comme évaluateurs
+    - Un même membre du STAFF ne peut être désigné qu'une seule fois comme évaluateur de l'activité
+    - Un évaluateur désigné peut consulter les évaluations correspondant à l'activité dans "Suivi des apprenants" > "Toutes mes évaluations" conformément à l'US #2532
+    - Un évaluateur désigné peut rédiger et envoyer une appréciation conformément aux US #2527 et #2776
+    - La désignation comme évaluateur n'attribue pas automatiquement de droit de modification de l'activité
+    - La désignation comme évaluateur n'attribue pas automatiquement de droit de traitement des feedbacks
+    - L'attribution d'un droit de modification ou de feedback ne désigne pas automatiquement l'utilisateur comme évaluateur
+    - Lorsque "Appréciation de l'activité" est activée, au moins un évaluateur doit rester désigné
+    - Le propriétaire peut ne plus être évaluateur uniquement lorsqu'au moins un autre évaluateur reste désigné
     - Chaque utilisateur disposant de droits sur l'activité est affiché dans la liste des utilisateurs ayant accès
     - Pour chaque utilisateur, son identité et les droits qui lui sont attribués sont affichés
+    - Lorsqu'un utilisateur est désigné comme évaluateur, cette information est identifiable
     - Le propriétaire de l'activité est identifiable par la mention "Propriétaire"
     - Le statut de propriétaire n'est pas modifiable depuis la gestion des droits
     - Les droits actuellement attribués à l'utilisateur sont affichés
     - Le propriétaire peut remplacer les droits actuels par "Droits de modification", "Droits de feedback" ou "Tous les droits"
-    - La modification des droits d'un utilisateur ne modifie pas les droits attribués aux autres utilisateurs
+    - Lorsque l'appréciation est activée, le propriétaire peut désigner ou ne plus désigner l'utilisateur comme évaluateur
+    - La modification des droits ou du rôle d'évaluateur d'un utilisateur ne modifie pas les droits ou le rôle des autres utilisateurs
+    - Le retrait du rôle d'évaluateur respecte la règle imposant de conserver au moins un évaluateur lorsque l'appréciation est activée
     - Une action permet de retirer l'utilisateur de la liste des utilisateurs ayant accès à l'activité
     - Le retrait de l'accès supprime les droits de cet utilisateur sur l'activité
+    - Lorsque l'utilisateur était également évaluateur, son retrait supprime sa désignation comme évaluateur
+    - Le retrait d'un évaluateur n'est pas possible lorsqu'il est le dernier évaluateur d'une activité pour laquelle l'appréciation est activée
     - Le retrait d'un utilisateur ne modifie pas les droits attribués aux autres utilisateurs
     - Le retrait de l'accès ne supprime pas le compte de l'utilisateur
     - Le propriétaire de l'activité ne peut pas retirer son propre accès depuis cette gestion
     - Au clic sur "Enregistrer", les ajouts, modifications et suppressions de droits sont enregistrés
-    - Au clic sur "Annuler", les modifications de droits réalisées depuis le dernier enregistrement ne sont pas conservées
+    - Au clic sur "Enregistrer", les modifications apportées à la liste des évaluateurs sont enregistrées
+    - Au clic sur "Annuler", les modifications réalisées depuis le dernier enregistrement ne sont pas conservées
     - Les droits enregistrés sont appliqués lors des accès ultérieurs à l'activité
+    - Les évaluateurs enregistrés déterminent les membres du STAFF pouvant accéder aux évaluations de l'activité conformément à l'US #2532
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une card dédiée aux apprenants inactifs est affichée dans le tableau de bord des chiffres clés
@@ -1863,7 +1864,7 @@
 
 #### ⚡️ User Stories
 
-- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (OPEN)
+- [#1356](https://github.com/avenirs-esr/AVENIRS-Project/issues/1356): Modifier une photo sur COFOLIO (cropper, sélectionner zone etc.) - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Les formats autorisés sont indiqués à proximité de la zone de dépôt
     - Après la sélection d'une image valide, celle-ci est affichée dans une zone de prévisualisation
@@ -2088,7 +2089,7 @@
 
 ### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -2098,16 +2099,6 @@
     - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
     - la liste des propositions de cette liste déroulante se compose de la liste exhaustive des compétences visées par mes formations actuelles et passées #83 et de la liste exhaustive de mes compétences complémentaires #84
     - au sein de cette liste, les compétences sont classées par ordre alphabétique.
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (MVP back-office) - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
-    - Chaque action est enregistrée automatiquement par le système
-    - L’identifiant de la trace concernée est enregistré
-    - L’identifiant de l’utilisateur ayant réalisé l’action est enregistré
-    - Le type d’action réalisée est enregistré
-    - La date et l’heure de l’action sont enregistrées
-    - Les données d’historique sont consultables par l'administrateur national
-    - Les informations sont exploitables à des fins d’analyse technique ou de débug
 
 ### ✨ Epic [#1878](https://github.com/avenirs-esr/AVENIRS-Project/issues/1878): [EPIC][V2] Eléments communs (plateforme)
 
@@ -2117,14 +2108,21 @@
 
 - [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'espace STAFF - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les fonctionnalités d'administration sont accessibles depuis l'interface STAFF existante
-    - L'accès aux fonctionnalités d'administration est affiché uniquement lorsque l'utilisateur dispose des droits correspondants
-    - L'accès aux fonctionnalités d'administration ne nécessite pas l'ouverture d'une interface distincte
-    - Un utilisateur STAFF disposant également de droits d'administration conserve l'accès à ses fonctionnalités STAFF
-    - Les fonctionnalités d'administration sont ajoutées aux fonctionnalités déjà disponibles pour l'utilisateur
-    - L'utilisateur n'a pas besoin de changer manuellement de profil ou d'espace pour accéder aux fonctionnalités correspondant à ses différents rôles
-    - Les données accessibles dans les fonctionnalités d'administration sont limitées au périmètre de l'établissement administré
-    - Les fonctionnalités accessibles dépendent des droits détenus par l'utilisateur
+    - Les fonctionnalités d'administration sont intégrées à l'interface STAFF existante
+    - Un point d'entrée "Administration" est proposé lorsque l'utilisateur dispose d'au moins un droit d'administration
+    - Le point d'entrée "Administration" n'est pas affiché lorsque l'utilisateur ne dispose d'aucun droit d'administration
+    - L'accès aux fonctionnalités d'administration ne nécessite pas l'ouverture d'un espace utilisateur distinct
+    - Les fonctionnalités STAFF déjà accessibles à l'utilisateur restent disponibles
+    - Les fonctionnalités d'administration s'ajoutent aux fonctionnalités déjà accessibles selon les droits détenus par l'utilisateur
+    - L'utilisateur n'a pas besoin de changer manuellement de profil ou d'espace pour accéder à ses différentes fonctionnalités
+    - Les données consultables et administrables sont limitées au périmètre établissement autorisé
+    - Un utilisateur ne peut pas consulter ou administrer les données d'un établissement pour lequel il ne dispose pas des droits nécessaires
+    - Le périmètre appliqué aux fonctionnalités d'administration est déterminé par les droits détenus par l'utilisateur
+    - La consultation de la liste des utilisateurs est définie dans l'US #2518
+    - La consultation du détail d'un utilisateur est définie dans l'US #2521
+    - La consultation de la liste des groupes est définie dans l'US #2519
+    - La consultation du détail et de la composition d'un groupe est définie dans l'US #2520
+    - La gestion des groupes est définie dans l'US #2277
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
@@ -2147,6 +2145,23 @@
     - Le référentiel reste accessible lorsqu'il ne contient aucune compétence
     - Un message indique qu'aucune compétence n'est actuellement présente dans le référentiel de cette formation
     - Lorsque le STAFF dispose du droit d'ajout, l'action permettant d'ajouter une compétence reste accessible
+
+### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
+
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
+    - Chaque action est enregistrée automatiquement par le système
+    - L’identifiant de la trace concernée est enregistré
+    - L’identifiant de l’utilisateur ayant réalisé l’action est enregistré
+    - Le type d’action réalisée est enregistré
+    - La date et l’heure de l’action sont enregistrées
+    - Les données d’historique sont consultables par l'administrateur national
+    - Les informations sont exploitables à des fins d’analyse technique ou de débug
 
 ### ✨ Epic [#1968](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968): [EPIC][MVP] Gestion des kits
 
@@ -2389,7 +2404,7 @@
     - Le champ est limité à 400 caractères maximum (espaces inclus)
     - Un compteur de caractères restants est affiché
     - Si la limite est dépassée, un message d’erreur s'affiche  "Veuillez limiter votre saisie à 400 caractères" et l’enregistrement est bloqué
-- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les CGU sont affichées dans leur version complète et non modifiable
     - Le numéro de version des CGU est affiché
@@ -2439,7 +2454,7 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): [EVOL #1799] Cibler la publication d'une activité sur un ou plusieurs établissements - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le ciblage utilise la structure définie dans l'US #2098
     - Les établissements principaux et secondaires disponibles dans COFOLIO peuvent être utilisés pour constituer la population ciblée
@@ -2452,19 +2467,6 @@
     - Les apprenants appartenant à la population des établissements sélectionnés peuvent accéder à l'activité publiée
     - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
     - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
-- [#1327](https://github.com/avenirs-esr/AVENIRS-Project/issues/1327): Joindre un document à un élément de "Qui je suis" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une action "Joindre un document" est disponible depuis la section "Documents joints"
-    - Le document ajouté est rattaché à l'élément de "Qui je suis" actuellement consulté
-    - Les formats autorisés sont PDF, DOC, DOCX, ODT, JPG et PNG
-    - La taille maximale autorisée est de 10 Mo par fichier
-    - Un fichier dont le format ou la taille n'est pas autorisé n'est pas ajouté
-    - Une action "Joindre" permet de confirmer l'ajout du document
-    - Une action "Annuler" ferme l'interface d'ajout sans joindre le document
-    - Après confirmation, le document apparaît dans la section "Documents joints" de l'élément concerné
-    - Chaque document affiche son nom
-    - L'affichage respecte la présentation des documents joints définie dans l'US #734
-    - La limite de quatre documents définie dans l'US #734 correspond au nombre de documents affichés simultanément par écran
 - [#557](https://github.com/avenirs-esr/AVENIRS-Project/issues/557): Renseigner mes points forts - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les points forts sont rangés dans l'ordre de modification (les plus récents sont en premier)
