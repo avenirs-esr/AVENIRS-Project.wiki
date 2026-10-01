@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 30/09/2026 à 06:09:08*
+*Généré automatiquement le 01/10/2026 à 06:41:54*
 
 ## 📈 Statistiques
 
@@ -86,7 +86,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 47 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 46 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -344,17 +344,6 @@
     - l'apprenant ne peut pas cliquer sur le détail de ses associations
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentés en début de process de modification (critère 1)
-- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): xxxx - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une section "Historique des traces" est accessible dans le back-office
-    - Cette section est accessible uniquement aux profils administrateurs autorisés
-    - Chaque entrée d’historique affiche la date et l’heure de l’action
-    - Chaque entrée indique l’utilisateur concerné
-    - Chaque entrée indique le type d’action réalisée (création, modification, suppression, association, "dissociation")
-    - Chaque entrée indique l’identifiant ou le nom de la trace concernée
-    - Les actions sont affichées par ordre antéchronologique (les plus récentes en premier)
-    - Le détail d’une action affiche les métadonnées associées à l’action enregistrée
-    - Les informations affichées correspondent aux données enregistrées dans les "journaux techniques" de la plateforme
 - [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (CLOSED)
@@ -1527,7 +1516,7 @@
 
 #### ⚡️ User Stories
 
-- [#62](https://github.com/avenirs-esr/AVENIRS-Project/issues/62): Ajouter une expérience déclarée - *Backlog (à relire)* (CLOSED)
+- [#62](https://github.com/avenirs-esr/AVENIRS-Project/issues/62): Ajouter une expérience déclarée - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au-delà de 80 caractères, le message d’erreur suivant apparaît en rouge : “Veuillez limiter votre saisie à 80 caractères”.
     - le format des dates est le suivant "MM/AAAA".
@@ -1885,7 +1874,31 @@
 
 ### ✨ Epic [#1857](https://github.com/avenirs-esr/AVENIRS-Project/issues/1857): [EPIC][V2] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): [EVOL #1256] Supprimer définitivement une activité - *Backlog à réaliser  (à rédiger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - L'action de suppression définitive est réservée au SUPER ADMIN
+    - Un membre du STAFF ne disposant pas du rôle SUPER ADMIN ne peut pas supprimer définitivement une activité
+    - Une activité au statut "Brouillon" peut être supprimée
+    - Une activité au statut "Dépubliée" peut être supprimée
+    - Une activité au statut "Publiée" doit d'abord être dépubliée conformément à l'US #1966
+    - La présence d'un ou plusieurs apprenants inscrits ne bloque pas l'accès à l'action de suppression
+    - Au clic sur "Supprimer", une fenêtre de confirmation est affichée
+    - La fenêtre indique que la suppression est définitive
+    - Lorsque des apprenants sont encore inscrits, la fenêtre indique qu'ils seront automatiquement désinscrits et que les contenus rattachés à leurs réalisations seront supprimés
+    - Le message affiché est : "Êtes-vous certain(e) de vouloir supprimer définitivement cette activité ? Cette action supprimera l'activité ainsi que les contenus qui lui sont rattachés et ne pourra pas être annulée."
+    - Les actions "Annuler" et "Confirmer" sont proposées
+    - Au clic sur "Annuler", aucune donnée n'est supprimée
+    - La désinscription automatique concerne tous les apprenants encore inscrits à l'activité au moment de la suppression
+    - Le SUPER ADMIN n'a pas à attendre que les apprenants se désinscrivent eux-mêmes
+    - La désinscription automatique est réalisée dans le cadre de la suppression définitive de l'activité
+    - La suppression n'est pas bloquée par le nombre d'apprenants encore inscrits
+    - Un message de confirmation est affiché après la suppression
+    - Le message indique que l'activité a été supprimée définitivement
+    - Après la suppression, le SUPER ADMIN revient à la liste des activités
 
 ### ✨ Epic [#1858](https://github.com/avenirs-esr/AVENIRS-Project/issues/1858): [EPIC][V3] Gestion des Activités
 
@@ -2004,7 +2017,7 @@
     - Au clic sur "Associer les compétences sélectionnées (${nombre de compétences sélectionnées})", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces compétences ? ${liste des compétences sélectionnées}"
     - Lors de la confirmation, les compétences déclarées sélectionnées sont associées à la formation déclarée
     - Lors de la confirmation, un toaster affiche le message : "Vous avez associé ${nombre de compétences sélectionnées} compétences à votre formation déclarée"
-- [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
+- [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une action "Trier :" est affichée au-dessus de la liste des expériences déclarées
     - Au clic sur "Trier :", une fenêtre affiche les critères de tri disponibles
@@ -2220,7 +2233,7 @@
 
 #### ⚡️ User Stories
 
-- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux types d'éléments pouvant être associés à la formation déclarée
     - Au clic sur "Associer une trace", une modale s'ouvre permettant à l'apprenant de sélectionner les traces à associer
@@ -2246,10 +2259,11 @@
     - Au clic sur "Associer une expérience déclarée", une modale s'ouvre permettant à l'apprenant de sélectionner les expériences déclarées à associer
     - La liste exhaustive des expériences déclarées #659 s'affiche selon son ordre d'affichage par défaut
     - Lorsqu'une chaîne de caractères est saisie dans la barre de recherche, la liste est filtrée dynamiquement pour n'afficher que les expériences déclarées dont le libellé contient cette chaîne
-    - Dans la liste de recherche, l'intitulé de l'expérience déclarée s'affiche sur deux lignes maximum
-    - Lorsque des informations complémentaires sont prévues pour l'expérience déclarée, elles sont affichées sur une troisième ligne
-    - Le type de l'expérience déclarée est affiché comme information complémentaire lorsqu'il est renseigné
-    - Lorsque le type de l'expérience déclarée n'est pas renseigné, aucune information relative au type n'est affichée
+    - Dans la liste de recherche, l'intitulé de l'expérience déclarée s'affiche sur deux lignes maximum~
+    - Lorsque des informations complémentaires sont prévues pour l'expérience déclarée, elles sont affichées sur une troisième ligne~
+    - La seconde ligne de l'expérience déclarée doit correspondre à l'`Entreprise / Organisme` associé
+    - Le type de l'expérience déclarée est affiché comme information complémentaire lorsqu'il est renseigné~
+    - Lorsque le type de l'expérience déclarée n'est pas renseigné, aucune information relative au type n'est affichée~
     - L'apprenant peut sélectionner autant d'expériences déclarées qu'il le souhaite
     - Les expériences déclarées déjà associées à la formation déclarée sont affichées dans un état désactivé
     - Lorsqu'une expérience déclarée est sélectionnée, elle est ajoutée à la zone de sélection
