@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 30/09/2026 à 06:10:07*
+*Généré automatiquement le 01/10/2026 à 06:42:47*
 
 ## 📈 Statistiques
 
@@ -38,7 +38,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 47 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 46 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -83,7 +83,6 @@
 - [#1156](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156): Associer un élément à une trace lors de son ajout - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1178](https://github.com/avenirs-esr/AVENIRS-Project/issues/1178): Supprimer une/des association(s) d'activité(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1181](https://github.com/avenirs-esr/AVENIRS-Project/issues/1181): [EVOL#15] : Modifier une trace (de type fichier ou lien) - *À Refiner (à corriger)* (CLOSED)
-- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): xxxx - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (CLOSED)
@@ -349,7 +348,7 @@
 
 #### ⚡️ User Stories
 
-- [#62](https://github.com/avenirs-esr/AVENIRS-Project/issues/62): Ajouter une expérience déclarée - *Backlog (à relire)* (CLOSED)
+- [#62](https://github.com/avenirs-esr/AVENIRS-Project/issues/62): Ajouter une expérience déclarée - *Backlog (à relire)* (OPEN)
 - [#18](https://github.com/avenirs-esr/AVENIRS-Project/issues/18): Supprimer une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#239](https://github.com/avenirs-esr/AVENIRS-Project/issues/239): Consulter le détail d'une expérience déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#659](https://github.com/avenirs-esr/AVENIRS-Project/issues/659): Consulter la liste exhaustive de mes expériences déclarées - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -425,7 +424,11 @@
 
 ### ✨ Epic [#1857](https://github.com/avenirs-esr/AVENIRS-Project/issues/1857): [EPIC][V2] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1189](https://github.com/avenirs-esr/AVENIRS-Project/issues/1189): [EVOL #1256] Supprimer définitivement une activité - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1858](https://github.com/avenirs-esr/AVENIRS-Project/issues/1858): [EPIC][V3] Gestion des Activités
 
@@ -448,7 +451,7 @@
 #### ⚡️ User Stories
 
 - [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
-- [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (OPEN)
+- [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (CLOSED)
 - [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (CLOSED)
 
 ### ✨ Epic [#1866](https://github.com/avenirs-esr/AVENIRS-Project/issues/1866): [EPIC][V1] Edition et partage de synthèses
@@ -500,7 +503,7 @@
 
 #### ⚡️ User Stories
 
-- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
