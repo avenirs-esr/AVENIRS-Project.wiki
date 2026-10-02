@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 01/10/2026 à 06:42:47*
+*Généré automatiquement le 02/10/2026 à 06:27:03*
 
 ## 📈 Statistiques
 
@@ -394,7 +394,7 @@
 
 #### ⚡️ User Stories
 
-- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -450,7 +450,7 @@
 
 #### ⚡️ User Stories
 
-- [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
+- [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (CLOSED)
 - [#663](https://github.com/avenirs-esr/AVENIRS-Project/issues/663): Trier mes expériences déclarées - *N/A* (CLOSED)
 - [#1716](https://github.com/avenirs-esr/AVENIRS-Project/issues/1716): [EVOL] Ajouter l’affichage de la période depuis la liste exhaustive des expériences déclarées - *N/A* (CLOSED)
 
