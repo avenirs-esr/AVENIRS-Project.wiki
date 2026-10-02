@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 01/10/2026 à 06:43:37*
+*Généré automatiquement le 02/10/2026 à 06:27:55*
 
 ## 📈 Statistiques
 
@@ -1481,7 +1481,7 @@
 
 #### ⚡️ User Stories
 
-- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un bouton "Exporter mon kit" est disponible dans ces pages
     - Au clic sur ce bouton, une modale de paramétrage de l’export s’affiche
@@ -1835,7 +1835,7 @@
 
 #### ⚡️ User Stories
 
-- [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (OPEN)
+- [#644](https://github.com/avenirs-esr/AVENIRS-Project/issues/644): Associer une compétence déclarées à une formation déclarée - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux types d'éléments pouvant être associés à la formation déclarée
     - Au clic sur "Associer une compétence déclarée", une modale s'ouvre permettant à l'apprenant de sélectionner les compétences déclarées à associer
