@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 05/10/2026 à 06:27:15*
+*Généré automatiquement le 06/10/2026 à 07:03:07*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 486
-- **linkedUserStories:** 310
+- **totalUserStories:** 484
+- **linkedUserStories:** 308
 - **orphanUserStories:** 176
 
 ## 🚀 Epics et User Stories
@@ -370,7 +370,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 70 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 69 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -425,19 +425,6 @@
     - Le menu latéral permet d’accéder :
     - La navigation ne provoque pas de rechargement complet de la page.
     - Le menu latéral est collapsable sur la page de détail de l’activité et des sous-activités.
-- [#962](https://github.com/avenirs-esr/AVENIRS-Project/issues/962): Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les filtres sont affichés en haut de la liste des activités.
-    - Les filtres disponibles incluent :
-    - Le filtre "Type" permet de restreindre l’affichage selon le type d’activité.
-    - Le filtre "Catégorie" permet de restreindre l’affichage selon la catégorie de l’activité.
-    - Le filtre "Statut" permet de restreindre l’affichage selon l’état de l’activité (ex : "en cours", "terminée", "soumise").
-    - Un filtre de tri est disponible avec, par défaut, le tri "du plus récent au plus ancien".
-    - Le changement de tri met à jour immédiatement l’ordre d’affichage des activités.
-    - Les filtres sont cumulables entre eux.
-    - La liste des activités affichée correspond à l’ensemble des critères sélectionnés.
-    - L’application des filtres ne provoque pas de rechargement complet de la page.
-    - Les filtres appliqués restent actifs tant que l’apprenant ne les modifie pas ou ne les réinitialise pas.
 - [#964](https://github.com/avenirs-esr/AVENIRS-Project/issues/964): Consulter toutes les activités disponibles dans "Construire mon projet de vie" - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière modification par les services SUIO et l'établissement.
@@ -1743,23 +1730,11 @@
 
 ### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Un champ intitulé "Chercher une activité" est affiché au-dessus de la liste des activités
-    - Le champ de recherche est affiché dans la même barre d'outils que les filtres et le tri
-    - Lors de la saisie, la liste des activités est mise à jour dynamiquement sans rechargement complet de la page
-    - La recherche porte sur l'intitulé des activités présentes dans "Ma bibliothèque d'activités"
-    - La recherche s'applique uniquement aux activités accessibles dans cette bibliothèque conformément à l'US #1066
-    - Les résultats respectent les filtres et le tri appliqués dans la bibliothèque
-    - La recherche peut être combinée avec les filtres "Type", "Catégorie" et "Statut" ainsi qu'avec le tri définis dans l'US #962
-    - Le message "Aucune activité trouvée" est affiché
-    - Lorsque le champ de recherche est vidé, la liste est de nouveau affichée selon les filtres et le tri en cours
-    - La réinitialisation de la recherche ne réinitialise pas les filtres ou le tri appliqués
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité à un ou plusieurs membres du STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité et désigner ses évaluateurs - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une section permet de consulter les utilisateurs disposant actuellement de droits sur l'activité
     - Le nombre d'utilisateurs disposant de droits est affiché dans l'intitulé de la section
@@ -2124,23 +2099,24 @@
 
 #### ⚡️ User Stories
 
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'espace STAFF - *Backlog (à relire)* (OPEN)
+- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'univers Enseignant - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les fonctionnalités d'administration sont intégrées à l'interface STAFF existante
-    - Un point d'entrée "Administration" est proposé lorsque l'utilisateur dispose d'au moins un droit d'administration
-    - Le point d'entrée "Administration" n'est pas affiché lorsque l'utilisateur ne dispose d'aucun droit d'administration
-    - L'accès aux fonctionnalités d'administration ne nécessite pas l'ouverture d'un espace utilisateur distinct
+    - Les fonctionnalités d'administration sont intégrées à l'univers Enseignant existant
+    - Un point d'entrée "Administration" est affiché lorsque le STAFF dispose d'au moins une permission d'administration applicable
+    - Le point d'entrée "Administration" n'est pas affiché lorsque le STAFF ne dispose d'aucune permission d'administration
+    - L'accès aux fonctionnalités d'administration ne nécessite pas de changement d'univers
+    - Les permissions d'administration dans l'univers Enseignant ne donnent pas accès à l'univers Admin
     - Les fonctionnalités STAFF déjà accessibles à l'utilisateur restent disponibles
-    - Les fonctionnalités d'administration s'ajoutent aux fonctionnalités déjà accessibles selon les droits détenus par l'utilisateur
-    - L'utilisateur n'a pas besoin de changer manuellement de profil ou d'espace pour accéder à ses différentes fonctionnalités
-    - Les données consultables et administrables sont limitées au périmètre établissement autorisé
-    - Un utilisateur ne peut pas consulter ou administrer les données d'un établissement pour lequel il ne dispose pas des droits nécessaires
-    - Le périmètre appliqué aux fonctionnalités d'administration est déterminé par les droits détenus par l'utilisateur
+    - Les fonctionnalités supplémentaires s'ajoutent selon les permissions détenues par l'utilisateur
+    - Le cumul de permissions ne crée pas de nouvel univers
+    - L'utilisateur n'a pas besoin de changer de rôle ou d'univers pour accéder aux différentes fonctionnalités autorisées dans l'univers Enseignant
     - La consultation de la liste des utilisateurs est définie dans l'US #2518
     - La consultation du détail d'un utilisateur est définie dans l'US #2521
+    - L'accès à ces fonctionnalités respecte le périmètre défini par les permissions du STAFF
     - La consultation de la liste des groupes est définie dans l'US #2519
     - La consultation du détail et de la composition d'un groupe est définie dans l'US #2520
     - La gestion des groupes est définie dans l'US #2277
+    - L'accès à ces fonctionnalités respecte le périmètre défini par les permissions du STAFF
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
