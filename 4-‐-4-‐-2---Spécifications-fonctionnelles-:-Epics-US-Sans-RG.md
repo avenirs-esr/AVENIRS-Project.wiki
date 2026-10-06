@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 05/10/2026 à 06:26:21*
+*Généré automatiquement le 06/10/2026 à 07:02:17*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 486
-- **linkedUserStories:** 310
+- **totalUserStories:** 484
+- **linkedUserStories:** 308
 - **orphanUserStories:** 176
 
 ## 🚀 Epics et User Stories
@@ -161,7 +161,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 70 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 69 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -185,7 +185,6 @@
 - [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#961](https://github.com/avenirs-esr/AVENIRS-Project/issues/961): Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-- [#962](https://github.com/avenirs-esr/AVENIRS-Project/issues/962): Filtrer "Ma bibliothèque d'activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#963](https://github.com/avenirs-esr/AVENIRS-Project/issues/963): Télécharger mon activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#964](https://github.com/avenirs-esr/AVENIRS-Project/issues/964): Consulter toutes les activités disponibles dans "Construire mon projet de vie" - *Annulée* (OPEN)
 - [#972](https://github.com/avenirs-esr/AVENIRS-Project/issues/972): Naviguer à l'intérieur de mon activité via le menu latéral - *Annulée* (OPEN)
@@ -436,12 +435,11 @@
 
 ### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#976](https://github.com/avenirs-esr/AVENIRS-Project/issues/976): Rechercher une activité - *À Refiner (à corriger)* (OPEN)
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité à un ou plusieurs membres du STAFF - *À Refiner (à corriger)* (OPEN)
+- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité et désigner ses évaluateurs - *À Refiner (à corriger)* (OPEN)
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
@@ -536,7 +534,7 @@
 
 #### ⚡️ User Stories
 
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'espace STAFF - *Backlog (à relire)* (OPEN)
+- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'univers Enseignant - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1879](https://github.com/avenirs-esr/AVENIRS-Project/issues/1879): [EPIC][V2] Gestion des compétences déclarées
 
