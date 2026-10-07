@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 06/10/2026 à 07:03:07*
+*Généré automatiquement le 07/10/2026 à 06:43:37*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 484
-- **linkedUserStories:** 308
-- **orphanUserStories:** 176
+- **totalUserStories:** 473
+- **linkedUserStories:** 306
+- **orphanUserStories:** 167
 
 ## 🚀 Epics et User Stories
 
@@ -2146,7 +2146,7 @@
 
 #### ⚡️ User Stories
 
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
     - Chaque action est enregistrée automatiquement par le système
@@ -2412,16 +2412,6 @@
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
     - Après acceptation, l’utilisateur accède normalement à la plateforme
     - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
-- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition d’une activité nationale
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable
-    - Lorsque l’option est activée, l’activité est considérée comme obligatoire
-    - Lorsque l’option est désactivée, l’activité est considérée comme facultative
-    - Lorsque l’activité est obligatoire, un label "obligatoire" est affiché dans la carte de l’activité
-    - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
-    - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
-    - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
@@ -2448,19 +2438,6 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le ciblage utilise la structure définie dans l'US #2098
-    - Les établissements principaux et secondaires disponibles dans COFOLIO peuvent être utilisés pour constituer la population ciblée
-    - La sélection d'un établissement principal cible les apprenants de ses établissements secondaires conformément à l'US #2098
-    - La sélection d'un établissement secondaire cible les apprenants rattachés à cet établissement conformément à l'US #2098
-    - Plusieurs établissements peuvent être sélectionnés pour une même activité
-    - Un apprenant présent dans plusieurs éléments sélectionnés n'est comptabilisé qu'une seule fois dans la population ciblée
-    - Les établissements sélectionnés sont enregistrés avec le brouillon de l'activité
-    - L'enregistrement du ciblage ne provoque pas la publication de l'activité
-    - Les apprenants appartenant à la population des établissements sélectionnés peuvent accéder à l'activité publiée
-    - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
-    - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
 - [#557](https://github.com/avenirs-esr/AVENIRS-Project/issues/557): Renseigner mes points forts - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les points forts sont rangés dans l'ordre de modification (les plus récents sont en premier)
