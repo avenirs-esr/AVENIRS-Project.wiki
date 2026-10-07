@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 06/10/2026 à 07:01:29*
+*Généré automatiquement le 07/10/2026 à 06:41:54*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 484
-- **linkedUserStories:** 308
-- **orphanUserStories:** 176
+- **totalUserStories:** 473
+- **linkedUserStories:** 306
+- **orphanUserStories:** 167
 
 ## 🚀 Epics et User Stories
 
@@ -931,12 +931,7 @@
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): [EPIC][V2] Gestion des pages libres
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#622](https://github.com/avenirs-esr/AVENIRS-Project/issues/622): Ajouter une page libre - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#626](https://github.com/avenirs-esr/AVENIRS-Project/issues/626): Supprimer une page libre - *Backlog à réaliser  (à rédiger)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
@@ -2349,7 +2344,7 @@
 
 #### ⚡️ User Stories
 
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
     - Chaque action est enregistrée automatiquement par le système
@@ -2693,12 +2688,9 @@
 - [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - si la trace est associée à un élément se situant dans "Construire mon projet de vie" (comme une compétence déclarée) , alors la mention “Projet de vie” apparaît.  **A VERIFIER TSO/MLE**
-- [#623](https://github.com/avenirs-esr/AVENIRS-Project/issues/623): Ajouter un template de page libre (en attente) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - si l'enseignant sélectionne une information comme étant "à compléter par l'étudiant" alors, du côté étudiant, la section correspondante sera vide et il pourra ajouter les niveaux de compétences qu'il pense être les bons.
-- [#628](https://github.com/avenirs-esr/AVENIRS-Project/issues/628): Modifier une page libre - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#640](https://github.com/avenirs-esr/AVENIRS-Project/issues/640): Consulter la liste exhaustive de mes pages libres - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#641](https://github.com/avenirs-esr/AVENIRS-Project/issues/641): Importer une formation vérifiée - *Backlog à réaliser  (à rédiger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - le format des dates est le suivant "MM/AAAA".
@@ -2706,7 +2698,6 @@
 - [#653](https://github.com/avenirs-esr/AVENIRS-Project/issues/653): Complétion d’une activité par étudiant (Projet de vie) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#654](https://github.com/avenirs-esr/AVENIRS-Project/issues/654): Ajouter une activité par l'étudiant (Projet de vie) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#655](https://github.com/avenirs-esr/AVENIRS-Project/issues/655): Gestion des activités par le staff (Projet de vie) - *Annulée* (OPEN)
-- [#657](https://github.com/avenirs-esr/AVENIRS-Project/issues/657): Choisir un template de pages libres dans une liste exhaustive - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - les expériences vérifiées sont rangées dans un ordre antéchronologique. Les plus récentes (champs : date de début) apparaissent en premier dans la liste.
@@ -2866,16 +2857,6 @@
     - Au clic sur "Accepter", la date, l’heure et la version des CGU sont enregistrées
     - Après acceptation, l’utilisateur accède normalement à la plateforme
     - L’acceptation reste valide tant qu’aucune nouvelle version des CGU n’est publiée
-- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Un paramètre dédié au caractère obligatoire est affiché dans le formulaire de création ou d’édition d’une activité nationale
-    - Ce paramètre est présenté sous forme d’option activable ou désactivable
-    - Lorsque l’option est activée, l’activité est considérée comme obligatoire
-    - Lorsque l’option est désactivée, l’activité est considérée comme facultative
-    - Lorsque l’activité est obligatoire, un label "obligatoire" est affiché dans la carte de l’activité
-    - Lorsque l’activité est obligatoire, ce label est également affiché dans le détail de l’activité
-    - Au clic sur l’action d’enregistrement de l’activité, le caractère obligatoire est sauvegardé
-    - Après enregistrement, l’état obligatoire ou facultatif est conservé lors des consultations ultérieures de l’activité
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’adresse mail personnelle est facultative
@@ -2902,21 +2883,6 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le ciblage utilise la structure définie dans l'US #2098
-    - Les établissements principaux et secondaires disponibles dans COFOLIO peuvent être utilisés pour constituer la population ciblée
-    - La sélection d'un établissement principal cible les apprenants de ses établissements secondaires conformément à l'US #2098
-    - La sélection d'un établissement secondaire cible les apprenants rattachés à cet établissement conformément à l'US #2098
-    - Plusieurs établissements peuvent être sélectionnés pour une même activité
-    - Un apprenant présent dans plusieurs éléments sélectionnés n'est comptabilisé qu'une seule fois dans la population ciblée
-    - Les établissements sélectionnés sont enregistrés avec le brouillon de l'activité
-    - L'enregistrement du ciblage ne provoque pas la publication de l'activité
-    - Les apprenants appartenant à la population des établissements sélectionnés peuvent accéder à l'activité publiée
-    - Le ciblage d'une activité n'inscrit pas automatiquement les apprenants à celle-ci
-    - En l'absence de ciblage, le périmètre de diffusion existant de l'activité reste appliqué
-- [#1321](https://github.com/avenirs-esr/AVENIRS-Project/issues/1321): Visualiser sous forme de carte mentale les éléments PDV - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1322](https://github.com/avenirs-esr/AVENIRS-Project/issues/1322): Créer la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -2995,7 +2961,6 @@
     - elles sont classées par ordre alphabétique
     - Les villes d'intérêts sont valorisées dans une catégorie du CV qui se nomme "Me connaître" dans une sous-sections "Disponibilité géographique"
     - elles sont classées par ordre alphabétique
-- [#656](https://github.com/avenirs-esr/AVENIRS-Project/issues/656): [US]: Erreur - US à réutiliser - *N/A* (OPEN)
 - [#727](https://github.com/avenirs-esr/AVENIRS-Project/issues/727): Consulter un élément synthétique de Qui je suis - *N/A* (OPEN)
 - [#885](https://github.com/avenirs-esr/AVENIRS-Project/issues/885): Utilisation du endpoint /search d'interopéabilité - *N/A* (OPEN)
 - [#997](https://github.com/avenirs-esr/AVENIRS-Project/issues/997): Gestion du profil en fonction des champs modifiables/non modifiables - *N/A* (OPEN)
