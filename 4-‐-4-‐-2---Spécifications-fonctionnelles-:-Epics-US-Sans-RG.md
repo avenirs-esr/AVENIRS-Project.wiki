@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 06/10/2026 à 07:02:17*
+*Généré automatiquement le 07/10/2026 à 06:42:45*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 484
-- **linkedUserStories:** 308
-- **orphanUserStories:** 176
+- **totalUserStories:** 473
+- **linkedUserStories:** 306
+- **orphanUserStories:** 167
 
 ## 🚀 Epics et User Stories
 
@@ -237,12 +237,7 @@
 
 ### ✨ Epic [#7](https://github.com/avenirs-esr/AVENIRS-Project/issues/7): [EPIC][V2] Gestion des pages libres
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#622](https://github.com/avenirs-esr/AVENIRS-Project/issues/622): Ajouter une page libre - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#626](https://github.com/avenirs-esr/AVENIRS-Project/issues/626): Supprimer une page libre - *Backlog à réaliser  (à rédiger)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
@@ -566,7 +561,7 @@
 
 #### ⚡️ User Stories
 
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1885](https://github.com/avenirs-esr/AVENIRS-Project/issues/1885): [EPIC][V2] Gestion du profil
 
@@ -823,15 +818,11 @@
 - [#522](https://github.com/avenirs-esr/AVENIRS-Project/issues/522): [PROJET COFOLIO]: Créer des tableaux automatisés dans les spécifications fonctionnelles Profil Apprenant - *Done* (CLOSED)
 - [#564](https://github.com/avenirs-esr/AVENIRS-Project/issues/564): Explorer mes futurs : Consulter les consignes de l'espace - *Annulée* (OPEN)
 - [#595](https://github.com/avenirs-esr/AVENIRS-Project/issues/595): Consulter le détails d'une trace associée depuis la liste exhaustive des traces associées - *Annulée* (OPEN)
-- [#623](https://github.com/avenirs-esr/AVENIRS-Project/issues/623): Ajouter un template de page libre (en attente) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#624](https://github.com/avenirs-esr/AVENIRS-Project/issues/624): Ajouter une activité par un enseignant encadrant ou conseiller SUIO (Projet de vie) - *Annulée* (OPEN)
-- [#628](https://github.com/avenirs-esr/AVENIRS-Project/issues/628): Modifier une page libre - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#640](https://github.com/avenirs-esr/AVENIRS-Project/issues/640): Consulter la liste exhaustive de mes pages libres - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#641](https://github.com/avenirs-esr/AVENIRS-Project/issues/641): Importer une formation vérifiée - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#653](https://github.com/avenirs-esr/AVENIRS-Project/issues/653): Complétion d’une activité par étudiant (Projet de vie) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#654](https://github.com/avenirs-esr/AVENIRS-Project/issues/654): Ajouter une activité par l'étudiant (Projet de vie) - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#655](https://github.com/avenirs-esr/AVENIRS-Project/issues/655): Gestion des activités par le staff (Projet de vie) - *Annulée* (OPEN)
-- [#657](https://github.com/avenirs-esr/AVENIRS-Project/issues/657): Choisir un template de pages libres dans une liste exhaustive - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#658](https://github.com/avenirs-esr/AVENIRS-Project/issues/658): Consulter la liste exhaustive de mes expériences vérifiées - *Backlog (à relire)* (OPEN)
 - [#660](https://github.com/avenirs-esr/AVENIRS-Project/issues/660): Filtre mes expériences vérifiées - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#661](https://github.com/avenirs-esr/AVENIRS-Project/issues/661): Filtrer mes expériences déclarées - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -858,14 +849,10 @@
 - [#1148](https://github.com/avenirs-esr/AVENIRS-Project/issues/1148): Rédiger l'extrait d'une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1183](https://github.com/avenirs-esr/AVENIRS-Project/issues/1183): Consulter les CGU - *In progress [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1184](https://github.com/avenirs-esr/AVENIRS-Project/issues/1184): Accepter les CGU - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1245](https://github.com/avenirs-esr/AVENIRS-Project/issues/1245): Paramétrer le caractère obligatoire d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1260](https://github.com/avenirs-esr/AVENIRS-Project/issues/1260): Modifier l’adresse mail personnelle du profil STAFF - *Annulée* (OPEN)
 - [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
 - [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Annulée* (OPEN)
-- [#1312](https://github.com/avenirs-esr/AVENIRS-Project/issues/1312): xxx - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1321](https://github.com/avenirs-esr/AVENIRS-Project/issues/1321): Visualiser sous forme de carte mentale les éléments PDV - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1322](https://github.com/avenirs-esr/AVENIRS-Project/issues/1322): Créer la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -883,7 +870,6 @@
 - [#1675](https://github.com/avenirs-esr/AVENIRS-Project/issues/1675): Limiter les demandes de feedback - *N/A* (CLOSED)
 - [#208](https://github.com/avenirs-esr/AVENIRS-Project/issues/208): Utiliser un éditeur WYSIWYG - *Annulée* (OPEN)
 - [#555](https://github.com/avenirs-esr/AVENIRS-Project/issues/555): Valoriser un élément sur le CV - *N/A* (OPEN)
-- [#656](https://github.com/avenirs-esr/AVENIRS-Project/issues/656): [US]: Erreur - US à réutiliser - *N/A* (OPEN)
 - [#727](https://github.com/avenirs-esr/AVENIRS-Project/issues/727): Consulter un élément synthétique de Qui je suis - *N/A* (OPEN)
 - [#885](https://github.com/avenirs-esr/AVENIRS-Project/issues/885): Utilisation du endpoint /search d'interopéabilité - *N/A* (OPEN)
 - [#997](https://github.com/avenirs-esr/AVENIRS-Project/issues/997): Gestion du profil en fonction des champs modifiables/non modifiables - *N/A* (OPEN)
