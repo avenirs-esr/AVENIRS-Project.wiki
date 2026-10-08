@@ -889,7 +889,7 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Associer une expérience déclarée à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/643) | Sprint 16 | ⏳ |  |
+| Apprenant | [Associer une expérience déclarée à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/643) | Sprint 16 | 🏁 |  |
 | Apprenant | [Associer une trace à une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/642) | Sprint 16 | ✅ |  |
 <!-- US_TABLE_END_1872 -->
 
