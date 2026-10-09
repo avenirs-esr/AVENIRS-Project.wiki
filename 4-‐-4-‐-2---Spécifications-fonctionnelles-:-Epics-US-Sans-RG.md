@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 08/10/2026 à 06:49:41*
+*Généré automatiquement le 09/10/2026 à 06:58:00*
 
 ## 📈 Statistiques
 
@@ -553,7 +553,7 @@
 
 #### ⚡️ User Stories
 
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter le référentiel de compétences d'une formation - *Backlog (à relire)* (OPEN)
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter un référentiel de compétences - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
