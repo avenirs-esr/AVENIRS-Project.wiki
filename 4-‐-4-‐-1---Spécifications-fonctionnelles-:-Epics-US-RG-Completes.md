@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 08/10/2026 à 06:48:44*
+*Généré automatiquement le 09/10/2026 à 06:57:08*
 
 ## 📈 Statistiques
 
@@ -2287,7 +2287,6 @@
     - Un point d'entrée "Administration" est affiché lorsque le STAFF dispose d'au moins une permission d'administration applicable
     - Le point d'entrée "Administration" n'est pas affiché lorsque le STAFF ne dispose d'aucune permission d'administration
     - L'accès aux fonctionnalités d'administration ne nécessite pas de changement d'univers
-    - Les permissions d'administration dans l'univers Enseignant ne donnent pas accès à l'univers Admin
     - Les fonctionnalités STAFF déjà accessibles à l'utilisateur restent disponibles
     - Les fonctionnalités supplémentaires s'ajoutent selon les permissions détenues par l'utilisateur
     - Le cumul de permissions ne crée pas de nouvel univers
@@ -2322,21 +2321,34 @@
 
 #### ⚡️ User Stories
 
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter le référentiel de compétences d'une formation - *Backlog (à relire)* (OPEN)
+- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter un référentiel de compétences - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Le référentiel consulté correspond à la formation sélectionnée
-    - Le STAFF peut uniquement consulter le référentiel d'une formation à laquelle il a accès
-    - Les compétences appartenant uniquement au référentiel d'une autre formation ne sont pas affichées
-    - L'ensemble des compétences présentes dans le référentiel de la formation est affiché
-    - Une même compétence n'est affichée qu'une seule fois dans le référentiel
-    - Pour chaque compétence, les informations permettant de l'identifier sont affichées
-    - La consultation du référentiel n'entraîne aucune modification des compétences
+    - Les référentiels accessibles dépendent du périmètre et des permissions du STAFF
+    - Le STAFF peut consulter les référentiels de ses formations auxquels il a accès
+    - Le STAFF peut consulter les référentiels complémentaires accessibles à ses formations
+    - Un STAFF disposant de permissions à l'échelle d'un établissement peut consulter les référentiels accessibles à cet établissement
+    - Les référentiels nationaux accessibles peuvent également être consultés
+    - Le nom du référentiel est affiché
+    - Le périmètre du référentiel est identifiable : formation, établissement ou national
+    - Lorsqu'il est rattaché à une formation, la formation concernée est identifiable
+    - Lorsqu'il s'agit du référentiel principal d'une formation, cette information est identifiable
+    - Lorsqu'il s'agit d'un référentiel complémentaire, cette information est identifiable
+    - L'arborescence affichée respecte la structure définie conformément aux US #976 et #2429
+    - Les libellés affichés correspondent au vocabulaire défini pour le référentiel
+    - Seuls les niveaux de structure utilisés par le référentiel sont affichés
+    - Un référentiel peut ainsi présenter l'ensemble des éléments du modèle APC ou une structure plus simple n'utilisant qu'une partie de ces éléments
+    - L'absence d'un élément facultatif ne génère pas de niveau vide dans l'arborescence
+    - Les compétences sont affichées dans leur position respective dans l'arborescence du référentiel
+    - Une même compétence n'est affichée qu'une seule fois au même emplacement dans le référentiel
+    - Les informations permettant d'identifier chaque compétence sont affichées conformément au modèle défini dans l'US #976
+    - La consultation du référentiel n'entraîne aucune modification de son contenu
     - Au clic sur une compétence, le détail de la compétence sélectionnée est affiché
-    - Les informations affichées correspondent à celles enregistrées dans le référentiel de la formation
-    - Les actions de gestion proposées depuis le détail dépendent des droits du STAFF
+    - Les informations renseignées selon le modèle #976 sont affichées
+    - Les composantes essentielles, familles de situations, niveaux de développement et apprentissages critiques ou micro-compétences sont affichés lorsqu'ils sont renseignés
+    - Les actions de gestion proposées depuis le détail dépendent des permissions du STAFF
     - Le référentiel reste accessible lorsqu'il ne contient aucune compétence
-    - Un message indique qu'aucune compétence n'est actuellement présente dans le référentiel de cette formation
-    - Lorsque le STAFF dispose du droit d'ajout, l'action permettant d'ajouter une compétence reste accessible
+    - Un message indique qu'aucune compétence n'est actuellement présente dans le référentiel
+    - Lorsque le STAFF dispose du droit d'ajout, l'action permettant d'ajouter une compétence conformément à l'US #2522 reste accessible
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
