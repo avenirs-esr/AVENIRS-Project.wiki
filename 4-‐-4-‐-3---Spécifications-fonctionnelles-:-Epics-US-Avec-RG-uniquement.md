@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 09/10/2026 à 06:58:49*
+*Généré automatiquement le 10/10/2026 à 06:34:10*
 
 ## 📈 Statistiques
 
@@ -1346,7 +1346,7 @@
     - Une option "Évaluation simple" peut être sélectionnée
     - Lorsque cette option est sélectionnée, le STAFF définit le barème maximal de l'évaluation
     - Le barème maximal est un nombre entier compris entre 1 et 20
-    - Lors de la rédaction de l'appréciation #2527, la note est obligatoire et ne peut pas dépasser le barème défini
+    - Les règles de saisie et de validation de la note sont définies dans l'US #2527
     - Au moins une des options "Commentaire" ou "Évaluation simple" doit être sélectionnée
     - Les deux options peuvent être sélectionnées simultanément
     - Le paramétrage enregistré est restitué lors de la consultation ou de la modification de l'activité
@@ -2109,13 +2109,6 @@
     - Les fonctionnalités supplémentaires s'ajoutent selon les permissions détenues par l'utilisateur
     - Le cumul de permissions ne crée pas de nouvel univers
     - L'utilisateur n'a pas besoin de changer de rôle ou d'univers pour accéder aux différentes fonctionnalités autorisées dans l'univers Enseignant
-    - La consultation de la liste des utilisateurs est définie dans l'US #2518
-    - La consultation du détail d'un utilisateur est définie dans l'US #2521
-    - L'accès à ces fonctionnalités respecte le périmètre défini par les permissions du STAFF
-    - La consultation de la liste des groupes est définie dans l'US #2519
-    - La consultation du détail et de la composition d'un groupe est définie dans l'US #2520
-    - La gestion des groupes est définie dans l'US #2277
-    - L'accès à ces fonctionnalités respecte le périmètre défini par les permissions du STAFF
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
@@ -2125,32 +2118,32 @@
 
 - [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter un référentiel de compétences - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les référentiels accessibles dépendent du périmètre et des permissions du STAFF
-    - Le STAFF peut consulter les référentiels de ses formations auxquels il a accès
-    - Le STAFF peut consulter les référentiels complémentaires accessibles à ses formations
-    - Un STAFF disposant de permissions à l'échelle d'un établissement peut consulter les référentiels accessibles à cet établissement
-    - Les référentiels nationaux accessibles peuvent également être consultés
-    - Le nom du référentiel est affiché
-    - Le périmètre du référentiel est identifiable : formation, établissement ou national
+    - Le STAFF peut uniquement consulter les référentiels auxquels il a accès
+    - Le périmètre auquel le référentiel est rattaché est identifiable
+    - La consultation du référentiel n'entraîne aucune modification de son contenu
+    - L'intitulé du référentiel est affiché
+    - Le code du référentiel est affiché
+    - La démarche APC ou RNCP est identifiable
     - Lorsqu'il est rattaché à une formation, la formation concernée est identifiable
     - Lorsqu'il s'agit du référentiel principal d'une formation, cette information est identifiable
     - Lorsqu'il s'agit d'un référentiel complémentaire, cette information est identifiable
-    - L'arborescence affichée respecte la structure définie conformément aux US #976 et #2429
-    - Les libellés affichés correspondent au vocabulaire défini pour le référentiel
-    - Seuls les niveaux de structure utilisés par le référentiel sont affichés
-    - Un référentiel peut ainsi présenter l'ensemble des éléments du modèle APC ou une structure plus simple n'utilisant qu'une partie de ces éléments
-    - L'absence d'un élément facultatif ne génère pas de niveau vide dans l'arborescence
-    - Les compétences sont affichées dans leur position respective dans l'arborescence du référentiel
-    - Une même compétence n'est affichée qu'une seule fois au même emplacement dans le référentiel
-    - Les informations permettant d'identifier chaque compétence sont affichées conformément au modèle défini dans l'US #976
-    - La consultation du référentiel n'entraîne aucune modification de son contenu
-    - Au clic sur une compétence, le détail de la compétence sélectionnée est affiché
-    - Les informations renseignées selon le modèle #976 sont affichées
-    - Les composantes essentielles, familles de situations, niveaux de développement et apprentissages critiques ou micro-compétences sont affichés lorsqu'ils sont renseignés
-    - Les actions de gestion proposées depuis le détail dépendent des permissions du STAFF
-    - Le référentiel reste accessible lorsqu'il ne contient aucune compétence
-    - Un message indique qu'aucune compétence n'est actuellement présente dans le référentiel
-    - Lorsque le STAFF dispose du droit d'ajout, l'action permettant d'ajouter une compétence conformément à l'US #2522 reste accessible
+    - Les macro-compétences sont affichées
+    - Les niveaux de développement sont affichés sous leur macro-compétence
+    - Les apprentissages critiques sont affichés sous leur niveau de développement
+    - Les codes et intitulés permettent d'identifier les différents éléments
+    - Les composantes essentielles et familles de situations renseignées pour une macro-compétence sont consultables
+    - Les blocs de compétences sont affichés
+    - Les compétences sont affichées sous leur bloc de compétences
+    - Les codes et intitulés permettent d'identifier les différents éléments
+    - Le niveau intermédiaire technique défini dans l'US #976 n'est pas affiché à l'utilisateur
+    - Les informations affichées correspondent aux données enregistrées pour l'élément
+    - Le code de l'élément est affiché lorsqu'il est renseigné
+    - Pour un apprentissage critique ou une compétence RNCP, le code complet défini dans l'US #976 est affiché
+    - La description est affichée lorsqu'elle est renseignée
+    - Les actions de gestion proposées dépendent des droits du STAFF
+    - Le référentiel reste accessible lorsqu'il ne contient aucun élément
+    - Un message indique qu'aucun élément n'est actuellement présent dans le référentiel
+    - Lorsque le STAFF dispose du droit de gestion, les actions permettant de commencer à construire le référentiel conformément à l'US #2522 restent accessibles
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
@@ -2160,14 +2153,15 @@
 
 - [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les actions enregistrées concernent a minima : création, modification, suppression, association et dissociation d’une trace
+    - Les actions enregistrées concernent a minima la création, la modification, la suppression, l'association et la dissociation d'une trace
     - Chaque action est enregistrée automatiquement par le système
-    - L’identifiant de la trace concernée est enregistré
-    - L’identifiant de l’utilisateur ayant réalisé l’action est enregistré
-    - Le type d’action réalisée est enregistré
-    - La date et l’heure de l’action sont enregistrées
-    - Les données d’historique sont consultables par l'administrateur national
-    - Les informations sont exploitables à des fins d’analyse technique ou de débug
+    - L'identifiant de la trace concernée est enregistré
+    - L'identifiant de l'utilisateur ayant réalisé l'action est enregistré
+    - Le type d'action réalisé est enregistré
+    - La date et l'heure de l'action sont enregistrées
+    - L'accès aux données d'historique est réservé aux développeurs autorisés et au SUPER ADMIN
+    - Les données ne sont pas accessibles aux administrateurs d'établissement dans le périmètre de cette US
+    - Les informations sont exploitables à des fins d'analyse technique ou de debug
 
 ### ✨ Epic [#1968](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968): [EPIC][MVP] Gestion des kits
 
