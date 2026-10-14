@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 12/10/2026 à 06:44:49*
+*Généré automatiquement le 14/10/2026 à 05:37:42*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 473
+- **totalUserStories:** 470
 - **linkedUserStories:** 306
-- **orphanUserStories:** 167
+- **orphanUserStories:** 164
 
 ## 🚀 Epics et User Stories
 
@@ -1486,7 +1486,10 @@
     - Les règles de saisie du commentaire sont définies dans l'US #2527
     - Une option "Évaluation simple" peut être sélectionnée
     - Lorsque cette option est sélectionnée, le STAFF définit le barème maximal de l'évaluation
-    - Le barème maximal est un nombre entier compris entre 1 et 20
+    - Le barème maximal est renseigné dans un champ libre au format numérique
+    - Le renseignement du barème maximal est obligatoire lorsque l'option "Évaluation simple" est sélectionnée
+    - Le barème maximal reste modifiable tant qu'aucun apprenant n'est inscrit à l'activité
+    - Dès qu'au moins un apprenant est inscrit à l'activité, le barème maximal n'est plus modifiable
     - Les règles de saisie et de validation de la note sont définies dans l'US #2527
     - Au moins une des options "Commentaire" ou "Évaluation simple" doit être sélectionnée
     - Les deux options peuvent être sélectionnées simultanément
@@ -1888,61 +1891,10 @@
 
 ### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité et désigner ses évaluateurs - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une section permet de consulter les utilisateurs disposant actuellement de droits sur l'activité
-    - Le nombre d'utilisateurs disposant de droits est affiché dans l'intitulé de la section
-    - Une section "Donner accès" permet d'ajouter un nouvel utilisateur
-    - La gestion des droits de l'activité est accessible au propriétaire de l'activité
-    - Un champ "Chercher un utilisateur" permet de rechercher les membres du STAFF pouvant intervenir sur l'activité
-    - Pour une activité qui n'est pas nationale, seuls les membres du STAFF appartenant au même établissement que l'activité peuvent être recherchés et sélectionnés
-    - Pour une activité nationale, les membres du STAFF appartenant à d'autres établissements peuvent également être recherchés et sélectionnés
-    - La portée nationale de l'activité est définie selon les règles prévues dans l'US #2456
-    - La sélection d'un utilisateur ne lui attribue aucun droit et ne le désigne pas comme évaluateur tant que le paramétrage n'est pas enregistré
-    - Le choix des droits propose les valeurs "Droits de modification", "Droits de feedback" et "Tous les droits"
-    - "Droits de modification" permet à l'utilisateur d'accéder à la modification de l'activité
-    - "Droits de feedback" permet à l'utilisateur de consulter et de répondre aux demandes de feedback associées à l'activité
-    - "Tous les droits" cumule les "Droits de modification" et les "Droits de feedback"
-    - L'attribution des "Droits de modification" n'attribue pas automatiquement les "Droits de feedback"
-    - L'attribution des "Droits de feedback" n'attribue pas automatiquement les "Droits de modification"
-    - Les droits de feedback sont effectifs uniquement lorsque la demande de feedback est activée pour l'activité
-    - La désignation des évaluateurs est disponible lorsque "Appréciation de l'activité" est activée conformément à l'US #1313
-    - Le propriétaire de l'activité est désigné par défaut comme évaluateur
-    - Le propriétaire peut désigner un ou plusieurs autres membres du STAFF comme évaluateurs
-    - Un même membre du STAFF ne peut être désigné qu'une seule fois comme évaluateur de l'activité
-    - Un évaluateur désigné peut consulter les évaluations correspondant à l'activité dans "Suivi des apprenants" > "Toutes mes évaluations" conformément à l'US #2532
-    - Un évaluateur désigné peut rédiger et envoyer une appréciation conformément aux US #2527 et #2776
-    - La désignation comme évaluateur n'attribue pas automatiquement de droit de modification de l'activité
-    - La désignation comme évaluateur n'attribue pas automatiquement de droit de traitement des feedbacks
-    - L'attribution d'un droit de modification ou de feedback ne désigne pas automatiquement l'utilisateur comme évaluateur
-    - Lorsque "Appréciation de l'activité" est activée, au moins un évaluateur doit rester désigné
-    - Le propriétaire peut ne plus être évaluateur uniquement lorsqu'au moins un autre évaluateur reste désigné
-    - Chaque utilisateur disposant de droits sur l'activité est affiché dans la liste des utilisateurs ayant accès
-    - Pour chaque utilisateur, son identité et les droits qui lui sont attribués sont affichés
-    - Lorsqu'un utilisateur est désigné comme évaluateur, cette information est identifiable
-    - Le propriétaire de l'activité est identifiable par la mention "Propriétaire"
-    - Le statut de propriétaire n'est pas modifiable depuis la gestion des droits
-    - Les droits actuellement attribués à l'utilisateur sont affichés
-    - Le propriétaire peut remplacer les droits actuels par "Droits de modification", "Droits de feedback" ou "Tous les droits"
-    - Lorsque l'appréciation est activée, le propriétaire peut désigner ou ne plus désigner l'utilisateur comme évaluateur
-    - La modification des droits ou du rôle d'évaluateur d'un utilisateur ne modifie pas les droits ou le rôle des autres utilisateurs
-    - Le retrait du rôle d'évaluateur respecte la règle imposant de conserver au moins un évaluateur lorsque l'appréciation est activée
-    - Une action permet de retirer l'utilisateur de la liste des utilisateurs ayant accès à l'activité
-    - Le retrait de l'accès supprime les droits de cet utilisateur sur l'activité
-    - Lorsque l'utilisateur était également évaluateur, son retrait supprime sa désignation comme évaluateur
-    - Le retrait d'un évaluateur n'est pas possible lorsqu'il est le dernier évaluateur d'une activité pour laquelle l'appréciation est activée
-    - Le retrait d'un utilisateur ne modifie pas les droits attribués aux autres utilisateurs
-    - Le retrait de l'accès ne supprime pas le compte de l'utilisateur
-    - Le propriétaire de l'activité ne peut pas retirer son propre accès depuis cette gestion
-    - Au clic sur "Enregistrer", les ajouts, modifications et suppressions de droits sont enregistrés
-    - Au clic sur "Enregistrer", les modifications apportées à la liste des évaluateurs sont enregistrées
-    - Au clic sur "Annuler", les modifications réalisées depuis le dernier enregistrement ne sont pas conservées
-    - Les droits enregistrés sont appliqués lors des accès ultérieurs à l'activité
-    - Les évaluateurs enregistrés déterminent les membres du STAFF pouvant accéder aux évaluations de l'activité conformément à l'US #2532
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une card dédiée aux apprenants inactifs est affichée dans le tableau de bord des chiffres clés
@@ -2277,20 +2229,7 @@
 
 ### ✨ Epic [#1878](https://github.com/avenirs-esr/AVENIRS-Project/issues/1878): [EPIC][V2] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'univers Enseignant - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les fonctionnalités d'administration sont intégrées à l'univers Enseignant existant
-    - Un point d'entrée "Administration" est affiché lorsque le STAFF dispose d'au moins une permission d'administration applicable
-    - Le point d'entrée "Administration" n'est pas affiché lorsque le STAFF ne dispose d'aucune permission d'administration
-    - L'accès aux fonctionnalités d'administration ne nécessite pas de changement d'univers
-    - Les fonctionnalités STAFF déjà accessibles à l'utilisateur restent disponibles
-    - Les fonctionnalités supplémentaires s'ajoutent selon les permissions détenues par l'utilisateur
-    - Le cumul de permissions ne crée pas de nouvel univers
-    - L'utilisateur n'a pas besoin de changer de rôle ou d'univers pour accéder aux différentes fonctionnalités autorisées dans l'univers Enseignant
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1879](https://github.com/avenirs-esr/AVENIRS-Project/issues/1879): [EPIC][V2] Gestion des compétences déclarées
 
@@ -2310,38 +2249,7 @@
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter un référentiel de compétences - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le STAFF peut uniquement consulter les référentiels auxquels il a accès
-    - Le périmètre auquel le référentiel est rattaché est identifiable
-    - La consultation du référentiel n'entraîne aucune modification de son contenu
-    - L'intitulé du référentiel est affiché
-    - Le code du référentiel est affiché
-    - La démarche APC ou RNCP est identifiable
-    - Lorsqu'il est rattaché à une formation, la formation concernée est identifiable
-    - Lorsqu'il s'agit du référentiel principal d'une formation, cette information est identifiable
-    - Lorsqu'il s'agit d'un référentiel complémentaire, cette information est identifiable
-    - Les macro-compétences sont affichées
-    - Les niveaux de développement sont affichés sous leur macro-compétence
-    - Les apprentissages critiques sont affichés sous leur niveau de développement
-    - Les codes et intitulés permettent d'identifier les différents éléments
-    - Les composantes essentielles et familles de situations renseignées pour une macro-compétence sont consultables
-    - Les blocs de compétences sont affichés
-    - Les compétences sont affichées sous leur bloc de compétences
-    - Les codes et intitulés permettent d'identifier les différents éléments
-    - Le niveau intermédiaire technique défini dans l'US #976 n'est pas affiché à l'utilisateur
-    - Les informations affichées correspondent aux données enregistrées pour l'élément
-    - Le code de l'élément est affiché lorsqu'il est renseigné
-    - Pour un apprentissage critique ou une compétence RNCP, le code complet défini dans l'US #976 est affiché
-    - La description est affichée lorsqu'elle est renseignée
-    - Les actions de gestion proposées dépendent des droits du STAFF
-    - Le référentiel reste accessible lorsqu'il ne contient aucun élément
-    - Un message indique qu'aucun élément n'est actuellement présent dans le référentiel
-    - Lorsque le STAFF dispose du droit de gestion, les actions permettant de commencer à construire le référentiel conformément à l'US #2522 restent accessibles
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
@@ -2371,7 +2279,13 @@
 
 ### ✨ Epic [#1888](https://github.com/avenirs-esr/AVENIRS-Project/issues/1888): [EPIC][V3] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1889](https://github.com/avenirs-esr/AVENIRS-Project/issues/1889): [EPIC][V3] Edition et partage de synthèses
 
@@ -2889,9 +2803,6 @@
     - Au clic sur un élément non sélectionné, celui-ci est ajouté au kit
     - L’état visuel de l’élément change pour indiquer qu’il est sélectionné (case cochée)
     - Les éléments sélectionnés apparaissent dans la section correspondante du kit
-- [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1326](https://github.com/avenirs-esr/AVENIRS-Project/issues/1326): Page aide - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1328](https://github.com/avenirs-esr/AVENIRS-Project/issues/1328): Ajouter une activité à mon agenda COFOLIO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
