@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 12/10/2026 à 06:45:43*
+*Généré automatiquement le 14/10/2026 à 05:38:31*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 473
+- **totalUserStories:** 470
 - **linkedUserStories:** 306
-- **orphanUserStories:** 167
+- **orphanUserStories:** 164
 
 ## 🚀 Epics et User Stories
 
@@ -430,11 +430,10 @@
 
 ### ✨ Epic [#1856](https://github.com/avenirs-esr/AVENIRS-Project/issues/1856): [EPIC][V1] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 2 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
-- [#1247](https://github.com/avenirs-esr/AVENIRS-Project/issues/1247): Donner des droits sur une activité et désigner ses évaluateurs - *À Refiner (à corriger)* (OPEN)
 - [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
@@ -525,11 +524,7 @@
 
 ### ✨ Epic [#1878](https://github.com/avenirs-esr/AVENIRS-Project/issues/1878): [EPIC][V2] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#301](https://github.com/avenirs-esr/AVENIRS-Project/issues/301): [TECH] Accéder aux fonctionnalités d'administration depuis l'univers Enseignant - *Backlog (à relire)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1879](https://github.com/avenirs-esr/AVENIRS-Project/issues/1879): [EPIC][V2] Gestion des compétences déclarées
 
@@ -549,11 +544,7 @@
 
 ### ✨ Epic [#1883](https://github.com/avenirs-esr/AVENIRS-Project/issues/1883): [EPIC][V2] Gestion des formations
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1246](https://github.com/avenirs-esr/AVENIRS-Project/issues/1246): Consulter un référentiel de compétences - *Backlog (à relire)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
@@ -573,7 +564,13 @@
 
 ### ✨ Epic [#1888](https://github.com/avenirs-esr/AVENIRS-Project/issues/1888): [EPIC][V3] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 3 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1889](https://github.com/avenirs-esr/AVENIRS-Project/issues/1889): [EPIC][V3] Edition et partage de synthèses
 
@@ -853,9 +850,6 @@
 - [#1258](https://github.com/avenirs-esr/AVENIRS-Project/issues/1258): Supprimer une trace d'un kit depuis le détail d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1302](https://github.com/avenirs-esr/AVENIRS-Project/issues/1302): Supprimer la valorisation d’un élément (PDV) dans un kit - *Annulée* (OPEN)
 - [#1306](https://github.com/avenirs-esr/AVENIRS-Project/issues/1306): Valoriser un élément textuel (PDV) dans un kit - *Annulée* (OPEN)
-- [#1323](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323): Ajouter un élément à la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1324](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324): Supprimer un élément de la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1325](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325): Exporter la carte mentale - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1326](https://github.com/avenirs-esr/AVENIRS-Project/issues/1326): Page aide - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1328](https://github.com/avenirs-esr/AVENIRS-Project/issues/1328): Ajouter une activité à mon agenda COFOLIO - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1329](https://github.com/avenirs-esr/AVENIRS-Project/issues/1329): Ajouter une activité à mon agenda personnel - *Backlog à réaliser  (à rédiger)* (OPEN)
