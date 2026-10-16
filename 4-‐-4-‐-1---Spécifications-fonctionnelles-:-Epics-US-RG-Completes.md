@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 15/10/2026 à 05:24:48*
+*Généré automatiquement le 16/10/2026 à 05:17:06*
 
 ## 📈 Statistiques
 
@@ -2175,7 +2175,7 @@
     - Au clic sur "Associer les traces sélectionnées (${nombre de traces sélectionnées})", un message s'affiche : "Êtes-vous certain(e) de vouloir associer ces traces ? ${liste des traces sélectionnées}"
     - Lors de la confirmation, les traces sélectionnées sont associées à la formation déclarée
     - Lors de la confirmation, un toaster affiche le message : "Vous avez associé ${nombre de traces sélectionnées} traces à votre formation déclarée"
-- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton "Associer..." donne accès aux types d'éléments pouvant être associés à la formation déclarée
     - Au clic sur "Associer une expérience déclarée", une modale s'ouvre permettant à l'apprenant de sélectionner les expériences déclarées à associer
