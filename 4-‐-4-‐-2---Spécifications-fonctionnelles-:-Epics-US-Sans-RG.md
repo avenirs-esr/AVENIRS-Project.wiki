@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 15/10/2026 à 05:25:46*
+*Généré automatiquement le 16/10/2026 à 05:17:56*
 
 ## 📈 Statistiques
 
@@ -496,7 +496,7 @@
 #### ⚡️ User Stories
 
 - [#642](https://github.com/avenirs-esr/AVENIRS-Project/issues/642): Associer une trace à une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
-- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#643](https://github.com/avenirs-esr/AVENIRS-Project/issues/643): Associer une expérience déclarée à une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
 
 ### ✨ Epic [#1873](https://github.com/avenirs-esr/AVENIRS-Project/issues/1873): [EPIC][V1] Gestion des traces et des documents
 
