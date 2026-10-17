@@ -663,27 +663,16 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Consulter le chemin d'accès lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/401) | Sprint 3 | 🏁 |  |
 | Apprenant | [Consulter le détail d'un élément de "Qui je suis" ](https://github.com/avenirs-esr/AVENIRS-Project/issues/734) | Sprint 7 | ✅ |  |
 | Apprenant | [Consulter le détail d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/543) | Sprint 6 | ✅ |  |
-| Apprenant | [Consulter le détail d’une fiche futur possible "métier"](https://github.com/avenirs-esr/AVENIRS-Project/issues/921) | Sprint 20 | 📝 |  |
 | Apprenant | [Consulter le détail d'une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/838) | Sprint 8 | ✅ |  |
 | Apprenant | [Consulter ma bio récapitulative dans "Me connaitre"](https://github.com/avenirs-esr/AVENIRS-Project/issues/556) | Sprint 9 | ✅ |  |
 | Apprenant | [Consulter une catégorie fixe de "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/746) | Sprint 7 | ✅ |  |
 | Apprenant | [Filtrer mes fiches futurs possibles](https://github.com/avenirs-esr/AVENIRS-Project/issues/891) | Sprint 20 | 📝 |  |
 | Apprenant | [M'auto-positionner lors de l'ajout d'une compétence complémentaire](https://github.com/avenirs-esr/AVENIRS-Project/issues/392) | Sprint 3 | ✅ |  |
 | Apprenant | [Modifier la période d'affichage de la frise chronologique synthèse de mon parcours](https://github.com/avenirs-esr/AVENIRS-Project/issues/243) | — | 📝 |  |
-| Apprenant | [Modifier le détail d’une fiche futur possible TEST US GLOBALE](https://github.com/avenirs-esr/AVENIRS-Project/issues/950) | Sprint 20 | 📝 |  |
 | Apprenant | [Modifier le détail de "Mes réflexions" dans une fiche futur possible](https://github.com/avenirs-esr/AVENIRS-Project/issues/954) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "autre"](https://github.com/avenirs-esr/AVENIRS-Project/issues/971) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "césure"](https://github.com/avenirs-esr/AVENIRS-Project/issues/969) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "engagement associatif"](https://github.com/avenirs-esr/AVENIRS-Project/issues/968) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "formation"](https://github.com/avenirs-esr/AVENIRS-Project/issues/965) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "mobilité internationale"](https://github.com/avenirs-esr/AVENIRS-Project/issues/966) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "réorientation"](https://github.com/avenirs-esr/AVENIRS-Project/issues/970) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "service civique / VIE / VIA"](https://github.com/avenirs-esr/AVENIRS-Project/issues/967) | Sprint 20 | 📝 |  |
-| Apprenant | [Modifier le détail de ma "Collectes d’informations" dans une fiche futur possible "métier"](https://github.com/avenirs-esr/AVENIRS-Project/issues/953) | Sprint 20 | 📝 |  |
 | Apprenant | [Modifier le détails d'un élément d'une catégorie de la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/729) | Sprint 7 | ✅ |  |
 | Apprenant | [Modifier ma bio dans la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/726) | Sprint 9 | ✅ |  |
 | Apprenant | [Modifier ma formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/632) | Sprint 8 | ✅ |  |
-| Apprenant | [Naviguer entre les fiches futur possible via le menu latéral](https://github.com/avenirs-esr/AVENIRS-Project/issues/933) | Sprint 20 | 📝 |  |
 | Apprenant | [Naviguer sur la page "Bâtir mon projet"](https://github.com/avenirs-esr/AVENIRS-Project/issues/389) | Sprint 3 | ✅ |  |
 | Apprenant | [Naviguer sur la page "Mon parcours"](https://github.com/avenirs-esr/AVENIRS-Project/issues/388) | Sprint 3 | ✅ |  |
 | Apprenant | [Naviguer sur la page « Explorer mes futurs »](https://github.com/avenirs-esr/AVENIRS-Project/issues/889) | — | 📝 |  |
@@ -693,6 +682,8 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Supprimer une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/860) | Sprint 8 | ✅ |  |
 | Apprenant | [Supprimer une/des fiche(s) futur possible depuis la liste exhaustive des fiches](https://github.com/avenirs-esr/AVENIRS-Project/issues/899) | Sprint 20 | 📝 |  |
 | Apprenant | [Supprimer une/des fiche(s) futur possible depuis sa page de détail](https://github.com/avenirs-esr/AVENIRS-Project/issues/1012) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/933) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/950) | Sprint 20 | 📝 |  |
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
