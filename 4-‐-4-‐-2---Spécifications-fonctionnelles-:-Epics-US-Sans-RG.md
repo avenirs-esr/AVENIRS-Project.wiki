@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 16/10/2026 à 05:17:56*
+*Généré automatiquement le 17/10/2026 à 05:12:52*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 470
-- **linkedUserStories:** 306
+- **totalUserStories:** 461
+- **linkedUserStories:** 297
 - **orphanUserStories:** 164
 
 ## 🚀 Epics et User Stories
@@ -241,7 +241,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 52 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -276,18 +276,9 @@
 - [#892](https://github.com/avenirs-esr/AVENIRS-Project/issues/892): Rechercher une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 - [#893](https://github.com/avenirs-esr/AVENIRS-Project/issues/893): Ajouter une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 - [#899](https://github.com/avenirs-esr/AVENIRS-Project/issues/899): Supprimer une/des fiche(s) futur possible depuis la liste exhaustive des fiches - *À Refiner (à corriger)* (OPEN)
-- [#921](https://github.com/avenirs-esr/AVENIRS-Project/issues/921): Consulter le détail d’une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
-- [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): Naviguer entre les fiches futur possible via le menu latéral - *À Refiner (à corriger)* (OPEN)
-- [#950](https://github.com/avenirs-esr/AVENIRS-Project/issues/950): Modifier le détail d’une fiche futur possible TEST US GLOBALE - *À Refiner (à corriger)* (OPEN)
-- [#953](https://github.com/avenirs-esr/AVENIRS-Project/issues/953): Modifier le détail de ma "Collectes d’informations" dans une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
+- [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): xxxx - *À Refiner (à corriger)* (OPEN)
+- [#950](https://github.com/avenirs-esr/AVENIRS-Project/issues/950): xxxx - *À Refiner (à corriger)* (OPEN)
 - [#954](https://github.com/avenirs-esr/AVENIRS-Project/issues/954): Modifier le détail de "Mes réflexions" dans une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-- [#965](https://github.com/avenirs-esr/AVENIRS-Project/issues/965): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "formation" - *À Refiner (à corriger)* (OPEN)
-- [#966](https://github.com/avenirs-esr/AVENIRS-Project/issues/966): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "mobilité internationale" - *À Refiner (à corriger)* (OPEN)
-- [#967](https://github.com/avenirs-esr/AVENIRS-Project/issues/967): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "service civique / VIE / VIA" - *À Refiner (à corriger)* (OPEN)
-- [#968](https://github.com/avenirs-esr/AVENIRS-Project/issues/968): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "engagement associatif" - *À Refiner (à corriger)* (OPEN)
-- [#969](https://github.com/avenirs-esr/AVENIRS-Project/issues/969): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "césure" - *À Refiner (à corriger)* (OPEN)
-- [#970](https://github.com/avenirs-esr/AVENIRS-Project/issues/970): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "réorientation" - *À Refiner (à corriger)* (OPEN)
-- [#971](https://github.com/avenirs-esr/AVENIRS-Project/issues/971): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "autre" - *À Refiner (à corriger)* (OPEN)
 - [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): Ajouter une rubrique dans une fiche futur possible "formation" - *À Refiner (à corriger)* (OPEN)
 - [#983](https://github.com/avenirs-esr/AVENIRS-Project/issues/983): Ajouter une rubrique dans une fiche futur possible "mobilité internationale" - *À Refiner (à corriger)* (OPEN)
 - [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): Ajouter une rubrique dans une fiche futur possible "service civique / VIE / VIA" - *À Refiner (à corriger)* (OPEN)
