@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 16/10/2026 à 05:17:06*
+*Généré automatiquement le 17/10/2026 à 05:12:03*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 470
-- **linkedUserStories:** 306
+- **totalUserStories:** 461
+- **linkedUserStories:** 297
 - **orphanUserStories:** 164
 
 ## 🚀 Epics et User Stories
@@ -935,7 +935,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 52 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1105,21 +1105,7 @@
     - Au clic sur "Confirmer", les fiches sélectionnées sont définitivement supprimées et les associations liées aux fiches supprimées sont également supprimées.
     - Après la suppression d’une seule fiche, un message de confirmation s’affiche indiquant :
     - Après la suppression de plusieurs fiches, un message de confirmation s’affiche indiquant :
-- [#921](https://github.com/avenirs-esr/AVENIRS-Project/issues/921): Consulter le détail d’une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur une fiche métier, la page de détail de la fiche s’ouvre dans l’espace principal.
-    - La fiche métier sélectionnée est visuellement identifiée dans le volet latéral listant les autres fiches.
-    - Le titre de la fiche métier est affiché en haut de la page.
-    - Les dates de création et de dernière modification de la fiche sont affichées.
-    - Les rubriques de base de la fiche métier sont affichées :
-    - Les rubriques supplémentaires ajoutées par l’apprenant sont également visibles.
-    - Les informations sont affichées en lecture seule.
-    - Les contenus renseignés dans les champs de réflexion sont affichés en lecture seule.
-    - Les zones de texte affichent les contenus saisis lors des modifications précédentes.
-    - Les éléments associés à la fiche métier sont affichés.
-    - Si aucune association n’existe, un message d’état vide est affiché : "Vous n'avez aucun élément associé à votre fiche "futur possible".
-    - Chaque association permet un accès au détail de l’élément associé.
-- [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): Naviguer entre les fiches futur possible via le menu latéral - *À Refiner (à corriger)* (OPEN)
+- [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le menu latéral affiche le titre "Toutes mes fiches futur possible (n)", où n correspond au nombre total de fiches existantes.
     - Chaque fiche est affichée sous forme d’une card cliquable avec son intitulé et son type de fiche.
@@ -1130,7 +1116,7 @@
     - La navigation entre les fiches ne provoque pas de rechargement complet de la page.
     - Les fiches sont rangées par date de dernière modification, de la plus récente à la plus ancienne.
     - En cas d’égalité, un tri alphabétique par intitulé est appliqué.
-- [#950](https://github.com/avenirs-esr/AVENIRS-Project/issues/950): Modifier le détail d’une fiche futur possible TEST US GLOBALE - *À Refiner (à corriger)* (OPEN)
+- [#950](https://github.com/avenirs-esr/AVENIRS-Project/issues/950): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "Modifier", la fiche passe en mode édition.
     - L’interface indique visuellement que la modification est en cours avec le bouton "modification en cours".
@@ -1146,20 +1132,6 @@
     - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
     - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
     - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#953](https://github.com/avenirs-esr/AVENIRS-Project/issues/953): Modifier le détail de ma "Collectes d’informations" dans une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’accès au mode modification est possible depuis l’action "Modifier".
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours avec le libellé "Modification en cours".
-    - L’apprenant peut modifier les champs suivants :
-    - Les rubriques additionnelles disponibles dans une fiche "futur possible" métier sont :
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche indiquant : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche.
-    - Le message affiché est : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
 - [#954](https://github.com/avenirs-esr/AVENIRS-Project/issues/954): Modifier le détail de "Mes réflexions" dans une fiche futur possible - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Au clic sur "Modifier", la fiche passe en mode édition.
@@ -1168,113 +1140,6 @@
     - Les champs suivants deviennent éditables en mode modification :
     - Les contenus existants sont affichés et peuvent être modifiés.
     - Les règles de saisie définies pour chaque champ (formats, limites de caractères) continuent de s’appliquer en mode modification (= 2000 caractères espaces inclus)
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#965](https://github.com/avenirs-esr/AVENIRS-Project/issues/965): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "formation" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’accès au mode modification est possible depuis l’action "Modifier".
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours avec le libellé "Modification en cours".
-    - L’apprenant peut modifier les champs suivants :
-    - Les rubriques additionnelles disponibles dans une fiche "futur possible" formation sont :
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche indiquant : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche.
-    - Le message affiché est : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#966](https://github.com/avenirs-esr/AVENIRS-Project/issues/966): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "mobilité internationale" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’accès au mode modification est possible depuis l’action "Modifier".
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours avec le libellé "Modification en cours".
-    - L’apprenant peut modifier les champs suivants :
-    - Les rubriques additionnelles disponibles dans une fiche "futur possible" mobilité internationale sont :
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche indiquant : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche.
-    - Le message affiché est : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#967](https://github.com/avenirs-esr/AVENIRS-Project/issues/967): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "service civique / VIE / VIA" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’accès au mode modification est possible depuis l’action "Modifier".
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours avec le libellé "Modification en cours".
-    - L’apprenant peut modifier les champs suivants :
-    - Les rubriques additionnelles disponibles dans une fiche "futur possible" service civique / VIE / VIA sont :
-    - Chaque rubrique existante devient éditable en mode modification.
-    - Les modifications portent uniquement sur le contenu des rubriques et non sur leur structure.
-    - Les rubriques non modifiées conservent leur contenu initial.
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche indiquant : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche.
-    - Le message affiché est : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#968](https://github.com/avenirs-esr/AVENIRS-Project/issues/968): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "engagement associatif" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours (ex : libellé *"modification en cours"*).
-    - L’apprenant peut modifier :
-    - Les règles de saisie définies pour chaque champ (formats, limites de caractères) continuent de s’appliquer en mode modification.
-    - Les rubriques additionnelles disponibles incluent :
-    - Chaque rubrique existante devient éditable en mode modification.
-    - Les modifications portent uniquement sur le contenu des rubriques et non sur leur structure.
-    - Les rubriques non modifiées conservent leur contenu initial.
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#969](https://github.com/avenirs-esr/AVENIRS-Project/issues/969): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "césure" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours (ex : libellé *"modification en cours"*).
-    - L’apprenant peut modifier :
-    - Les règles de saisie définies pour chaque champ (formats, limites de caractères) continuent de s’appliquer en mode modification.
-    - Les rubriques additionnelles disponibles incluent :
-    - Chaque rubrique existante devient éditable en mode modification.
-    - Les modifications portent uniquement sur le contenu des rubriques et non sur leur structure.
-    - Les rubriques non modifiées conservent leur contenu initial.
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#970](https://github.com/avenirs-esr/AVENIRS-Project/issues/970): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "réorientation" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours (ex : libellé *"modification en cours"*).
-    - L’apprenant peut modifier :
-    - Les règles de saisie définies pour chaque champ (formats, limites de caractères) continuent de s’appliquer en mode modification.
-    - Les rubriques additionnelles disponibles incluent :
-    - Chaque rubrique existante devient éditable en mode modification.
-    - Les modifications portent uniquement sur le contenu des rubriques et non sur leur structure.
-    - Les rubriques non modifiées conservent leur contenu initial.
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#971](https://github.com/avenirs-esr/AVENIRS-Project/issues/971): Modifier le détail de ma "Collecte d’informations" dans une fiche futur possible "autre" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours (ex : libellé *"modification en cours"*).
-    - Les règles de saisie définies pour chaque champ continuent de s’appliquer en mode modification.
-    - Toutes les rubriques ajoutées sont éditables.
-    - Les modifications portent uniquement sur le contenu des rubriques et non sur leur structure.
-    - Les rubriques non modifiées conservent leur contenu initial.
     - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
     - La date de dernière modification de la fiche est mise à jour automatiquement.
     - Un message de confirmation s’affiche : "Vos modifications ont été enregistrées".
@@ -1478,22 +1343,28 @@
 
 - [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'appréciation d'une activité - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Une modalité "Appréciation de l'activité" permet de sélectionner "Oui" ou "Non"
-    - Lorsque "Oui" est sélectionné, les options permettant de paramétrer l'appréciation sont affichées
-    - Lorsque "Non" est sélectionné, aucune appréciation n'est attendue lors de la réalisation de l'activité
+    - Une modalité "Évaluation de l'activité" permet de sélectionner "Oui" ou "Non"
+    - Lorsque "Oui" est sélectionné, les options permettant de paramétrer l'évaluation sont affichées
+    - Lorsque "Non" est sélectionné, aucune évaluation n'est attendue lors de la réalisation de l'activité
+    - En l'absence d'évaluation, la finalisation de l'activité reste définie dans l'US #1062
+    - Les options disponibles sont "Commentaire", "Note" et "Validation"
+    - Au moins une option doit être sélectionnée lorsque l'évaluation est activée
+    - Les options "Note" et "Validation" sont mutuellement exclusives
+    - L'option "Commentaire" peut être sélectionnée seule ou avec l'une des deux autres options
+    - Lorsque seul "Commentaire" est sélectionné, le retour final correspond à une appréciation qualitative seule
+    - Lorsque "Note" est sélectionnée, le retour final correspond à une évaluation avec note
+    - Lorsque "Validation" est sélectionnée, le retour final correspond à une évaluation avec validation
     - Une option "Commentaire" peut être sélectionnée
-    - Lorsque cette option est sélectionnée, un champ "Commentaire" est proposé au STAFF lors de la rédaction de l'appréciation #2527
-    - Les règles de saisie du commentaire sont définies dans l'US #2527
-    - Une option "Évaluation simple" peut être sélectionnée
+    - Lorsque cette option est sélectionnée, un champ "Commentaire" est proposé au STAFF lors de la rédaction de l'évaluation #2527
+    - Lorsque le commentaire est le seul élément sélectionné, sa saisie est obligatoire
+    - Une option "Note" peut être sélectionnée
     - Lorsque cette option est sélectionnée, le STAFF définit le barème maximal de l'évaluation
     - Le barème maximal est renseigné dans un champ libre au format numérique
-    - Le renseignement du barème maximal est obligatoire lorsque l'option "Évaluation simple" est sélectionnée
-    - Le barème maximal reste modifiable tant qu'aucun apprenant n'est inscrit à l'activité
-    - Dès qu'au moins un apprenant est inscrit à l'activité, le barème maximal n'est plus modifiable
-    - Les règles de saisie et de validation de la note sont définies dans l'US #2527
-    - Au moins une des options "Commentaire" ou "Évaluation simple" doit être sélectionnée
-    - Les deux options peuvent être sélectionnées simultanément
+    - Le renseignement du barème maximal est obligatoire lorsque l'option "Note" est sélectionnée
+    - Une option "Validation" peut être sélectionnée
+    - Lorsque cette option est sélectionnée, le résultat attendu est "Validé" ou "Non validé"
     - Le paramétrage enregistré est restitué lors de la consultation ou de la modification de l'activité
+    - Le paramétrage détermine les champs proposés lors de l'évaluation de chaque apprenant conformément à l'US #2527
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
