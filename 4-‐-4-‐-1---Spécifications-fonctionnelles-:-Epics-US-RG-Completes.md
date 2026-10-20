@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 19/10/2026 à 05:28:52*
+*Généré automatiquement le 20/10/2026 à 05:31:37*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 461
-- **linkedUserStories:** 297
+- **totalUserStories:** 454
+- **linkedUserStories:** 290
 - **orphanUserStories:** 164
 
 ## 🚀 Epics et User Stories
@@ -457,7 +457,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 69 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 62 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -516,34 +516,10 @@
     - le statut est "inscrit" à une activité s'il s'est inscrit à l'activité #979
     - le statut est "en cours" s'il commencé à rédiger une prise de recul #981
     - le statut est "terminé" s'il a choisit de "terminer" son activité #1062
-- [#961](https://github.com/avenirs-esr/AVENIRS-Project/issues/961): Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les sous-activités sont listées dans le menu latéral du détail de l’activité.
-    - Au clic sur une sous-activité, son détail s’affiche dans l’espace principal.
-    - Le détail d’une sous-activité affiche :
-    - Le statut de la sous-activité est affiché de manière visible sur la page.
-    - Le menu latéral permet d’accéder :
-    - La navigation ne provoque pas de rechargement complet de la page.
-    - Le menu latéral est collapsable sur la page de détail de l’activité et des sous-activités.
 - [#963](https://github.com/avenirs-esr/AVENIRS-Project/issues/963): Télécharger mon activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#964](https://github.com/avenirs-esr/AVENIRS-Project/issues/964): Consulter toutes les activités disponibles dans "Construire mon projet de vie" - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
     - les activités sont classées par ordre antéchronologique, en fonction de leur date de dernière modification par les services SUIO et l'établissement.
-- [#972](https://github.com/avenirs-esr/AVENIRS-Project/issues/972): Naviguer à l'intérieur de mon activité via le menu latéral - *Annulée* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’entrée correspondant à la section active est visuellement mise en évidence dans le menu latéral.
-    - Le changement de section met à jour l’état actif du menu latéral.
-    - Par défaut, lors de l'entrée dans l'activité, la page active est le détail de l'activité
-    - Le menu latéral est, par défaut, affiché ouvert.
-    - Le menu latéral peut être replié et l'utilisateur ne verra plus que l'icône du menu latéral.
-    - Le menu latéral liste les sous-sections disponibles de l’activité en fonction de sa structure.
-    - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
-    - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
-    - Le menu latéral liste les sous-sections disponibles dans la  section "prise de recul" en fonction de son paramétrage
-    - Au clic sur une entrée sous-section, la sous-section correspondante s’affiche dans l’espace principal.
-    - La navigation entre les sous-sections ne provoque pas de rechargement complet de la page.
-- [#974](https://github.com/avenirs-esr/AVENIRS-Project/issues/974): Gérer une sous activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-- [#977](https://github.com/avenirs-esr/AVENIRS-Project/issues/977): Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#978](https://github.com/avenirs-esr/AVENIRS-Project/issues/978): Modifier les dates de début et fin d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - La date de début et la date de fin deviennent modifiables.
@@ -581,25 +557,6 @@
     - Au clic sur "Annuler", aucune action n'est effectuée et l'apprenant reste sur la page de détail.
     - Au clic sur "Confirmer", un message s'affiche : "Vous avez été désinscrit.e avec succès." L'apprenant reste sur la page de présentation de l'activité . Le bouton "Me désinscrire" se transforme en "M'inscrire" et le bouton "Accéder à mon activité" n'est plus disponible.
 - [#1018](https://github.com/avenirs-esr/AVENIRS-Project/issues/1018): Ajouter une activité à ma bibliothèque d’activités dans "Construire mon projet de vie" - *N/A* (OPEN)
-- [#1022](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022): Marquer une sous-activité comme terminée - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une case à cocher intitulée "Sous-activité terminée" est affichée sur la page de détail de la sous-activité.
-    - Au clic sur la case "Sous-activité terminée", la sous-activité passe à l’état "Terminée".
-    - Si la sous-activité contient des actions, toutes les actions associées sont automatiquement cochées comme réalisées.
-    - Si la sous-activité ne contient aucune action, seule la sous-activité est marquée comme terminée.
-    - Le statut de la sous-activité est mis à jour visuellement sur la page de détail.
-    - Le statut est également mis à jour dans le menu latéral de l’activité.
-- [#1023](https://github.com/avenirs-esr/AVENIRS-Project/issues/1023): Modifier les dates de début et fin d'une sous-activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les champs "Début" et "Fin" sont visibles en haut de la page de la sous-activité.
-    - Un bouton "Modifier" est associé aux dates de la sous-activité.
-    - Au clic sur "Modifier", une fenêtre modale s’ouvre permettant de saisir une période de réalisation personnelle.
-    - La date de début et la date de fin sont saisies via des champs de type calendrier.
-    - La date de fin ne peut pas être antérieure à la date de début.
-    - Au clic sur "Confirmer", les dates saisies sont enregistrées et affichées dans le détail de la sous-activité.
-    - Au clic sur "Annuler", la fenêtre modale se ferme sans modification des dates existantes.
-    - Les dates mises à jour sont affichées immédiatement dans la page de détail de la sous-activité.
-    - La modification des dates n’altère pas le statut de la sous-activité (en cours ou terminée). **A CHANGER S'IL n'y a plus de statut dans les sous-activités**
 - [#1027](https://github.com/avenirs-esr/AVENIRS-Project/issues/1027): Consulter la page de présentation d'une activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1038](https://github.com/avenirs-esr/AVENIRS-Project/issues/1038): Ajouter une activité à son agenda cofolio lors de l'inscription à l'activité - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1039](https://github.com/avenirs-esr/AVENIRS-Project/issues/1039): Naviguer d'une activité à une autre depuis la page de présentation d'une activité dans "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -667,24 +624,6 @@
     - Par défaut la thématique présente est "Transverse"
     - Les thématiques disponibles sont : Me connaître, Explorer mes futurs, Mes formations, Mes expériences, Mes trajectoires, CV, Transverses
     - Une seule thématique peut être sélectionnée par activité
-- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - La section "Déroulé de l'activité" est affichée dans le formulaire de création ou de modification
-    - Le déroulé est présenté sous forme d’une liste d’éléments ordonnés
-    - Une action "Ajouter une étape" est disponible dans la section
-    - Chaque élément correspond à un champ texte libre
-    - Chaque élément est limité à 200 caractères maximum (espaces inclus)
-    - Le nombre d’éléments est compris entre 2 et 10 maximum
-    - Si la limite de caractères est dépassée, un message d’erreur est affiché et l’enregistrement est bloqué
-    - Chaque élément est éditable individuellement
-    - L’administrateur peut réorganiser les éléments via une action de déplacement
-    - La suppression d’un élément est possible tant que le minimum de 2 éléments est respecté
-    - Chaque étape correspond à une sous-activité distincte
-    - L’intitulé de la sous-activité reprend le texte de l’étape définie par l’administrateur
-    - L’ordre des sous-activités respecte l’ordre défini dans le déroulé
-    - Au clic sur l’action d’enregistrement, le déroulé est sauvegardé avec le reste des informations de l’activité
-    - Les éléments sont affichés côté apprenant dans l’ordre défini
-    - Les sous-activités générées sont visibles dans le détail de l’activité
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une section intitulée "Documents et liens utiles" est affichée dans le formulaire de création ou d’édition d’une activité nationale
