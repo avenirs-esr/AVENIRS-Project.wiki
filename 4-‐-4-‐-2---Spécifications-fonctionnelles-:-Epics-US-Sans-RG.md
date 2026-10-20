@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 19/10/2026 à 05:29:50*
+*Généré automatiquement le 20/10/2026 à 05:32:29*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 461
-- **linkedUserStories:** 297
+- **totalUserStories:** 454
+- **linkedUserStories:** 290
 - **orphanUserStories:** 164
 
 ## 🚀 Epics et User Stories
@@ -161,7 +161,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 69 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 62 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -184,19 +184,13 @@
 - [#958](https://github.com/avenirs-esr/AVENIRS-Project/issues/958): Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#959](https://github.com/avenirs-esr/AVENIRS-Project/issues/959): Consulter la liste exhaustive de "Toutes les activités disponibles" dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#960](https://github.com/avenirs-esr/AVENIRS-Project/issues/960): Consulter le détail d'une activité  - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#961](https://github.com/avenirs-esr/AVENIRS-Project/issues/961): Consulter le détail d'une sous activité dans "Mes activités" de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#963](https://github.com/avenirs-esr/AVENIRS-Project/issues/963): Télécharger mon activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#964](https://github.com/avenirs-esr/AVENIRS-Project/issues/964): Consulter toutes les activités disponibles dans "Construire mon projet de vie" - *Annulée* (OPEN)
-- [#972](https://github.com/avenirs-esr/AVENIRS-Project/issues/972): Naviguer à l'intérieur de mon activité via le menu latéral - *Annulée* (OPEN)
-- [#974](https://github.com/avenirs-esr/AVENIRS-Project/issues/974): Gérer une sous activité dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
-- [#977](https://github.com/avenirs-esr/AVENIRS-Project/issues/977): Modifier une sous activité de "Mes activités" dans "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#978](https://github.com/avenirs-esr/AVENIRS-Project/issues/978): Modifier les dates de début et fin d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#980](https://github.com/avenirs-esr/AVENIRS-Project/issues/980): Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#981](https://github.com/avenirs-esr/AVENIRS-Project/issues/981): Renseigner ma prise de recul de mon activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#973](https://github.com/avenirs-esr/AVENIRS-Project/issues/973): Se désinscrire d'une activité dans "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1018](https://github.com/avenirs-esr/AVENIRS-Project/issues/1018): Ajouter une activité à ma bibliothèque d’activités dans "Construire mon projet de vie" - *N/A* (OPEN)
-- [#1022](https://github.com/avenirs-esr/AVENIRS-Project/issues/1022): Marquer une sous-activité comme terminée - *À Refiner (à corriger)* (OPEN)
-- [#1023](https://github.com/avenirs-esr/AVENIRS-Project/issues/1023): Modifier les dates de début et fin d'une sous-activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (OPEN)
 - [#1027](https://github.com/avenirs-esr/AVENIRS-Project/issues/1027): Consulter la page de présentation d'une activité - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1038](https://github.com/avenirs-esr/AVENIRS-Project/issues/1038): Ajouter une activité à son agenda cofolio lors de l'inscription à l'activité - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1039](https://github.com/avenirs-esr/AVENIRS-Project/issues/1039): Naviguer d'une activité à une autre depuis la page de présentation d'une activité dans "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (OPEN)
@@ -208,7 +202,6 @@
 - [#1101](https://github.com/avenirs-esr/AVENIRS-Project/issues/1101): Supprimer une ou plusieurs association(s) depuis le détail d'une activité de "Construire mon projet de vie" - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#1145](https://github.com/avenirs-esr/AVENIRS-Project/issues/1145): Renseigner le titre d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1146](https://github.com/avenirs-esr/AVENIRS-Project/issues/1146): Affecter une activité nationale à une thématique - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
-- [#1147](https://github.com/avenirs-esr/AVENIRS-Project/issues/1147): Renseigner le déroulé d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1149](https://github.com/avenirs-esr/AVENIRS-Project/issues/1149): Ajouter des documents et ressources pour l'apprenant à une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1151](https://github.com/avenirs-esr/AVENIRS-Project/issues/1151): Renseigner le(s) "contexte(s) de réalisation conseillé(s)" d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1152](https://github.com/avenirs-esr/AVENIRS-Project/issues/1152): Renseigner un contact référent pour une activité nationale - *À Refiner (à corriger)* (OPEN)
