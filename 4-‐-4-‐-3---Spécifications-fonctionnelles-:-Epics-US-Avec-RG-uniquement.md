@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 21/10/2026 à 05:33:38*
+*Généré automatiquement le 22/10/2026 à 05:37:51*
 
 ## 📈 Statistiques
 
@@ -1141,7 +1141,7 @@
 
 #### ⚡️ User Stories
 
-- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'appréciation d'une activité - *Backlog (à relire)* (OPEN)
+- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'évaluation d'une activité - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une modalité "Évaluation de l'activité" permet de sélectionner "Oui" ou "Non"
     - Lorsque "Oui" est sélectionné, les options permettant de paramétrer l'évaluation sont affichées
