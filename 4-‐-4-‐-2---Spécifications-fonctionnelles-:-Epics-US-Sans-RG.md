@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 21/10/2026 à 05:32:46*
+*Généré automatiquement le 22/10/2026 à 05:36:57*
 
 ## 📈 Statistiques
 
@@ -318,7 +318,7 @@
 
 #### ⚡️ User Stories
 
-- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'appréciation d'une activité - *Backlog (à relire)* (OPEN)
+- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'évaluation d'une activité - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
