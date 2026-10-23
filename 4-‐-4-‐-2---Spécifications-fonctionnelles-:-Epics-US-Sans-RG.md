@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 22/10/2026 à 05:36:57*
+*Généré automatiquement le 23/10/2026 à 05:35:16*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 454
-- **linkedUserStories:** 290
-- **orphanUserStories:** 164
+- **totalUserStories:** 448
+- **linkedUserStories:** 286
+- **orphanUserStories:** 162
 
 ## 🚀 Epics et User Stories
 
@@ -234,7 +234,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 38 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -264,14 +264,10 @@
 - [#860](https://github.com/avenirs-esr/AVENIRS-Project/issues/860): Supprimer une formation déclarée - *Backlog (à relire)* (CLOSED)
 - [#876](https://github.com/avenirs-esr/AVENIRS-Project/issues/876): [EVOL#730]Prendre en compte tous les éléments d'une catégorie lors d'une suppression groupée depuis la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#889](https://github.com/avenirs-esr/AVENIRS-Project/issues/889): Naviguer sur la page « Explorer mes futurs » - *Backlog (à relire)* (OPEN)
-- [#890](https://github.com/avenirs-esr/AVENIRS-Project/issues/890): Consulter la liste exhaustive de mes fiches futur possible - *À Refiner (à corriger)* (OPEN)
 - [#891](https://github.com/avenirs-esr/AVENIRS-Project/issues/891): Filtrer mes fiches futurs possibles - *À Refiner (à corriger)* (OPEN)
 - [#892](https://github.com/avenirs-esr/AVENIRS-Project/issues/892): Rechercher une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 - [#893](https://github.com/avenirs-esr/AVENIRS-Project/issues/893): Ajouter une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-- [#899](https://github.com/avenirs-esr/AVENIRS-Project/issues/899): Supprimer une/des fiche(s) futur possible depuis la liste exhaustive des fiches - *À Refiner (à corriger)* (OPEN)
 - [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): xxxx - *À Refiner (à corriger)* (OPEN)
-- [#950](https://github.com/avenirs-esr/AVENIRS-Project/issues/950): xxxx - *À Refiner (à corriger)* (OPEN)
-- [#954](https://github.com/avenirs-esr/AVENIRS-Project/issues/954): Modifier le détail de "Mes réflexions" dans une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 - [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): Ajouter une rubrique dans une fiche futur possible "formation" - *À Refiner (à corriger)* (OPEN)
 - [#983](https://github.com/avenirs-esr/AVENIRS-Project/issues/983): Ajouter une rubrique dans une fiche futur possible "mobilité internationale" - *À Refiner (à corriger)* (OPEN)
 - [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): Ajouter une rubrique dans une fiche futur possible "service civique / VIE / VIA" - *À Refiner (à corriger)* (OPEN)
@@ -279,7 +275,6 @@
 - [#986](https://github.com/avenirs-esr/AVENIRS-Project/issues/986): Ajouter une rubrique dans une fiche futur possible "césure" - *À Refiner (à corriger)* (OPEN)
 - [#987](https://github.com/avenirs-esr/AVENIRS-Project/issues/987): Ajouter une rubrique dans une fiche futur possible "réorientation" - *À Refiner (à corriger)* (OPEN)
 - [#988](https://github.com/avenirs-esr/AVENIRS-Project/issues/988): Ajouter une rubrique dans une fiche "futur possible" "autre" - *À Refiner (à corriger)* (OPEN)
-- [#1012](https://github.com/avenirs-esr/AVENIRS-Project/issues/1012): Supprimer une/des fiche(s) futur possible depuis sa page de détail - *À Refiner (à corriger)* (OPEN)
 - [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
@@ -500,7 +495,11 @@
 
 ### ✨ Epic [#1876](https://github.com/avenirs-esr/AVENIRS-Project/issues/1876): [EPIC][V2] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#901](https://github.com/avenirs-esr/AVENIRS-Project/issues/901): Supprimer une/des rubrique(s) optionnelle(s) d’une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 
 ### ✨ Epic [#1877](https://github.com/avenirs-esr/AVENIRS-Project/issues/1877): [EPIC][V2] Edition et partage de synthèses
 
@@ -815,8 +814,6 @@
 - [#841](https://github.com/avenirs-esr/AVENIRS-Project/issues/841): Réaliser un PoC de Docs pour COFOLIO - *EPIC* (OPEN)
 - [#850](https://github.com/avenirs-esr/AVENIRS-Project/issues/850): Consulter la liste exhaustive de mes formations vérifiées - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (OPEN)
 - [#867](https://github.com/avenirs-esr/AVENIRS-Project/issues/867): Impossibilité de modifier son nom et prénom par l'apprenant - *Annulée* (OPEN)
-- [#900](https://github.com/avenirs-esr/AVENIRS-Project/issues/900): Ajouter une/des rubrique(s) dans une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
-- [#901](https://github.com/avenirs-esr/AVENIRS-Project/issues/901): Supprimer une/des rubrique(s) optionnelle(s) d’une fiche futur possible - *À Refiner (à corriger)* (OPEN)
 - [#1020](https://github.com/avenirs-esr/AVENIRS-Project/issues/1020): Consulter les traces et livrables d’une activité dans "Construire mon projet de vie" - *Annulée* (OPEN)
 - [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *Annulée* (OPEN)
 - [#561](https://github.com/avenirs-esr/AVENIRS-Project/issues/561): Renseigner Qui je suis : Mes valeurs - *Annulée* (OPEN)
