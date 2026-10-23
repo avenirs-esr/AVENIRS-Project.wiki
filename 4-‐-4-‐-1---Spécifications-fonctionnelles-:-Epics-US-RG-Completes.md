@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 22/10/2026 à 05:36:10*
+*Généré automatiquement le 23/10/2026 à 05:34:26*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 454
-- **linkedUserStories:** 290
-- **orphanUserStories:** 164
+- **totalUserStories:** 448
+- **linkedUserStories:** 286
+- **orphanUserStories:** 162
 
 ## 🚀 Epics et User Stories
 
@@ -874,7 +874,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 43 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 38 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -987,16 +987,6 @@
   - **🔍️ Règles de gestion:**
     - La page "Explorer mes futurs" s'ouvre dans l'espace principal sans perte de contexte de navigation
     - La navigation entre les sections ne provoque pas de rechargement complet de la page
-- [#890](https://github.com/avenirs-esr/AVENIRS-Project/issues/890): Consulter la liste exhaustive de mes fiches futur possible - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Par défaut, l’apprenant arrive sur la liste de l’ensemble de ses fiches "futur possible".
-    - Toutes les fiches créées par l’apprenant sont affichées, quel que soit leur type (formation, métier, mobilité géographique).
-    - Le titre de la section "Mes fiches futurs possibles" affiche le nombre total de fiches "futur possible" de l’apprenant sous la forme "Mes fiches futurs possibles (n)".
-    - Si un de ces éléments n’est pas renseigné, il ne s’affiche pas dans la card.
-    - Les fiches sont rangées par date de dernière modification, de la plus récente à la plus ancienne.
-    - L’apprenant peut choisir entre 4, 8 ou 12 fiches affichées par page.
-    - Par défaut, l’affichage est de 8 fiches par page.
-    - Si le nombre total de fiches dépasse le nombre sélectionné, celles-ci sont automatiquement réparties sur plusieurs pages.
 - [#891](https://github.com/avenirs-esr/AVENIRS-Project/issues/891): Filtrer mes fiches futurs possibles - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - L’apprenant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
@@ -1028,22 +1018,6 @@
     - Au clic sur "Annuler", une fenêtre de confirmation s’affiche avec le message : "Êtes-vous certain(e) de vouloir annuler l’ajout de votre fiche ?".
     - Au clic sur "Confirmer" dans cette fenêtre, la modale se ferme sans création de fiche.
     - Au clic sur "Annuler" dans cette fenêtre, l’apprenant revient à la modale d’ajout sans perte de saisie.
-- [#899](https://github.com/avenirs-esr/AVENIRS-Project/issues/899): Supprimer une/des fiche(s) futur possible depuis la liste exhaustive des fiches - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’action de suppression est accessible via le bouton "Plus d’actions".
-    - Le menu "Plus d’actions" contient l’option "Supprimer".
-    - Au clic sur "Supprimer", une fenêtre de sélection des fiches à supprimer s’affiche.
-    - Toutes les fiches "futur possible" de la bibliothèque sont listées sous forme de cards avec une case à cocher par fiche.
-    - L’apprenant peut sélectionner une ou plusieurs fiches simultanément.
-    - Le bouton d’action affiche dynamiquement le nombre de fiches sélectionnées :
-    - Si aucune fiche n’est sélectionnée, le bouton "Supprimer les fiches sélectionnées (n)" est désactivé.
-    - Au clic sur "Supprimer les fiches sélectionnées (n)", une fenêtre de confirmation s’affiche.
-    - Le message de confirmation affiché est :
-    - La liste des intitulés des fiches sélectionnées est affichée dans la fenêtre de confirmation.
-    - Au clic sur "Annuler", la fenêtre de confirmation se ferme et aucune modification n’est apportée.
-    - Au clic sur "Confirmer", les fiches sélectionnées sont définitivement supprimées et les associations liées aux fiches supprimées sont également supprimées.
-    - Après la suppression d’une seule fiche, un message de confirmation s’affiche indiquant :
-    - Après la suppression de plusieurs fiches, un message de confirmation s’affiche indiquant :
 - [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Le menu latéral affiche le titre "Toutes mes fiches futur possible (n)", où n correspond au nombre total de fiches existantes.
@@ -1055,36 +1029,6 @@
     - La navigation entre les fiches ne provoque pas de rechargement complet de la page.
     - Les fiches sont rangées par date de dernière modification, de la plus récente à la plus ancienne.
     - En cas d’égalité, un tri alphabétique par intitulé est appliqué.
-- [#950](https://github.com/avenirs-esr/AVENIRS-Project/issues/950): xxxx - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours avec le bouton "modification en cours".
-    - Les champs de la section "Ma collecte d'informations" deviennent éditables.
-    - Les contenus existants des rubriques sont affichés et peuvent être modifiés.
-    - Les sections "Mes réflexions" et "Mes associations" sont également modifiables.
-    - Pour modifier les contenus de "Mes réflexions" ou "Mes associations", l’apprenant doit naviguer vers l’onglet correspondant.
-    - Les règles de saisie définies pour chaque champ :
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche indiquant : "Vos modifications ont été enregistrées".
-    - L’apprenant revient en mode consultation sur la fiche mise à jour.
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
-- [#954](https://github.com/avenirs-esr/AVENIRS-Project/issues/954): Modifier le détail de "Mes réflexions" dans une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Au clic sur "Modifier", la fiche passe en mode édition.
-    - L’interface indique visuellement que la modification est en cours avec libellé "modification en cours".
-    - Pour modifier les contenus de "Mes réflexions", l’apprenant doit naviguer sur l’onglet "Mes réflexions".
-    - Les champs suivants deviennent éditables en mode modification :
-    - Les contenus existants sont affichés et peuvent être modifiés.
-    - Les règles de saisie définies pour chaque champ (formats, limites de caractères) continuent de s’appliquer en mode modification (= 2000 caractères espaces inclus)
-    - Au clic sur "Enregistrer les modifications", l’ensemble des changements est sauvegardé.
-    - La date de dernière modification de la fiche est mise à jour automatiquement.
-    - Un message de confirmation s’affiche : "Vos modifications ont été enregistrées".
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche : "Êtes-vous certain(e) de vouloir annuler la modification de votre fiche \"futur possible\" ?".
-    - Au clic sur "Annuler" dans la fenêtre de confirmation, la fenêtre se ferme et l’apprenant reste en mode modification.
-    - Au clic sur "Confirmer", les modifications non enregistrées sont abandonnées et la fiche revient à son dernier état sauvegardé.
 - [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): Ajouter une rubrique dans une fiche futur possible "formation" - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
@@ -1197,17 +1141,6 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#1012](https://github.com/avenirs-esr/AVENIRS-Project/issues/1012): Supprimer une/des fiche(s) futur possible depuis sa page de détail - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’action de suppression est accessible via le bouton "Gérer ma fiche".
-    - Le menu "Gérer ma fiche" contient l’option "Supprimer".
-    - L’option "Supprimer" est accessible quel que soit l’onglet actif de la fiche ("Ma collecte d’informations", "Mes réflexions", "Mes associations").
-    - Au clic sur "Supprimer", une fenêtre de confirmation s’affiche.
-    - Le message de confirmation affiché est :
-    - Le message précise que cette action entraînera la suppression des éventuelles associations liées à la fiche.
-    - Au clic sur "Annuler", la fenêtre de confirmation se ferme et aucune modification n’est apportée à la fiche.
-    - Au clic sur "Confirmer", la fiche est définitivement supprimée ainsi que l’ensemble de ses associations.
-    - Après la suppression, un message de confirmation s’affiche indiquant :
 - [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
@@ -2031,7 +1964,36 @@
 
 ### ✨ Epic [#1876](https://github.com/avenirs-esr/AVENIRS-Project/issues/1876): [EPIC][V2] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#901](https://github.com/avenirs-esr/AVENIRS-Project/issues/901): Supprimer une/des rubrique(s) optionnelle(s) d’une fiche futur possible - *À Refiner (à corriger)* (OPEN)
+  - **🔍️ Règles de gestion:**
+    - La suppression est disponible lors de la création de la fiche
+    - La suppression est disponible lors de la modification de la fiche via "Gérer ma fiche futur" puis "Modifier"
+    - Une action "Supprimer une rubrique" permet d'accéder à la suppression multiple
+    - Chaque rubrique supprimable dispose également d'une action permettant sa suppression unitaire
+    - Au clic sur "Supprimer" depuis une rubrique, une fenêtre de confirmation est affichée
+    - Le message affiché est "Êtes-vous certain(e) de vouloir supprimer la rubrique [Nom de la rubrique] ?"
+    - Au clic sur "Annuler", la fenêtre se ferme sans suppression
+    - Au clic sur "Confirmer", la rubrique et les informations qu'elle contient sont supprimées
+    - Au clic sur "Supprimer une rubrique", une fenêtre de sélection est affichée
+    - Seules les rubriques supprimables présentes dans la fiche sont proposées
+    - Chaque rubrique proposée dispose d'une case à cocher
+    - L'apprenant peut sélectionner une ou plusieurs rubriques
+    - L'action affiche "Supprimer les rubriques sélectionnées (n)"
+    - Lorsque aucune rubrique n'est sélectionnée, l'action de suppression est désactivée
+    - Au clic sur "Supprimer les rubriques sélectionnées (n)", une confirmation est demandée
+    - Les rubriques sélectionnées sont identifiables dans la confirmation
+    - Le message affiché est "Êtes-vous certain(e) de vouloir supprimer ce(s) rubrique(s) ?"
+    - Au clic sur "Annuler", aucune rubrique n'est supprimée
+    - Au clic sur "Confirmer", les rubriques sélectionnées et les informations qu'elles contiennent sont supprimées
+    - Les champs constituant la structure de base de "Ma collecte d'informations" sont définis dans l'US #953
+    - Seules les rubriques complémentaires pouvant être ajoutées conformément à l'US #900 peuvent être supprimées
+    - Une rubrique qui n'est pas supprimable n'est pas proposée dans la fenêtre de sélection et ne dispose pas d'action de suppression unitaire
+    - Après la suppression d'une rubrique, le message "La rubrique [Nom de la rubrique] a bien été supprimée" est affiché
+    - Après la suppression de plusieurs rubriques, le message "Les rubriques [Noms des rubriques] ont bien été supprimées" est affiché
 
 ### ✨ Epic [#1877](https://github.com/avenirs-esr/AVENIRS-Project/issues/1877): [EPIC][V2] Edition et partage de synthèses
 
@@ -2490,40 +2452,6 @@
     - les valeurs affichées pour "Nom" et "Prénom" correspondent aux données de référence de l'établissement (source SI)
     - l’action "Enregistrer" ne doit enregistrer aucune modification sur "Nom" et "Prénom"
     - l’impossibilité de modifier "Nom", "Prénom" et "Adresse établissement" ne bloque pas l’édition et l’enregistrement des champs autorisés
-- [#900](https://github.com/avenirs-esr/AVENIRS-Project/issues/900): Ajouter une/des rubrique(s) dans une fiche futur possible "métier" - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
-    - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
-    - Un bouton intitulé "Ajouter une rubrique" est présent en haut de l’onglet "Ma collecte d'informations".
-    - Un bouton intitulé "Ajouter une rubrique" est également présent en bas de l’onglet "Ma collecte d'informations".
-    - Au clic sur l’un ou l’autre bouton "Ajouter une rubrique", une fenêtre modale d’ajout de rubriques s’affiche.
-    - Les rubriques proposées sont affichées sous forme de liste à choix multiples.
-    - Les rubriques déjà présentes dans la fiche ne sont pas proposées dans la liste.
-    - Les rubriques disponibles pour une fiche "futur possible" métier sont :
-    - L’apprenant peut sélectionner une ou plusieurs rubriques simultanément.
-    - Au clic sur "Ajouter", les rubriques sélectionnées sont ajoutées à la fiche "futur possible".
-    - Les rubriques ajoutées apparaissent immédiatement dans l’onglet "Ma collecte d’informations".
-    - L'ajoute d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant
-    - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
-    - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#901](https://github.com/avenirs-esr/AVENIRS-Project/issues/901): Supprimer une/des rubrique(s) optionnelle(s) d’une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’action de suppression est accessible via le bouton "Supprimer une rubrique" situé en haut de page.
-    - Chaque rubrique dispose également d’une action de suppression unitaire accessible depuis la rubrique elle-même.
-    - Au clic sur "Supprimer" depuis une rubrique, une fenêtre de confirmation s’affiche.
-    - Le message de confirmation affiché est :
-    - Au clic sur "Annuler", la fenêtre se ferme sans suppression.
-    - Au clic sur "Confirmer", la rubrique est définitivement supprimée ainsi que l’ensemble des informations qu’elle contient.
-    - Au clic sur "Supprimer une rubrique", une fenêtre de sélection des rubriques s’affiche avec une case à cocher par rubrique.
-    - Seules les rubriques supprimables sont proposées à la sélection.
-    - L’apprenant peut sélectionner une ou plusieurs rubriques.
-    - Le bouton d’action affiche dynamiquement :
-    - Si aucune rubrique n’est sélectionnée, le bouton est désactivé.
-    - Au clic sur "Supprimer les rubriques sélectionnées (n)", une fenêtre de confirmation s’affiche avec le message :
-    - La liste des intitulés des rubriques sélectionnées est affichée.
-    - Les rubriques correspondant aux informations principales de la fiche ne sont pas supprimables. Elles incluent :
-    - Après la suppression d’une seule rubrique, un message de confirmation s’affiche indiquant :
-    - Après la suppression de plusieurs rubriques, un message de confirmation s’affiche indiquant :
 - [#1020](https://github.com/avenirs-esr/AVENIRS-Project/issues/1020): Consulter les traces et livrables d’une activité dans "Construire mon projet de vie" - *Annulée* (OPEN)
 - [#560](https://github.com/avenirs-esr/AVENIRS-Project/issues/560): Renseigner Qui je suis : Mes motivations - *Annulée* (OPEN)
   - **🔍️ Règles de gestion:**
