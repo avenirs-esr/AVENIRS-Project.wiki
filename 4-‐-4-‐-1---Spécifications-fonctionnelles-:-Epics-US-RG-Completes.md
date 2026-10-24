@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 23/10/2026 à 05:34:26*
+*Généré automatiquement le 24/10/2026 à 05:13:09*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 448
-- **linkedUserStories:** 286
+- **totalUserStories:** 443
+- **linkedUserStories:** 281
 - **orphanUserStories:** 162
 
 ## 🚀 Epics et User Stories
@@ -874,7 +874,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 38 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 34 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -987,49 +987,7 @@
   - **🔍️ Règles de gestion:**
     - La page "Explorer mes futurs" s'ouvre dans l'espace principal sans perte de contexte de navigation
     - La navigation entre les sections ne provoque pas de rechargement complet de la page
-- [#891](https://github.com/avenirs-esr/AVENIRS-Project/issues/891): Filtrer mes fiches futurs possibles - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - L’apprenant peut appliquer plusieurs filtres simultanément, ces derniers sont cumulables.
-    - Les filtres sont visibles et accessibles sans quitter la page "Explorer mes futurs".
-    - Au clic sur un ou plusieurs types, seules les fiches correspondant aux types sélectionnés sont affichées.
-    - Les types sont affichés dans un ordre fixe et cohérent avec les types existants dans COFOLIO.
-    - Les options de tri disponibles sont :
-    - Le critère de tri repose sur la date de dernière modification ou sur l’intitulé de la fiche.
-    - Au clic sur le CTA "Réinitialiser", tous les filtres et tris appliqués sont supprimés.
-    - Après réinitialisation, l’ensemble des fiches "futur possible" est affiché selon l’ordre par défaut.
-- [#892](https://github.com/avenirs-esr/AVENIRS-Project/issues/892): Rechercher une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - La recherche s’effectue en temps réel sans rechargement complet de la page.
-    - La recherche porte sur les données suivantes : titre de la fiche, type de fiche, contenu des rubriques renseignées (ex pour une fiche métier : intitulé du métier, lieu...), _mots-clés saisis dans les réflexions_ **A VALIDER (ou dans une autre version)**
-    - Les résultats de recherche respectent les filtres et tris déjà appliqués, le cas échéant.
-    - Le message affiché est : "Aucune fiche futur possible trouvée".
-    - Au vidage du champ de recherche, l’ensemble des fiches "futur possible" est de nouveau affiché selon l’ordre et les filtres en cours.
-- [#893](https://github.com/avenirs-esr/AVENIRS-Project/issues/893): Ajouter une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le bouton "Plus d’actions" est visible depuis la liste exhaustive des fiches "futur possible".
-    - L’action "Ajouter" est disponible dans la fenêtre ouverte depuis "Plus d’actions".
-    - Le choix du type conditionne la structure et les rubriques affichées dans la fiche.
-    - Un seul type de fiche peut être sélectionné à la création.
-    - Le champ "Intitulé de ma fiche" est obligatoire.
-    - L’intitulé est limité à 2 lignes maximum.
-    - En cas de champ vide, l’action de confirmation est désactivée.
-    - Au clic sur "Confirmer", la fiche est créée et ajoutée à la liste des fiches "futur possible".
-    - Un message de confirmation s’affiche : "Votre fiche a bien été ajoutée dans votre bibliothèque des fiches futurs possibles."
-    - Au clic sur "Annuler", une fenêtre de confirmation s’affiche avec le message : "Êtes-vous certain(e) de vouloir annuler l’ajout de votre fiche ?".
-    - Au clic sur "Confirmer" dans cette fenêtre, la modale se ferme sans création de fiche.
-    - Au clic sur "Annuler" dans cette fenêtre, l’apprenant revient à la modale d’ajout sans perte de saisie.
-- [#933](https://github.com/avenirs-esr/AVENIRS-Project/issues/933): xxxx - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Le menu latéral affiche le titre "Toutes mes fiches futur possible (n)", où n correspond au nombre total de fiches existantes.
-    - Chaque fiche est affichée sous forme d’une card cliquable avec son intitulé et son type de fiche.
-    - L’intitulé d’une fiche est limité à 2 lignes maximum.
-    - La fiche active est visuellement mise en évidence.
-    - Une seule fiche peut être active à la fois.
-    - Au clic sur une autre fiche, son détail s’affiche dans l’espace principal.
-    - La navigation entre les fiches ne provoque pas de rechargement complet de la page.
-    - Les fiches sont rangées par date de dernière modification, de la plus récente à la plus ancienne.
-    - En cas d’égalité, un tri alphabétique par intitulé est appliqué.
-- [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): Ajouter une rubrique dans une fiche futur possible "formation" - *À Refiner (à corriger)* (OPEN)
+- [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): xxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1045,7 +1003,7 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#983](https://github.com/avenirs-esr/AVENIRS-Project/issues/983): Ajouter une rubrique dans une fiche futur possible "mobilité internationale" - *À Refiner (à corriger)* (OPEN)
+- [#983](https://github.com/avenirs-esr/AVENIRS-Project/issues/983): xxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1061,7 +1019,7 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): Ajouter une rubrique dans une fiche futur possible "service civique / VIE / VIA" - *À Refiner (à corriger)* (OPEN)
+- [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1077,7 +1035,7 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#985](https://github.com/avenirs-esr/AVENIRS-Project/issues/985): Ajouter une rubrique dans une fiche futur possible "engagement associatif" - *À Refiner (à corriger)* (OPEN)
+- [#985](https://github.com/avenirs-esr/AVENIRS-Project/issues/985): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1093,7 +1051,7 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#986](https://github.com/avenirs-esr/AVENIRS-Project/issues/986): Ajouter une rubrique dans une fiche futur possible "césure" - *À Refiner (à corriger)* (OPEN)
+- [#986](https://github.com/avenirs-esr/AVENIRS-Project/issues/986): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1109,7 +1067,7 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#987](https://github.com/avenirs-esr/AVENIRS-Project/issues/987): Ajouter une rubrique dans une fiche futur possible "réorientation" - *À Refiner (à corriger)* (OPEN)
+- [#987](https://github.com/avenirs-esr/AVENIRS-Project/issues/987): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1125,7 +1083,7 @@
     - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
     - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
     - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#988](https://github.com/avenirs-esr/AVENIRS-Project/issues/988): Ajouter une rubrique dans une fiche "futur possible" "autre" - *À Refiner (à corriger)* (OPEN)
+- [#988](https://github.com/avenirs-esr/AVENIRS-Project/issues/988): xxxx - *À Refiner (à corriger)* (OPEN)
   - **🔍️ Règles de gestion:**
     - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
     - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
@@ -1964,36 +1922,7 @@
 
 ### ✨ Epic [#1876](https://github.com/avenirs-esr/AVENIRS-Project/issues/1876): [EPIC][V2] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#901](https://github.com/avenirs-esr/AVENIRS-Project/issues/901): Supprimer une/des rubrique(s) optionnelle(s) d’une fiche futur possible - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - La suppression est disponible lors de la création de la fiche
-    - La suppression est disponible lors de la modification de la fiche via "Gérer ma fiche futur" puis "Modifier"
-    - Une action "Supprimer une rubrique" permet d'accéder à la suppression multiple
-    - Chaque rubrique supprimable dispose également d'une action permettant sa suppression unitaire
-    - Au clic sur "Supprimer" depuis une rubrique, une fenêtre de confirmation est affichée
-    - Le message affiché est "Êtes-vous certain(e) de vouloir supprimer la rubrique [Nom de la rubrique] ?"
-    - Au clic sur "Annuler", la fenêtre se ferme sans suppression
-    - Au clic sur "Confirmer", la rubrique et les informations qu'elle contient sont supprimées
-    - Au clic sur "Supprimer une rubrique", une fenêtre de sélection est affichée
-    - Seules les rubriques supprimables présentes dans la fiche sont proposées
-    - Chaque rubrique proposée dispose d'une case à cocher
-    - L'apprenant peut sélectionner une ou plusieurs rubriques
-    - L'action affiche "Supprimer les rubriques sélectionnées (n)"
-    - Lorsque aucune rubrique n'est sélectionnée, l'action de suppression est désactivée
-    - Au clic sur "Supprimer les rubriques sélectionnées (n)", une confirmation est demandée
-    - Les rubriques sélectionnées sont identifiables dans la confirmation
-    - Le message affiché est "Êtes-vous certain(e) de vouloir supprimer ce(s) rubrique(s) ?"
-    - Au clic sur "Annuler", aucune rubrique n'est supprimée
-    - Au clic sur "Confirmer", les rubriques sélectionnées et les informations qu'elles contiennent sont supprimées
-    - Les champs constituant la structure de base de "Ma collecte d'informations" sont définis dans l'US #953
-    - Seules les rubriques complémentaires pouvant être ajoutées conformément à l'US #900 peuvent être supprimées
-    - Une rubrique qui n'est pas supprimable n'est pas proposée dans la fenêtre de sélection et ne dispose pas d'action de suppression unitaire
-    - Après la suppression d'une rubrique, le message "La rubrique [Nom de la rubrique] a bien été supprimée" est affiché
-    - Après la suppression de plusieurs rubriques, le message "Les rubriques [Noms des rubriques] ont bien été supprimées" est affiché
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1877](https://github.com/avenirs-esr/AVENIRS-Project/issues/1877): [EPIC][V2] Edition et partage de synthèses
 
