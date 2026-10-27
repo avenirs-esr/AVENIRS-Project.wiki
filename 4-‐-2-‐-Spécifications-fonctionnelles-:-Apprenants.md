@@ -663,13 +663,13 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [Supprimer un élément depuis la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/730) | Sprint 7 | ✅ |  |
 | Apprenant | [Supprimer une catégorie de la section "Qui je suis"](https://github.com/avenirs-esr/AVENIRS-Project/issues/731) | Sprint 7 | ✅ |  |
 | Apprenant | [Supprimer une formation déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/860) | Sprint 8 | ✅ |  |
-| Apprenant | [xxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/982) | Sprint 19 | 📝 |  |
-| Apprenant | [xxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/983) | Sprint 19 | 📝 |  |
-| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/984) | Sprint 19 | 📝 |  |
-| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/985) | Sprint 19 | 📝 |  |
-| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/986) | Sprint 19 | 📝 |  |
-| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/987) | Sprint 19 | 📝 |  |
-| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/988) | Sprint 19 | 📝 |  |
+| Apprenant | [xxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/982) | Sprint 20 | 📝 |  |
+| Apprenant | [xxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/983) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/984) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/985) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/986) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/987) | Sprint 20 | 📝 |  |
+| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/988) | Sprint 20 | 📝 |  |
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
