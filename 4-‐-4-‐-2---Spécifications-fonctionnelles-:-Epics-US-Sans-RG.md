@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 26/10/2026 à 05:35:37*
+*Généré automatiquement le 27/10/2026 à 05:49:34*
 
 ## 📈 Statistiques
 
@@ -844,7 +844,7 @@
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
 - [#1448](https://github.com/avenirs-esr/AVENIRS-Project/issues/1448): Naviguer dans la page de création de la publication d'une activité nationale - *N/A* (OPEN)
 - [#1673](https://github.com/avenirs-esr/AVENIRS-Project/issues/1673): Recevoir une demande de feedback - *N/A* (OPEN)
-- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): Supprimer un feedback de l'historique des feedbacks - *N/A* (OPEN)
+- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): xxx - *N/A* (OPEN)
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
