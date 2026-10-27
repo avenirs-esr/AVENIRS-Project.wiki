@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 26/10/2026 à 05:36:28*
+*Généré automatiquement le 27/10/2026 à 05:50:32*
 
 ## 📈 Statistiques
 
@@ -2092,7 +2092,7 @@
     - si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback il peut "mettre à jour sa demande de feedback"
     - une mise à jour ne constitue une nouvelle itération, elle n'a pas d'effet sur le compteur d'itération
     - la demande de feedback est alors toujours considérée comme "nouvelle" mais au lieu d'indiquer "reçu le XX/XX/XXXX" il est indiqué "mis à jour le XX/XX/XXXX"
-- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): Supprimer un feedback de l'historique des feedbacks - *N/A* (OPEN)
+- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): xxx - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - le feedback est supprimé uniquement pour le staff
     - une mention explicitant le fonctionnement est présente "les éléments sélectionnés seront supprimés de votre historique"
