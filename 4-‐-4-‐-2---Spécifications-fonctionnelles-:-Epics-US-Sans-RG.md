@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 29/10/2026 à 06:38:57*
+*Généré automatiquement le 30/10/2026 à 06:38:47*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 440
-- **linkedUserStories:** 268
+- **totalUserStories:** 439
+- **linkedUserStories:** 267
 - **orphanUserStories:** 172
 
 ## 🚀 Epics et User Stories
@@ -226,7 +226,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 31 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 30 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -259,7 +259,6 @@
 - [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): xxx - *À Refiner (à corriger)* (OPEN)
 - [#983](https://github.com/avenirs-esr/AVENIRS-Project/issues/983): xxx - *À Refiner (à corriger)* (OPEN)
 - [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): xxxx - *À Refiner (à corriger)* (OPEN)
-- [#985](https://github.com/avenirs-esr/AVENIRS-Project/issues/985): xxxx - *À Refiner (à corriger)* (OPEN)
 - [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
