@@ -663,7 +663,6 @@ Attributs d'une activités créée par utilisateur "student"
 | Apprenant | [xxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/982) | Sprint 20 | 📝 |  |
 | Apprenant | [xxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/983) | Sprint 20 | 📝 |  |
 | Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/984) | Sprint 20 | 📝 |  |
-| Apprenant | [xxxx](https://github.com/avenirs-esr/AVENIRS-Project/issues/985) | Sprint 20 | 📝 |  |
 <!-- US_TABLE_END_38 -->
 
 <!-- US_TABLE_START_67 -->
