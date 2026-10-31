@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 30/10/2026 à 06:39:41*
+*Généré automatiquement le 31/10/2026 à 06:28:52*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 439
-- **linkedUserStories:** 267
+- **totalUserStories:** 438
+- **linkedUserStories:** 266
 - **orphanUserStories:** 172
 
 ## 🚀 Epics et User Stories
@@ -682,7 +682,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 30 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 29 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -795,22 +795,6 @@
     - Les rubriques proposées sont affichées sous forme de liste à choix multiples.
     - Les rubriques déjà présentes dans la fiche ne sont pas proposées dans la liste.
     - Les rubriques disponibles pour une fiche "futur possible" formation sont :
-    - L’apprenant peut sélectionner une ou plusieurs rubriques simultanément.
-    - Au clic sur "Ajouter", les rubriques sélectionnées sont ajoutées à la fiche "futur possible".
-    - Les rubriques ajoutées apparaissent immédiatement dans l’onglet "Ma collecte d’informations".
-    - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
-    - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
-    - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#983](https://github.com/avenirs-esr/AVENIRS-Project/issues/983): xxx - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
-    - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
-    - Un bouton intitulé "Ajouter une rubrique" est présent en haut de l’onglet "Ma collecte d'informations".
-    - Un bouton intitulé "Ajouter une rubrique" est également présent en bas de l’onglet "Ma collecte d'informations".
-    - Au clic sur l’un ou l’autre bouton "Ajouter une rubrique", une fenêtre modale d’ajout de rubriques s’affiche.
-    - Les rubriques proposées sont affichées sous forme de liste à choix multiples.
-    - Les rubriques déjà présentes dans la fiche ne sont pas proposées dans la liste.
-    - Les rubriques disponibles pour une fiche "futur possible" mobilité internationale sont :
     - L’apprenant peut sélectionner une ou plusieurs rubriques simultanément.
     - Au clic sur "Ajouter", les rubriques sélectionnées sont ajoutées à la fiche "futur possible".
     - Les rubriques ajoutées apparaissent immédiatement dans l’onglet "Ma collecte d’informations".
