@@ -1,13 +1,13 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 02/11/2026 à 06:59:38*
+*Généré automatiquement le 04/11/2026 à 07:05:22*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 438
-- **linkedUserStories:** 266
-- **orphanUserStories:** 172
+- **totalUserStories:** 436
+- **linkedUserStories:** 265
+- **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
 
@@ -790,7 +790,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 29 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 27 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -903,38 +903,6 @@
   - **🔍️ Règles de gestion:**
     - La page "Explorer mes futurs" s'ouvre dans l'espace principal sans perte de contexte de navigation
     - La navigation entre les sections ne provoque pas de rechargement complet de la page
-- [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): xxx - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
-    - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
-    - Un bouton intitulé "Ajouter une rubrique" est présent en haut de l’onglet "Ma collecte d'informations".
-    - Un bouton intitulé "Ajouter une rubrique" est également présent en bas de l’onglet "Ma collecte d'informations".
-    - Au clic sur l’un ou l’autre bouton "Ajouter une rubrique", une fenêtre modale d’ajout de rubriques s’affiche.
-    - Les rubriques proposées sont affichées sous forme de liste à choix multiples.
-    - Les rubriques déjà présentes dans la fiche ne sont pas proposées dans la liste.
-    - Les rubriques disponibles pour une fiche "futur possible" formation sont :
-    - L’apprenant peut sélectionner une ou plusieurs rubriques simultanément.
-    - Au clic sur "Ajouter", les rubriques sélectionnées sont ajoutées à la fiche "futur possible".
-    - Les rubriques ajoutées apparaissent immédiatement dans l’onglet "Ma collecte d’informations".
-    - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
-    - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
-    - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
-- [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): xxxx - *À Refiner (à corriger)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Lors de la création d’une fiche (statut "Création en cours"), l’ajout de rubriques est possible.
-    - Lors de la modification d’une fiche via l’action "Gérer mon futur" puis "Modifier" (statut "Modification en cours"), l’ajout de rubriques est également possible.
-    - Un bouton intitulé "Ajouter une rubrique" est présent en haut de l’onglet "Ma collecte d'informations".
-    - Un bouton intitulé "Ajouter une rubrique" est également présent en bas de l’onglet "Ma collecte d'informations".
-    - Au clic sur l’un ou l’autre bouton "Ajouter une rubrique", une fenêtre modale d’ajout de rubriques s’affiche.
-    - Les rubriques proposées sont affichées sous forme de liste à choix multiples.
-    - Les rubriques déjà présentes dans la fiche ne sont pas proposées dans la liste.
-    - Les rubriques disponibles pour une fiche "futur possible" service civique / VIE / VIA sont :
-    - L’apprenant peut sélectionner une ou plusieurs rubriques simultanément.
-    - Au clic sur "Ajouter", les rubriques sélectionnées sont ajoutées à la fiche "futur possible".
-    - Les rubriques ajoutées apparaissent immédiatement dans l’onglet "Ma collecte d’informations".
-    - L'ajout d'une rubrique pendant la création ou la modification ne fait pas apparaître de toaster car l'ajout de la rubrique est visuellement probant.
-    - Les rubriques sont insérées à la suite des rubriques existantes, selon un ordre prédéfini et cohérent avec la structure de la fiche.
-    - Au clic sur "Annuler", la fenêtre se ferme sans modification de la fiche.
 - [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le champ précédemment nommé "Description de ma compétence" est renommé "Bilan réflexif"
@@ -943,7 +911,7 @@
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 11 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -988,6 +956,7 @@
 - [#747](https://github.com/avenirs-esr/AVENIRS-Project/issues/747): PoC VueFlow pour COFOLIO - *N/A* (CLOSED)
 - [#533](https://github.com/avenirs-esr/AVENIRS-Project/issues/533): Définir le pied de page avec les éléments légaux du projet - *N/A* (CLOSED)
 - [#271](https://github.com/avenirs-esr/AVENIRS-Project/issues/271): Gestion de l'internationalisation des compétences - *N/A* (CLOSED)
+- [#3114](https://github.com/avenirs-esr/AVENIRS-Project/issues/3114): [US] Audit accessibilité - *N/A* (OPEN)
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): [EPIC][V3] Gestion des formations
 
@@ -1029,7 +998,10 @@
     - Le renseignement du barème maximal est obligatoire lorsque l'option "Note" est sélectionnée
     - Une option "Validation" peut être sélectionnée
     - Lorsque cette option est sélectionnée, le résultat attendu est "Validé" ou "Non validé"
-    - Le paramétrage enregistré est restitué lors de la consultation ou de la modification de l'activité
+    - Le paramétrage enregistré est restitué au STAFF lors de la consultation ou de la modification de l'activité
+    - Côté apprenant, la section "Modalités de l'activité" affiche si une évaluation est prévue et, le cas échéant, sa forme : appréciation qualitative, note avec son barème ou validation
+    - Lorsque l'évaluation n'est pas activée, la modalité indique "Non prévue"
+    - Le paramétrage est affiché en lecture seule côté apprenant
     - Le paramétrage détermine les champs proposés lors de l'évaluation de chaque apprenant conformément à l'US #2527
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
@@ -1430,7 +1402,7 @@
 
 #### ⚡️ User Stories
 
-- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
+- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une card dédiée aux apprenants inactifs est affichée dans le tableau de bord des chiffres clés
     - La card concerne uniquement l'activité actuellement consultée
@@ -1792,17 +1764,13 @@
 
 #### ⚡️ User Stories
 
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Historiser les actions réalisées sur les traces - *Backlog (à relire)* (OPEN)
   - **🔍️ Règles de gestion:**
-    - Les actions enregistrées concernent a minima la création, la modification, la suppression, l'association et la dissociation d'une trace
-    - Chaque action est enregistrée automatiquement par le système
-    - L'identifiant de la trace concernée est enregistré
-    - L'identifiant de l'utilisateur ayant réalisé l'action est enregistré
-    - Le type d'action réalisé est enregistré
-    - La date et l'heure de l'action sont enregistrées
-    - L'accès aux données d'historique est réservé aux développeurs autorisés et au SUPER ADMIN
-    - Les données ne sont pas accessibles aux administrateurs d'établissement dans le périmètre de cette US
-    - Les informations sont exploitables à des fins d'analyse technique ou de debug
+    - Les événements à historiser sont la création, la modification, la suppression, l'association et la dissociation d'une trace
+    - Seules les actions effectivement réalisées donnent lieu à un log, conformément à l'US #3018
+    - Le log identifie la trace, l'utilisateur à l'origine de l'action et la nature de l'opération, selon le format commun #3018
+    - L'accès aux logs est réservé aux développeurs autorisés et au SUPER ADMIN
+    - Aucun accès aux logs n'est proposé aux administrateurs d'établissement ni aux apprenants dans cette US
 
 ### ✨ Epic [#1885](https://github.com/avenirs-esr/AVENIRS-Project/issues/1885): [EPIC][V2] Gestion du profil
 
@@ -2480,10 +2448,6 @@
     - si l'apprenant met à jour un élément avant que le staff ait ouvert une première fois la demande de feedback il peut "mettre à jour sa demande de feedback"
     - une mise à jour ne constitue une nouvelle itération, elle n'a pas d'effet sur le compteur d'itération
     - la demande de feedback est alors toujours considérée comme "nouvelle" mais au lieu d'indiquer "reçu le XX/XX/XXXX" il est indiqué "mis à jour le XX/XX/XXXX"
-- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): xxx - *N/A* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - le feedback est supprimé uniquement pour le staff
-    - une mention explicitant le fonctionnement est présente "les éléments sélectionnés seront supprimés de votre historique"
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
