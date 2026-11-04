@@ -1,13 +1,13 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 02/11/2026 à 07:00:29*
+*Généré automatiquement le 04/11/2026 à 07:06:12*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 438
-- **linkedUserStories:** 266
-- **orphanUserStories:** 172
+- **totalUserStories:** 436
+- **linkedUserStories:** 265
+- **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
 
@@ -226,7 +226,7 @@
 
 ### ✨ Epic [#38](https://github.com/avenirs-esr/AVENIRS-Project/issues/38): [EPIC][MVP] Construire son projet de vie
 
-**État:** OPEN | **User Stories:** 29 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 27 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -256,13 +256,11 @@
 - [#860](https://github.com/avenirs-esr/AVENIRS-Project/issues/860): Supprimer une formation déclarée - *Backlog (à relire)* (CLOSED)
 - [#876](https://github.com/avenirs-esr/AVENIRS-Project/issues/876): [EVOL#730]Prendre en compte tous les éléments d'une catégorie lors d'une suppression groupée depuis la section "Qui je suis" - *In review [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#889](https://github.com/avenirs-esr/AVENIRS-Project/issues/889): Naviguer sur la page « Explorer mes futurs » - *Backlog (à relire)* (OPEN)
-- [#982](https://github.com/avenirs-esr/AVENIRS-Project/issues/982): xxx - *À Refiner (à corriger)* (OPEN)
-- [#984](https://github.com/avenirs-esr/AVENIRS-Project/issues/984): xxxx - *À Refiner (à corriger)* (OPEN)
 - [#1190](https://github.com/avenirs-esr/AVENIRS-Project/issues/1190): [EVOL #543] Consulter le bilan réflexif d'une compétence déclarée - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 
 ### ✨ Epic [#67](https://github.com/avenirs-esr/AVENIRS-Project/issues/67): [EPIC][MVP] Eléments communs (plateforme)
 
-**État:** OPEN | **User Stories:** 11 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 12 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -277,6 +275,7 @@
 - [#747](https://github.com/avenirs-esr/AVENIRS-Project/issues/747): PoC VueFlow pour COFOLIO - *N/A* (CLOSED)
 - [#533](https://github.com/avenirs-esr/AVENIRS-Project/issues/533): Définir le pied de page avec les éléments légaux du projet - *N/A* (CLOSED)
 - [#271](https://github.com/avenirs-esr/AVENIRS-Project/issues/271): Gestion de l'internationalisation des compétences - *N/A* (CLOSED)
+- [#3114](https://github.com/avenirs-esr/AVENIRS-Project/issues/3114): [US] Audit accessibilité - *N/A* (OPEN)
 
 ### ✨ Epic [#44](https://github.com/avenirs-esr/AVENIRS-Project/issues/44): [EPIC][V3] Gestion des formations
 
@@ -394,7 +393,7 @@
 
 #### ⚡️ User Stories
 
-- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
+- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (CLOSED)
 
 ### ✨ Epic [#1865](https://github.com/avenirs-esr/AVENIRS-Project/issues/1865): [EPIC][V1] Construire son projet de vie
 
@@ -512,7 +511,7 @@
 
 #### ⚡️ User Stories
 
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Consulter l’historique des traces (back-office) - *Backlog (à relire)* (OPEN)
+- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Historiser les actions réalisées sur les traces - *Backlog (à relire)* (OPEN)
 
 ### ✨ Epic [#1885](https://github.com/avenirs-esr/AVENIRS-Project/issues/1885): [EPIC][V2] Gestion du profil
 
@@ -839,7 +838,6 @@
 - [#1436](https://github.com/avenirs-esr/AVENIRS-Project/issues/1436): Préparer la connexion à Cofolio - *N/A* (OPEN)
 - [#1448](https://github.com/avenirs-esr/AVENIRS-Project/issues/1448): Naviguer dans la page de création de la publication d'une activité nationale - *N/A* (OPEN)
 - [#1673](https://github.com/avenirs-esr/AVENIRS-Project/issues/1673): Recevoir une demande de feedback - *N/A* (OPEN)
-- [#1674](https://github.com/avenirs-esr/AVENIRS-Project/issues/1674): xxx - *N/A* (OPEN)
 - [#1697](https://github.com/avenirs-esr/AVENIRS-Project/issues/1697): Valoriser une trace dans le kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1698](https://github.com/avenirs-esr/AVENIRS-Project/issues/1698): Supprimer une trace du kit depuis la page de gestion du kit - *N/A* (OPEN)
 - [#1800](https://github.com/avenirs-esr/AVENIRS-Project/issues/1800): Enregistrement pour plus tard une activité nationale STAFF - *N/A* (OPEN)
