@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 05/11/2026 à 07:33:02*
+*Généré automatiquement le 06/11/2026 à 07:31:38*
 
 ## 📈 Statistiques
 
@@ -350,9 +350,9 @@
 - [#1301](https://github.com/avenirs-esr/AVENIRS-Project/issues/1301): Exporter mon kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1304](https://github.com/avenirs-esr/AVENIRS-Project/issues/1304): Consulter le contenu textuel composant le kit - *Backlog à réaliser  (à rédiger)* (CLOSED)
 - [#1307](https://github.com/avenirs-esr/AVENIRS-Project/issues/1307): Valoriser / dévaloriser une compétence déclarée dans le kit depuis le détail d’une compétence déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
-- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (CLOSED)
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
+- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (CLOSED)
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
