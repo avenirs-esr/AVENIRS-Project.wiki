@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 05/11/2026 à 07:33:57*
+*Généré automatiquement le 06/11/2026 à 07:32:27*
 
 ## 📈 Statistiques
 
@@ -1045,7 +1045,7 @@
     - La dévalorisation ne supprime pas la compétence déclarée ni ses associations
     - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
     - La compétence déclarée conserve son état de valorisation précédent
-- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1308](https://github.com/avenirs-esr/AVENIRS-Project/issues/1308): Valoriser / dévaloriser une expérience déclarée professionnelle dans le kit depuis le détail d’une expérience déclarée professionnelle - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de l'expérience déclarée professionnelle
     - Le bouton "Oui" est disponible depuis la page de modification de l'expérience déclarée professionnelle
@@ -1063,7 +1063,7 @@
     - La dévalorisation ne supprime pas l'expérience déclarée ni ses associations
     - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
     - L'expérience déclarée professionnelle conserve son état de valorisation précédent
-- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1310](https://github.com/avenirs-esr/AVENIRS-Project/issues/1310): Valoriser / dévaloriser une formation déclarée dans le kit depuis le détail d’une formation déclarée - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Depuis le détail de la formation déclarée, l'apprenant peut accéder à l'action "Modifier ma formation"
     - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de la formation déclarée
@@ -1082,7 +1082,7 @@
     - La dévalorisation ne supprime pas la formation déclarée
     - Au clic sur "Annuler", la modification de la valorisation n'est pas enregistrée
     - La formation déclarée conserve son état de valorisation précédent
-- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (OPEN)
+- [#1314](https://github.com/avenirs-esr/AVENIRS-Project/issues/1314): Valoriser / dévaloriser une expérience déclarée personnelle dans le kit depuis le détail d’une expérience déclarée personnelle - *Backlog à réaliser  (à rédiger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Le bouton de valorisation n'est pas modifiable depuis la page de consultation de l'expérience déclarée personnelle
     - Le bouton "Oui" est disponible depuis la page de modification de la compétence déclarée personnelle
