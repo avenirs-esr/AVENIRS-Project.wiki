@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 12/11/2026 à 07:52:58*
+*Généré automatiquement le 13/11/2026 à 07:30:01*
 
 ## 📈 Statistiques
 
