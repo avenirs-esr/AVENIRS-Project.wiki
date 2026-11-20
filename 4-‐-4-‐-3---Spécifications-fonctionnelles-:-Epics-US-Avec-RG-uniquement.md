@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 19/11/2026 à 08:11:29*
+*Généré automatiquement le 20/11/2026 à 07:55:52*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 436
-- **linkedUserStories:** 265
+- **totalUserStories:** 435
+- **linkedUserStories:** 264
 - **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
@@ -288,7 +288,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 62 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 61 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -493,15 +493,6 @@
     - Si aucun contenu n’est renseigné, la section "Période de réalisation" n’est pas affichée
     - Au clic sur l’action d’enregistrement de l’activité, le contenu du champ est sauvegardé
     - Après enregistrement, la période de réalisation est conservée lors des consultations ultérieures de l’activité
-- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
-  - **🔍️ Règles de gestion:**
-    - Un champ dédié au nombre de traces autorisées est affiché dans le formulaire de création ou d’édition de l’activité
-    - Ce champ est visible uniquement si le dépôt de traces est activé pour l’activité
-    - La valeur minimale autorisée est de 1
-    - La valeur maximale autorisée est 10
-    - L’apprenant ne peut pas déposer plus de traces que le nombre défini
-    - Si la limite est atteinte, l’action permettant d’ajouter une trace n’est plus disponible ou est désactivée
-    - Un message informatif indique que le nombre maximum de traces autorisées est atteint
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Un paramètre dédié à l'association de traces est affiché dans le formulaire de création de l’activité
