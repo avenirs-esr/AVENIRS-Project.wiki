@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 19/11/2026 à 08:10:34*
+*Généré automatiquement le 20/11/2026 à 07:55:00*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 436
-- **linkedUserStories:** 265
+- **totalUserStories:** 435
+- **linkedUserStories:** 264
 - **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
@@ -153,7 +153,7 @@
 
 ### ✨ Epic [#6](https://github.com/avenirs-esr/AVENIRS-Project/issues/6): [EPIC][MVP] Gestion des Activités
 
-**État:** OPEN | **User Stories:** 62 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 61 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -200,7 +200,6 @@
 - [#1153](https://github.com/avenirs-esr/AVENIRS-Project/issues/1153): Ajouter une image descriptive à une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1157](https://github.com/avenirs-esr/AVENIRS-Project/issues/1157): Rédiger la consigne d’une activité nationale - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#1158](https://github.com/avenirs-esr/AVENIRS-Project/issues/1158): Renseigner la période de réalisation d’une activité nationale - *Annulée* (OPEN)
-- [#1159](https://github.com/avenirs-esr/AVENIRS-Project/issues/1159):  Paramétrer le nombre de traces autorisées pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1160](https://github.com/avenirs-esr/AVENIRS-Project/issues/1160): Paramétrer l’autorisation d'associations de traces pour une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1163](https://github.com/avenirs-esr/AVENIRS-Project/issues/1163): Renseigner les dates de début et de fin d’une activité nationale - *À Refiner (à corriger)* (OPEN)
 - [#1164](https://github.com/avenirs-esr/AVENIRS-Project/issues/1164): Paramétrer l’activation de la prise de recul pour une activité nationale - *Backlog (à relire)* (CLOSED)
