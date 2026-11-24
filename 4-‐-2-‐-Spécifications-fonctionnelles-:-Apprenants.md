@@ -341,7 +341,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [Ajouter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080) | Sprint 11 | ✅ |  |
 | Apprenant | [Ajouter une trace depuis la page activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/196) | — | 📝 |  |
 | Apprenant | [Ajouter une trace depuis une page niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/195) | — | 📝 |  |
-| Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | 📝 |  |
+| Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | ⏳ |  |
 | Apprenant | [Associer un élément à une trace lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156) | Sprint 11 | ✅ |  |
 | Apprenant | [Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081) | Sprint 10 | ✅ |  |
 | Apprenant | [Associer une compétence déclarée à une trace depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1154) | Sprint 11 | ✅ |  |
