@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 23/11/2026 à 08:25:59*
+*Généré automatiquement le 24/11/2026 à 10:33:36*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 435
-- **linkedUserStories:** 264
+- **totalUserStories:** 434
+- **linkedUserStories:** 263
 - **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
@@ -86,7 +86,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 40 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 39 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -262,7 +262,6 @@
     - l'apprenant ne peut pas cliquer sur le détail de ses associations
     - Les éléments d'information comme la date et l'heure de mise à jour de la trace disponible sur l'UI se mettent à jour automatiquement
     - La trace est mise à jour partout sauf dans les emplacements non éligibles présentés en début de process de modification (critère 1)
-- [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 - [#1429](https://github.com/avenirs-esr/AVENIRS-Project/issues/1429): Consulter une trace de type lien - *In progress [A suivre dans le kanban COFOLIO]* (CLOSED)
 - [#266](https://github.com/avenirs-esr/AVENIRS-Project/issues/266): Supprimer une trace associée sur action utilisateur - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
@@ -1344,7 +1343,7 @@
     - le titre de la section contient de façon dynamique le nombre d'éléments total associés à l'activité
     - le staff à la possibilité de télécharger les traces de type fichier pour les consulter
     - le staff à la possibilité de cliquer sur les traces de type lien pour les consulter
-- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (OPEN)
+- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - ils sont rangés par ordre antéchronologique
 - [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
@@ -1751,17 +1750,7 @@
 
 ### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Historiser les actions réalisées sur les traces - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les événements à historiser sont la création, la modification, la suppression, l'association et la dissociation d'une trace
-    - Seules les actions effectivement réalisées donnent lieu à un log, conformément à l'US #3018
-    - Le log identifie la trace, l'utilisateur à l'origine de l'action et la nature de l'opération, selon le format commun #3018
-    - L'accès aux logs est réservé aux développeurs autorisés et au SUPER ADMIN
-    - Aucun accès aux logs n'est proposé aux administrateurs d'établissement ni aux apprenants dans cette US
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#1885](https://github.com/avenirs-esr/AVENIRS-Project/issues/1885): [EPIC][V2] Gestion du profil
 
@@ -1807,7 +1796,11 @@
 
 ### ✨ Epic [#1895](https://github.com/avenirs-esr/AVENIRS-Project/issues/1895): [EPIC][V3] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
+
+#### ⚡️ User Stories
+
+- [#1320](https://github.com/avenirs-esr/AVENIRS-Project/issues/1320): Restaurer une version d'une trace - *Backlog à réaliser  (à rédiger)* (OPEN)
 
 ### ✨ Epic [#1896](https://github.com/avenirs-esr/AVENIRS-Project/issues/1896): [EPIC][V3] Gestion du profil
 
