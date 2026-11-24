@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 23/11/2026 à 08:27:58*
+*Généré automatiquement le 24/11/2026 à 10:35:38*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 435
-- **linkedUserStories:** 264
+- **totalUserStories:** 434
+- **linkedUserStories:** 263
 - **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
@@ -75,7 +75,7 @@
 
 ### ✨ Epic [#5](https://github.com/avenirs-esr/AVENIRS-Project/issues/5): [EPIC][MVP] Gestion des traces et des documents
 
-**État:** OPEN | **User Stories:** 40 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 39 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1195,7 +1195,7 @@
     - le titre de la section contient de façon dynamique le nombre d'éléments total associés à l'activité
     - le staff à la possibilité de télécharger les traces de type fichier pour les consulter
     - le staff à la possibilité de cliquer sur les traces de type lien pour les consulter
-- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (OPEN)
+- [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - ils sont rangés par ordre antéchronologique
 - [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
@@ -1547,20 +1547,6 @@
     - la liste déroulante propose les mêmes formats que ceux proposés lors de l'ajout d'une trace.
     - la liste des propositions de cette liste déroulante se compose de la liste exhaustive des compétences visées par mes formations actuelles et passées #83 et de la liste exhaustive de mes compétences complémentaires #84
     - au sein de cette liste, les compétences sont classées par ordre alphabétique.
-
-### ✨ Epic [#1884](https://github.com/avenirs-esr/AVENIRS-Project/issues/1884): [EPIC][V2] Gestion des traces et des documents
-
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1191](https://github.com/avenirs-esr/AVENIRS-Project/issues/1191): [ENABLER] Historiser les actions réalisées sur les traces - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Les événements à historiser sont la création, la modification, la suppression, l'association et la dissociation d'une trace
-    - Seules les actions effectivement réalisées donnent lieu à un log, conformément à l'US #3018
-    - Le log identifie la trace, l'utilisateur à l'origine de l'action et la nature de l'opération, selon le format commun #3018
-    - L'accès aux logs est réservé aux développeurs autorisés et au SUPER ADMIN
-    - Aucun accès aux logs n'est proposé aux administrateurs d'établissement ni aux apprenants dans cette US
 
 ### ✨ Epic [#1968](https://github.com/avenirs-esr/AVENIRS-Project/issues/1968): [EPIC][MVP] Gestion des kits
 
