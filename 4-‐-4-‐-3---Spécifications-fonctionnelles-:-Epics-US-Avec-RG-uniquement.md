@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 24/11/2026 à 10:35:38*
+*Généré automatiquement le 25/11/2026 à 09:25:31*
 
 ## 📈 Statistiques
 
@@ -1240,7 +1240,7 @@
 
 #### ⚡️ User Stories
 
-- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (CLOSED)
+- [#1531](https://github.com/avenirs-esr/AVENIRS-Project/issues/1531): Consulter le nombre d'inactifs depuis 30 jours sur une activité - *N/A* (OPEN)
   - **🔍️ Règles de gestion:**
     - Une card dédiée aux apprenants inactifs est affichée dans le tableau de bord des chiffres clés
     - La card concerne uniquement l'activité actuellement consultée
