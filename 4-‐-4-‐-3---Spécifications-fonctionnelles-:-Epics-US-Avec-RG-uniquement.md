@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 26/11/2026 à 09:03:38*
+*Généré automatiquement le 27/11/2026 à 09:17:44*
 
 ## 📈 Statistiques
 
@@ -1120,7 +1120,7 @@
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
     - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
-- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (OPEN)
+- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *Done* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Tant que la demande de feedback n'a pas été ouverte par un staff, le bouton "Mettre à jour ma demande de feedback" est affiché et activé
     - Le texte affiché sous le bouton est : "Demande de feedback envoyée le [date]. Vous pouvez mettre à jour votre demande, ceci ne constitue pas une nouvelle itération"
