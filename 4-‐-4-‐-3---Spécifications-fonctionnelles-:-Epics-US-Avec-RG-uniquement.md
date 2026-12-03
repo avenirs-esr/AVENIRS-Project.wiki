@@ -1,12 +1,12 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 30/11/2026 à 09:16:44*
+*Généré automatiquement le 03/12/2026 à 09:31:44*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 434
-- **linkedUserStories:** 263
+- **totalUserStories:** 432
+- **linkedUserStories:** 261
 - **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
@@ -823,40 +823,6 @@
     - Les menus de navigation latéraux restent accessibles et cohérents avec la page affichée
     - Les changements de vue dans une side navigation doivent être correctement reflétés dans le fil d’Ariane
 
-### ✨ Epic [#42](https://github.com/avenirs-esr/AVENIRS-Project/issues/42): [EPIC][V2] Gestion des évaluations
-
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'évaluation d'une activité - *Backlog (à relire)* (OPEN)
-  - **🔍️ Règles de gestion:**
-    - Une modalité "Évaluation de l'activité" permet de sélectionner "Oui" ou "Non"
-    - Lorsque "Oui" est sélectionné, les options permettant de paramétrer l'évaluation sont affichées
-    - Lorsque "Non" est sélectionné, aucune évaluation n'est attendue lors de la réalisation de l'activité
-    - En l'absence d'évaluation, la finalisation de l'activité reste définie dans l'US #1062
-    - Les options disponibles sont "Commentaire", "Note" et "Validation"
-    - Au moins une option doit être sélectionnée lorsque l'évaluation est activée
-    - Les options "Note" et "Validation" sont mutuellement exclusives
-    - L'option "Commentaire" peut être sélectionnée seule ou avec l'une des deux autres options
-    - Lorsque seul "Commentaire" est sélectionné, le retour final correspond à une appréciation qualitative seule
-    - Lorsque "Note" est sélectionnée, le retour final correspond à une évaluation avec note
-    - Lorsque "Validation" est sélectionnée, le retour final correspond à une évaluation avec validation
-    - Une option "Commentaire" peut être sélectionnée
-    - Lorsque cette option est sélectionnée, un champ "Commentaire" est proposé au STAFF lors de la rédaction de l'évaluation #2527
-    - Lorsque le commentaire est le seul élément sélectionné, sa saisie est obligatoire
-    - Une option "Note" peut être sélectionnée
-    - Lorsque cette option est sélectionnée, le STAFF définit le barème maximal de l'évaluation
-    - Le barème maximal est renseigné dans un champ libre au format numérique
-    - Le renseignement du barème maximal est obligatoire lorsque l'option "Note" est sélectionnée
-    - Une option "Validation" peut être sélectionnée
-    - Lorsque cette option est sélectionnée, le résultat attendu est "Validé" ou "Non validé"
-    - Le paramétrage enregistré est restitué au STAFF lors de la consultation ou de la modification de l'activité
-    - Côté apprenant, la section "Modalités de l'activité" affiche si une évaluation est prévue et, le cas échéant, sa forme : appréciation qualitative, note avec son barème ou validation
-    - Lorsque l'évaluation n'est pas activée, la modalité indique "Non prévue"
-    - Le paramétrage est affiché en lecture seule côté apprenant
-    - Le paramétrage détermine les champs proposés lors de l'évaluation de chaque apprenant conformément à l'US #2527
-
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
 **État:** OPEN | **User Stories:** 6 | **Règles de gestion:** 0
@@ -1094,7 +1060,7 @@
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
@@ -1120,30 +1086,6 @@
     - Si le staff n'a pas autorisé la demande de feedback alors l'information n'apparait pas
     - Une mention expliquant la démarche s'affiche : "Demander un feedback vous permettra de recevoir un retour de la part d’un conseiller référent. Cette demande lui permettra d’accéder à votre prise de recul le temps de rédiger son commentaire."
     - L'information sur le nombre d'itération déjà effectuée s'affiche comme suit : "[(nombre de demandes effectuées par l'apprenant/nombre maximum de demande possible)] ou [(nombre de demandes effectuées par l'apprenant)] si nombre d'itération infini
-- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *Done* (CLOSED)
-  - **🔍️ Règles de gestion:**
-    - Tant que la demande de feedback n'a pas été ouverte par un staff, le bouton "Mettre à jour ma demande de feedback" est affiché et activé
-    - Le texte affiché sous le bouton est : "Demande de feedback envoyée le [date]. Vous pouvez mettre à jour votre demande, ceci ne constitue pas une nouvelle itération"
-    - Le texte est affiché comme un message d'information et non sous la forme d'un badge
-    - Après une mise à jour, la date affichée correspond à la date de la dernière mise à jour de la demande
-    - L'apprenant peut continuer à modifier sa prise de recul et ses éléments associés avant de mettre à jour sa demande
-    - Au clic sur "Mettre à jour ma demande de feedback", l'état actuel de la prise de recul et des éléments associés est transmis au staff
-    - Les éléments transmis lors de la mise à jour remplacent les éléments précédemment transmis
-    - Les éléments précédemment transmis ne sont pas conservés sous la forme d'une version antérieure
-    - Aucun historique des différentes mises à jour de la demande n'est créé
-    - Une mise à jour ne constitue pas une nouvelle itération
-    - Une mise à jour n'incrémente pas le compteur des demandes de feedback
-    - La mise à jour conserve la demande de feedback existante et n'en crée pas une nouvelle
-    - Si la demande a déjà été ouverte par un staff, le bouton "Mettre à jour ma demande de feedback" est affiché mais désactivé
-    - Le message affiché est : "Votre demande est en cours de traitement"
-    - Les modifications ultérieures réalisées dans l'activité ne sont pas transmises au staff dans la demande en cours
-    - L'apprenant doit attendre que le staff envoie son feedback pour pouvoir effectuer une nouvelle demande de feedback
-    - Une nouvelle demande effectuée après l'envoi du feedback constitue une nouvelle itération
-    - Si la demande est ouverte par un staff avant l'envoi de la mise à jour, la mise à jour de la demande est refusée
-    - Le message affiché est : "Mise à jour impossible, votre demande est désormais en cours de traitement"
-    - Les modifications réalisées dans l'activité par l'apprenant sont conservées
-    - Les modifications réalisées dans l'activité ne remplacent pas les éléments transmis dans la demande en cours
-    - L'apprenant peut cliquer sur "Annuler" pour quitter le mode modification
 - [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - la demande de feedback constitue un partage des éléments en l'état
