@@ -1,12 +1,12 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 30/11/2026 à 09:15:53*
+*Généré automatiquement le 03/12/2026 à 09:30:38*
 
 ## 📈 Statistiques
 
 - **totalEpics:** 78
-- **totalUserStories:** 434
-- **linkedUserStories:** 263
+- **totalUserStories:** 432
+- **linkedUserStories:** 261
 - **orphanUserStories:** 171
 
 ## 🚀 Epics et User Stories
@@ -289,11 +289,7 @@
 
 ### ✨ Epic [#42](https://github.com/avenirs-esr/AVENIRS-Project/issues/42): [EPIC][V2] Gestion des évaluations
 
-**État:** OPEN | **User Stories:** 1 | **Règles de gestion:** 0
-
-#### ⚡️ User Stories
-
-- [#1313](https://github.com/avenirs-esr/AVENIRS-Project/issues/1313): Paramétrer l'évaluation d'une activité - *Backlog (à relire)* (OPEN)
+**État:** OPEN | **User Stories:** 0 | **Règles de gestion:** 0
 
 ### ✨ Epic [#584](https://github.com/avenirs-esr/AVENIRS-Project/issues/584): [EPIC][MVP] Gestion des expériences
 
@@ -354,14 +350,13 @@
 
 ### ✨ Epic [#1855](https://github.com/avenirs-esr/AVENIRS-Project/issues/1855): [EPIC][MVP] Gestion des feedback
 
-**État:** OPEN | **User Stories:** 14 | **Règles de gestion:** 0
+**État:** OPEN | **User Stories:** 13 | **Règles de gestion:** 0
 
 #### ⚡️ User Stories
 
 - [#1096](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096): Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie" - *À Refiner (à corriger)* (CLOSED)
 - [#1150](https://github.com/avenirs-esr/AVENIRS-Project/issues/1150): Paramétrer la demande de feedback d’une activité nationale - *À Refiner (à corriger)* (CLOSED)
 - [#1608](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608): Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie" - *Backlog à réaliser  (à rédiger)* (CLOSED)
-- [#1676](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676): Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie" - *Done* (CLOSED)
 - [#1098](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098): Faire une demande de feedback dans une activité de "Construire son projet de vie" - *N/A* (CLOSED)
 - [#1648](https://github.com/avenirs-esr/AVENIRS-Project/issues/1648): Consulter la liste exhaustive de demandes de feedbacks - *N/A* (CLOSED)
 - [#1649](https://github.com/avenirs-esr/AVENIRS-Project/issues/1649): Accéder aux demandes de feedback pour une activité - *N/A* (CLOSED)
