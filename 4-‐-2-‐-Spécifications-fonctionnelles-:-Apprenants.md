@@ -776,9 +776,8 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608) | Sprint 13 | ✅ |  |
-| Apprenant | [Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | ✅ |  |
+| Apprenant | [Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | 📝 |  |
 | Apprenant | [Faire une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098) | Sprint 13 | ✅ |  |
-| Apprenant | [Mettre à jour une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1676) | Sprint 14 | ✅ |  |
 <!-- US_TABLE_END_1855 -->
 
 <!-- US_TABLE_START_1858 -->
@@ -888,9 +887,9 @@ Attributs d'une activités créée par utilisateur "student"
 
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
-| Apprenant | [Ajouter un élément à la carte mentale](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323) | Sprint 25 | 📝 |  |
-| Apprenant | [Exporter la carte mentale](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325) | Sprint 25 | 📝 |  |
-| Apprenant | [Supprimer un élément de la carte mentale](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324) | Sprint 25 | 📝 |  |
+| Apprenant | [Ajouter un élément à la carte mentale](https://github.com/avenirs-esr/AVENIRS-Project/issues/1323) | Sprint 26 | 📝 |  |
+| Apprenant | [Exporter la carte mentale](https://github.com/avenirs-esr/AVENIRS-Project/issues/1325) | Sprint 26 | 📝 |  |
+| Apprenant | [Supprimer un élément de la carte mentale](https://github.com/avenirs-esr/AVENIRS-Project/issues/1324) | Sprint 26 | 📝 |  |
 <!-- US_TABLE_END_1888 -->
 
 <!-- US_TABLE_START_1876 -->
