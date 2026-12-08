@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion
 
-*Généré automatiquement le 07/12/2026 à 09:25:23*
+*Généré automatiquement le 08/12/2026 à 11:37:59*
 
 ## 📈 Statistiques
 
@@ -159,7 +159,7 @@
     - Les éléments sont rangés par ordre antéchronologique, de l'association la plus récente à la plus ancienne.
 - [#231](https://github.com/avenirs-esr/AVENIRS-Project/issues/231): Consulter le tag "projet de vie" dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
 - [#232](https://github.com/avenirs-esr/AVENIRS-Project/issues/232): Consulter le(s) tag(s) "Groupe de traces" dans le détail d'une trace - *À Refiner (à corriger)* (OPEN)
-- [#195](https://github.com/avenirs-esr/AVENIRS-Project/issues/195): Ajouter une trace depuis une page niveau de compétence - *À Refiner (à corriger)* (OPEN)
+- [#195](https://github.com/avenirs-esr/AVENIRS-Project/issues/195): Ajouter une trace depuis une page niveau de compétence - *À Refiner (à corriger)* (CLOSED)
 - [#196](https://github.com/avenirs-esr/AVENIRS-Project/issues/196): Ajouter une trace depuis la page activité d’une AMS - *À Refiner (à corriger)* (OPEN)
 - [#211](https://github.com/avenirs-esr/AVENIRS-Project/issues/211): Associer une trace à une AMS depuis la bibliothèque de traces associées - *À Refiner (à corriger)* (OPEN)
 - [#1083](https://github.com/avenirs-esr/AVENIRS-Project/issues/1083): Supprimer une/des associations de compétence(s) déclarée(s) depuis le détail d'une trace - *Ready for sprint (Prête) [A suivre dans le kanban COFOLIO]* (CLOSED)
@@ -329,7 +329,7 @@
 - [#509](https://github.com/avenirs-esr/AVENIRS-Project/issues/509): Consulter le statut de l'évaluation d'un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#511](https://github.com/avenirs-esr/AVENIRS-Project/issues/511): Consulter ma sélection de traces pertinentes depuis la page évaluation d'un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#513](https://github.com/avenirs-esr/AVENIRS-Project/issues/513): Ajouter une trace depuis la page évaluation d'un niveau de compétence - *À Refiner (à corriger)* (OPEN)
-- [#514](https://github.com/avenirs-esr/AVENIRS-Project/issues/514): Démontrer mon niveau de compétence via l'analyse réflexive - *À Refiner (à corriger)* (OPEN)
+- [#514](https://github.com/avenirs-esr/AVENIRS-Project/issues/514): Démontrer mon niveau de compétence via l'analyse réflexive - *À Refiner (à corriger)* (CLOSED)
 - [#515](https://github.com/avenirs-esr/AVENIRS-Project/issues/515): Consulter la composition du jury d'évaluation depuis la page évaluation d'un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#525](https://github.com/avenirs-esr/AVENIRS-Project/issues/525): Consulter le commentaire du jury depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
 - [#527](https://github.com/avenirs-esr/AVENIRS-Project/issues/527): Consulter mes résultats depuis la page évaluation d’un niveau de compétence - *À Refiner (à corriger)* (OPEN)
