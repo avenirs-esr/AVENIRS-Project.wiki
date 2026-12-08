@@ -169,7 +169,7 @@ Attributs affichés d'une compétences ROME 4.0  :
 | Apprenant | [Consulter mes apprentissages principaux depuis l'encart "Ma progression dans les niveaux"](https://github.com/avenirs-esr/AVENIRS-Project/issues/467) | — | 📝 |  |
 | Apprenant | [Consulter mes apprentissages principaux depuis la page niveau d'une compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/483) | — | 📝 |  |
 | Apprenant | [Consulter mes résultats depuis la page évaluation d’un niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/527) | — | 📝 |  |
-| Apprenant | [Démontrer mon niveau de compétence via l'analyse réflexive](https://github.com/avenirs-esr/AVENIRS-Project/issues/514) | — | 📝 |  |
+| Apprenant | [Démontrer mon niveau de compétence via l'analyse réflexive](https://github.com/avenirs-esr/AVENIRS-Project/issues/514) | — | ✅ |  |
 | Apprenant | [Filtrer mes compétences](https://github.com/avenirs-esr/AVENIRS-Project/issues/155) | Sprint 3 | ✅ |  |
 | Apprenant | [Gérer les associations d'une compétence déclarée](https://github.com/avenirs-esr/AVENIRS-Project/issues/703) | Sprint 6 | ✅ |  |
 | Apprenant | [M'auto-évaluer dans un niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/316) | — | 📝 |  |
@@ -340,7 +340,7 @@ Toutes les traces associées à un élément soumis pour évaluation ou pour leq
 | Apprenant | [[EVOL#212] Consulter les éléments associés dans le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1155) | Sprint 10 | ✅ |  |
 | Apprenant | [Ajouter une trace de type lien](https://github.com/avenirs-esr/AVENIRS-Project/issues/1080) | Sprint 11 | ✅ |  |
 | Apprenant | [Ajouter une trace depuis la page activité d’une AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/196) | — | 📝 |  |
-| Apprenant | [Ajouter une trace depuis une page niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/195) | — | 📝 |  |
+| Apprenant | [Ajouter une trace depuis une page niveau de compétence](https://github.com/avenirs-esr/AVENIRS-Project/issues/195) | — | ✅ |  |
 | Apprenant | [Ajouter une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/13) | Sprint 3 | ✅ |  |
 | Apprenant | [Associer un élément à une trace lors de son ajout](https://github.com/avenirs-esr/AVENIRS-Project/issues/1156) | Sprint 11 | ✅ |  |
 | Apprenant | [Associer une activité de "Construire mon projet de vie" à ma trace depuis le détail d'une trace](https://github.com/avenirs-esr/AVENIRS-Project/issues/1081) | Sprint 10 | ✅ |  |
