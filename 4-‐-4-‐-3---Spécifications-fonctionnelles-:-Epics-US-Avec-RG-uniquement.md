@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 10/12/2026 à 15:04:05*
+*Généré automatiquement le 11/12/2026 à 16:05:19*
 
 ## 📈 Statistiques
 
@@ -612,7 +612,7 @@
     - Si au moins un des champs obligatoires est vide, la publication est impossible
     - Le message d’erreur affiché est : "Veuillez renseigner un titre, une thématique, une consigne, un/des contexte(s) de réalisation conseillé(s) et un extrait pour publier l’activité"
     - Si tous les champs obligatoires sont complétés, la publication reste accessible selon le comportement défini dans l’US #1512
-- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (OPEN)
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Une action "Modifier" est disponible pour l'activité publiée
     - La présence d'un ou plusieurs apprenants inscrits ne bloque pas l'accès à la modification
