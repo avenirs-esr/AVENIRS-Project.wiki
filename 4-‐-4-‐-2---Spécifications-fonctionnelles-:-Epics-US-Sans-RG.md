@@ -1,6 +1,6 @@
 # Rapport Epic et User Stories
 
-*Généré automatiquement le 10/12/2026 à 15:03:11*
+*Généré automatiquement le 11/12/2026 à 16:04:30*
 
 ## 📈 Statistiques
 
@@ -214,7 +214,7 @@
 - [#1646](https://github.com/avenirs-esr/AVENIRS-Project/issues/1646): Supprimer un/des document(s) ou lien(s) d'une activité publiée ou non publiée - *N/A* (CLOSED)
 - [#1795](https://github.com/avenirs-esr/AVENIRS-Project/issues/1795): [EVOL #1446] Retirer les sections "Déroulé" et "Groupe(s) cible(s)" de la navigation de création d’activité - *N/A* (CLOSED)
 - [#1799](https://github.com/avenirs-esr/AVENIRS-Project/issues/1799): [EVOL #1512] Ajouter des champs obligatoires pour la publication d’une activité - *N/A* (CLOSED)
-- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (OPEN)
+- [#1846](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846): Modifier une activité publiée (avec inscrits) - *N/A* (CLOSED)
 - [#1847](https://github.com/avenirs-esr/AVENIRS-Project/issues/1847): Notifier les apprenants inscrits qu’une activité a été modifiée - *N/A* (CLOSED)
 - [#1431](https://github.com/avenirs-esr/AVENIRS-Project/issues/1431): [Evol#960] : Afficher un texte enrichi pour la description d'une activité - *N/A* (CLOSED)
 
