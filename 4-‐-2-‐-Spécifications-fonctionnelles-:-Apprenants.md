@@ -271,7 +271,7 @@ _A rédiger_
 | Apprenant | [Filtrer mes AMS](https://github.com/avenirs-esr/AVENIRS-Project/issues/158) | — | 📝 |  |
 | Apprenant | [M'inscrire à une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/979) | Sprint 9 | ✅ |  |
 | Apprenant | [Modifier les dates de début et fin d'une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/978) | Sprint 10 | ✅ |  |
-| Apprenant | [Modifier une activité publiée (avec inscrits)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846) | Sprint 14 | 🏁 |  |
+| Apprenant | [Modifier une activité publiée (avec inscrits)](https://github.com/avenirs-esr/AVENIRS-Project/issues/1846) | Sprint 14 | ✅ |  |
 | Apprenant | [Naviguer d'une activité à une autre depuis la page de présentation d'une activité dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1039) | — | 📝 |  |
 | Apprenant | [Naviguer dans "Toutes les activités disponibles"  via le menu latéral des présentations d'activités dans "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/980) | Sprint 9 | ✅ |  |
 | Apprenant | [Naviguer sur la page "Mes activités" dans "Construire mon Projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/958) | Sprint 9 | ✅ |  |
@@ -776,7 +776,7 @@ Attributs d'une activités créée par utilisateur "student"
 | Profil | US | Sprint | État | Mise à jour |
 |---|---|:--:|:--:|---|
 | Apprenant | [Consulter le nombre de demande de feedback possible dans une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1608) | Sprint 13 | ✅ |  |
-| Apprenant | [Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | ⏳ |  |
+| Apprenant | [Consulter le(s) feedback(s) d'un conseiller sur une activité de "Construire mon projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1096) | Sprint 13 | 🏁 |  |
 | Apprenant | [Faire une demande de feedback dans une activité de "Construire son projet de vie"](https://github.com/avenirs-esr/AVENIRS-Project/issues/1098) | Sprint 13 | ✅ |  |
 <!-- US_TABLE_END_1855 -->
 
