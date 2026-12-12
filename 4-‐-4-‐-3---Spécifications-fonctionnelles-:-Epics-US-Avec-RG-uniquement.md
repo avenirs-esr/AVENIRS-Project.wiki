@@ -1,6 +1,6 @@
 # Rapport Epic, User Stories et Règles de Gestion (uniquement Epics/US avec règles de gestion)
 
-*Généré automatiquement le 11/12/2026 à 16:05:19*
+*Généré automatiquement le 12/12/2026 à 15:22:57*
 
 ## 📈 Statistiques
 
@@ -1140,7 +1140,7 @@
 - [#1672](https://github.com/avenirs-esr/AVENIRS-Project/issues/1672): Consulter l'historique des feedbacks - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - ils sont rangés par ordre antéchronologique
-- [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (OPEN)
+- [#1677](https://github.com/avenirs-esr/AVENIRS-Project/issues/1677): Mettre à jour un feedback - *N/A* (CLOSED)
   - **🔍️ Règles de gestion:**
     - Tant que l'apprenant n'a pas consulté le feedback (#1096), le staff peut cliquer sur "Mettre à jour le feedback"
     - Les modifications remplacent le contenu précédemment envoyé
